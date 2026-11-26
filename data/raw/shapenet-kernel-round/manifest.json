@@ -1,0 +1,41 @@
+[
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "bowl",
+    "synset": "02880940",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "archive": "02880940.zip",
+    "member": "02880940/c399bfee7f25f0ff95aab58c1db71c10/models/model_normalized.obj",
+    "raw_sha256": "5f30c665033bc246241568985551c7daf19f2bb08f42fd6b142e6b76ce4c90b7",
+    "raw_path": "02880940/c399bfee7f25f0ff95aab58c1db71c10/model_normalized.obj",
+    "sha256": "574a6d3d48ef1a0c34e4bb2e9047b1c5c67ce7f75cc45b7b0194fed2b1e07203",
+    "path": "02880940/c399bfee7f25f0ff95aab58c1db71c10/geometry.obj"
+  },
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "mug",
+    "synset": "03797390",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "archive": "03797390.zip",
+    "member": "03797390/5ef0c4f8c0884a24762241154bf230ce/models/model_normalized.obj",
+    "raw_sha256": "6f2f8ca863b0dea8077e70a8c02fc5bf152909ad4335c7064c7859c550da234b",
+    "raw_path": "03797390/5ef0c4f8c0884a24762241154bf230ce/model_normalized.obj",
+    "sha256": "bbbe6dcb0b4faac2ddcbfad22e90d2d394612cf36aae90857836e0aded30d63d",
+    "path": "03797390/5ef0c4f8c0884a24762241154bf230ce/geometry.obj"
+  },
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "bathtub",
+    "synset": "02808440",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "archive": "02808440.zip",
+    "member": "02808440/63c4c61e156c25d23321831d2245cf06/models/model_normalized.obj",
+    "raw_sha256": "e203ddd1ba0f4757ec397bdf4b6e45d063b1ee32717f2458b2918606805ecb0b",
+    "raw_path": "02808440/63c4c61e156c25d23321831d2245cf06/model_normalized.obj",
+    "sha256": "ee4ee8747c66ad48568cd3ac1c23ab38ef1ca14c8953a66e7dc6ec6bfd040666",
+    "path": "02808440/63c4c61e156c25d23321831d2245cf06/geometry.obj"
+  }
+]

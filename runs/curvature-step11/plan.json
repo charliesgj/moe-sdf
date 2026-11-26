@@ -1,0 +1,16 @@
+{
+  "radii": [0.46, 0.72],
+  "thicknesses": [0.025, 0.06, 0.11],
+  "anchors": [64, 256],
+  "geometry_seeds": [71, 72, 73],
+  "rays": 16,
+  "probe_directions": 512,
+  "normal_cap_ratio": 0.25,
+  "normal_max": 0.05,
+  "tangent_max": 0.35,
+  "curvature_allowance_fraction": 0.125,
+  "methods": ["thickness-wide", "thickness-isotropic", "curvature-support"],
+  "primary": "Fixed tangent experts. Count configurations where every sampled ray has exactly two crossings and both boundary errors and relative width error are at most 5% of wall thickness.",
+  "diagnostics": "Recovered rays, balanced offset sign, wrong-sheet weight and exact-sheet expert control. Same anchors, probes, widths and ray queries across gates. Analytic per-anchor curvature and thickness.",
+  "advance_to_real_mesh": "More all-ray passes than the narrow isotropic control at each radius, with higher or equal mean balanced offset sign accuracy at each radius for tangent experts. Otherwise retain the diagnostic result."
+}

@@ -1,0 +1,1765 @@
+{
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "policy_sha256": "18679a6e0a3c5c3665f3803e4dc9bfc933fa956e5df43adb9611d1e8952c2e44",
+  "categories": {
+    "02880940": {
+      "name": "bowl",
+      "models_in_archive": 186,
+      "checked": [
+        {
+          "model_id": "fa23aa60ec51c8e4c40fe5637f0a27e1",
+          "raw_sha256": "7a9be6df3f1761e5dea6a8a06634a99aa1d09b3fd92ad97d4b3bbc65bdbda44e",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4301,
+          "unique_positions": 4301,
+          "source_faces": 17000,
+          "unique_faces": 8500,
+          "opposite_winding_pairs": 8500
+        },
+        {
+          "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+          "raw_sha256": "96a334793617dbfa4ae4a66c0494274ef45bf4f159584d0bcc4c67c1ec0c8a9a",
+          "eligible": true,
+          "source_positions": 1034,
+          "unique_positions": 1034,
+          "source_faces": 4128,
+          "unique_faces": 2064,
+          "opposite_winding_pairs": 2064,
+          "faces": 2064,
+          "vertices": 1034,
+          "euler_number": 2,
+          "sha256": "fce25e7d77eb84fbc58c9e089d4d171d8e78a98aaf4422fae17023b5cd79a323",
+          "sign_checks": {
+            "outward_positive_fraction": 1.0,
+            "inward_negative_fraction": 1.0,
+            "surface_max_abs_sdf": 3.120224789654458e-08
+          }
+        }
+      ]
+    },
+    "02876657": {
+      "name": "bottle",
+      "models_in_archive": 498,
+      "checked": [
+        {
+          "model_id": "f9f67fe61dcf46d7e19818797f240d91",
+          "raw_sha256": "3d22431dfc757546b435031cac4c714aa216c3ce601b8ed9ff4e414d0c022063",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 247,
+          "unique_positions": 247,
+          "source_faces": 974,
+          "unique_faces": 487,
+          "opposite_winding_pairs": 487
+        },
+        {
+          "model_id": "488139f06d9905d830ffab76baff35a5",
+          "raw_sha256": "04bd603bfe660d799a159be659deb70f3885e976ac66a4fc2b90d0b7ae0aa301",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 264,
+          "unique_positions": 264,
+          "source_faces": 1004,
+          "unique_faces": 502,
+          "opposite_winding_pairs": 502
+        },
+        {
+          "model_id": "9ba6291a60113dbfeb6d856318cd1a7e",
+          "raw_sha256": "f4e967e49b7f38b41c9cf713e5b076e8d36bea60d5ca126bb3c36273e1adf4c4",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1523,
+          "unique_positions": 1523,
+          "source_faces": 6040,
+          "unique_faces": 3020,
+          "opposite_winding_pairs": 3020
+        },
+        {
+          "model_id": "807ef57d3d9d13eeccf25325b962dc82",
+          "raw_sha256": "b9dd61e1209e569a3abdf9937e386ba401693fa269fd06308a476d3222695e11",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 571,
+          "unique_positions": 571,
+          "source_faces": 2276,
+          "unique_faces": 1138,
+          "opposite_winding_pairs": 1138
+        },
+        {
+          "model_id": "add17b35bc4665e6f33a685c2506bbe6",
+          "raw_sha256": "6fcd83cf63abc60f18fea81eb0f25e0db0dc38a9d15a21f33a820e2cbc869623",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 144,
+          "unique_positions": 144,
+          "source_faces": 568,
+          "unique_faces": 284,
+          "opposite_winding_pairs": 284
+        },
+        {
+          "model_id": "c6442bba98ad3dcf5e912b2d2934c0b6",
+          "raw_sha256": "10be8cb3050c4d9a629def4ee48c3d009d85dced07e97fb3042cdb3400c95c54",
+          "eligible": false,
+          "reason": "Mesh has degenerate or numerically tiny faces",
+          "source_positions": 3096,
+          "unique_positions": 3096,
+          "source_faces": 12376,
+          "unique_faces": 6188,
+          "opposite_winding_pairs": 6188
+        },
+        {
+          "model_id": "ab3795042c759b6798646029ad91cbbd",
+          "raw_sha256": "cb1521f64bc4d25fc950207dff3f4a834e00bf9a82895d96bf975affa7ed5caf",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1186,
+          "unique_positions": 1186,
+          "source_faces": 4632,
+          "unique_faces": 2316,
+          "opposite_winding_pairs": 2316
+        },
+        {
+          "model_id": "8f2b8d281413a8bd5b326e4735ab9003",
+          "raw_sha256": "05bac3c8606602bd1899d0919205df0d7a4878fb838ca74d9330c1ac1fbb14cc",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "9fe7e6a7bf8ca964efad53eb3f0b36fa",
+          "raw_sha256": "4ae8219dcecb9d830e329f12f19160735dd9318faa76edda88fdd986c86de818",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 600,
+          "unique_positions": 600,
+          "source_faces": 2348,
+          "unique_faces": 1174,
+          "opposite_winding_pairs": 1174
+        },
+        {
+          "model_id": "b1271f402910cf05cfdfe3f21f42a111",
+          "raw_sha256": "953a65dc4c71b2691bba5c8bed5ea9f808b92e262c1a4a85c74c31fb6e9bb044",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "15787789482f045d8add95bf56d3d2fa",
+          "raw_sha256": "a8f746d737015eb506c462026c6cc2d6336819f32a35f70324fd51fe2d4a9ba2",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 457,
+          "unique_positions": 457,
+          "source_faces": 2004,
+          "unique_faces": 1002,
+          "opposite_winding_pairs": 1002
+        },
+        {
+          "model_id": "289b2ca2562277a9ca3fbd0e4ec160a5",
+          "raw_sha256": "7bd76e0d1db486f603fba018b098f1f898b57f79e5f0b9df1e46bb6180c37653",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 336,
+          "unique_positions": 336,
+          "source_faces": 1528,
+          "unique_faces": 764,
+          "opposite_winding_pairs": 764
+        },
+        {
+          "model_id": "dc0926ce09d6ce78eb8e919b102c6c08",
+          "raw_sha256": "9bfff2e1ae772b0cc3aaa237b4d169cf4cbf7b03aba214e366d8a474c5a38005",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 744,
+          "unique_positions": 744,
+          "source_faces": 2968,
+          "unique_faces": 1484,
+          "opposite_winding_pairs": 1484
+        },
+        {
+          "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+          "raw_sha256": "80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff",
+          "eligible": true,
+          "source_positions": 1080,
+          "unique_positions": 1080,
+          "source_faces": 4312,
+          "unique_faces": 2156,
+          "opposite_winding_pairs": 2156,
+          "faces": 2156,
+          "vertices": 1080,
+          "euler_number": 2,
+          "sha256": "818c25da81e0639adabba2e2a4bf6903970caf3a12700759ea5e2152b57b58f7",
+          "sign_checks": {
+            "outward_positive_fraction": 1.0,
+            "inward_negative_fraction": 1.0,
+            "surface_max_abs_sdf": 2.485485595116188e-08
+          }
+        }
+      ]
+    },
+    "03691459": {
+      "name": "loudspeaker",
+      "models_in_archive": 1597,
+      "checked": [
+        {
+          "model_id": "e7560ac665c6fedc7d54ddaedba43004",
+          "raw_sha256": "ae68e5bec97e42536f4c6a517c95976867032bfb55e2322e8e7b09224e8b453b",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 644,
+          "unique_positions": 644,
+          "source_faces": 2536,
+          "unique_faces": 1268,
+          "opposite_winding_pairs": 1268
+        },
+        {
+          "model_id": "b1112f7597347113892a11caedd0d90c",
+          "raw_sha256": "0250661c9f22f9f10131c01be958dd8038819f43e03ac0da675ee59c89818a46",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "bb304ec80f4ba31f8a0181490cb73cbc",
+          "raw_sha256": "a0f2e7a120b479be63f4172bc05eb02b15c015cb2438cbafa9418a6d689eb577",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 6374,
+          "unique_positions": 6250,
+          "source_faces": 24512,
+          "unique_faces": 12256,
+          "opposite_winding_pairs": 12256
+        },
+        {
+          "model_id": "bc6dd957c20a08f67b440c5df8efc309",
+          "raw_sha256": "9224691ef4798ec85e4a75f3f6252662f9ed2ddb5ab568f861778e6c1b02bb0a",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 12,
+          "unique_positions": 12,
+          "source_faces": 40,
+          "unique_faces": 20,
+          "opposite_winding_pairs": 20
+        },
+        {
+          "model_id": "6070b86ba88f51a52d48173107aeaaf8",
+          "raw_sha256": "90f3811bdeae144b341ceb6fbefb1aa32e8bb770f9cc19849fa63a2caa8a5e0b",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "9a35e159b52a7b1897bc8a58bf164429",
+          "raw_sha256": "064a3641bde60e38ffb537239deeb4228e2400633953ef0d16ba669795368fda",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1977,
+          "unique_positions": 1977,
+          "source_faces": 8122,
+          "unique_faces": 4061,
+          "opposite_winding_pairs": 4061
+        },
+        {
+          "model_id": "8f9c393fc17d1cabd77ea5e1afa5bfe6",
+          "raw_sha256": "eab79081f93412db5b1743ab52192becb59368e5b7636d229a717bc23da90b32",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2418,
+          "unique_positions": 2418,
+          "source_faces": 9962,
+          "unique_faces": 4981,
+          "opposite_winding_pairs": 4981
+        },
+        {
+          "model_id": "4294d3cc2e413bafe45b40770dd7ed5c",
+          "raw_sha256": "17547376f2effe4ae18c4ad22d4867e4edd91a4fdc9c14cf8bcf01463edae468",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 353,
+          "unique_positions": 353,
+          "source_faces": 1548,
+          "unique_faces": 774,
+          "opposite_winding_pairs": 774
+        },
+        {
+          "model_id": "30e85c002b800f2771fd733ac7e95be9",
+          "raw_sha256": "c0fad571c7700b2fd2e3591be9d06d00f6e0bd58f037e283afdcee4382660f03",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 425,
+          "unique_positions": 425,
+          "source_faces": 1896,
+          "unique_faces": 948,
+          "opposite_winding_pairs": 948
+        },
+        {
+          "model_id": "77514a7ccd32860dd9dfbc520b0d9752",
+          "raw_sha256": "c8e3f2c17030cb8940894c7fc823ad14b5c380bbdf933ad7b244cdf2787f7b07",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 10615,
+          "unique_positions": 10615,
+          "source_faces": 45522,
+          "unique_faces": 22761,
+          "opposite_winding_pairs": 22761
+        },
+        {
+          "model_id": "58d0623bfc9043965c3fc20f066d524",
+          "raw_sha256": "779431448f2a3baa2b24bc31d16ef65cec45decb369971223c867b95f7505e60",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "b8b17a4a9b8d0d18b1561629b743a85",
+          "raw_sha256": "252d1df8afb5f39f7914ccf74873aebf7c11b94c0feded84de00e84a77f28906",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "1152c16d1081c32a561e8b31a1141890",
+          "raw_sha256": "7d356e8e60c2c3c9eeee4d0e8bc992850cf50cc34edb307474f2ec73b226ec46",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 28,
+          "unique_positions": 28,
+          "source_faces": 88,
+          "unique_faces": 44,
+          "opposite_winding_pairs": 44
+        },
+        {
+          "model_id": "71c5756cce7bdf8cd6317d54cfc1018f",
+          "raw_sha256": "9c662282e2be7d9d73dc68474d3bd834fec4348ef331191d4938ac3fdea499e6",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "f0629a8139a9ba04f398d0c5832df00e",
+          "raw_sha256": "8d6ee163bc45ac162db7bdeb5a5e4d664a8950567e06fd9121edd58267bdd147",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1476,
+          "unique_positions": 1476,
+          "source_faces": 5860,
+          "unique_faces": 2930,
+          "opposite_winding_pairs": 2930
+        },
+        {
+          "model_id": "8453a71333241062f1b584cbe791b374",
+          "raw_sha256": "6f705fc645dd21444d2d995b6cb31c44593a0d509fa351d770b3de98d5dfb3a1",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 10139,
+          "unique_positions": 10136,
+          "source_faces": 17406,
+          "unique_faces": 8703,
+          "opposite_winding_pairs": 8703
+        },
+        {
+          "model_id": "c72753b17403466c51fb196f32308d0",
+          "raw_sha256": "b6d405d44df8ac5e0b09c410a27246ff49319d2a85ea0995c7450451ce23a2d6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 302,
+          "unique_positions": 302,
+          "source_faces": 992,
+          "unique_faces": 496,
+          "opposite_winding_pairs": 496
+        },
+        {
+          "model_id": "c766463a3623d0ab8a0181490cb73cbc",
+          "raw_sha256": "4284fdda1c7f6968a6bdfa85031cb038a0b4fde00fad0fce63d2010a8a76cb73",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "6cd4d9c6b51d785bebc9199df8e5ab6",
+          "raw_sha256": "989f3beb94db646c1109c81d26a4a12a573a65bd28b9203034eec11a4c7f12da",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2487,
+          "unique_positions": 2338,
+          "source_faces": 8636,
+          "unique_faces": 4318,
+          "opposite_winding_pairs": 4318
+        },
+        {
+          "model_id": "afb32fcdbc6716b2fb14bc0c4e180ab9",
+          "raw_sha256": "ba8d0ab72ca8cd75b6368a4502c80725bc996eaf951ae6092ba84ef97308954d",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "dd57cef71e09d11121572f6a2d968d88",
+          "raw_sha256": "3ba9075860bd10fca07e1f2d784a08d62c7200ff20f1d0e2c24122f144fd7446",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "1bf06b16e59e482c238ad1274d829e68",
+          "raw_sha256": "6296c507aeeaa845c8d5fe813e81d7c165e2005aef2de126abc19f5c61ee20e8",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "292353a763d0870432af7736a533c197",
+          "raw_sha256": "112b81350ff5db8a8e6004814a27739cc17ab2ca7fd46cbb6b94d8c029cc0089",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 466,
+          "unique_positions": 466,
+          "source_faces": 1876,
+          "unique_faces": 938,
+          "opposite_winding_pairs": 938
+        },
+        {
+          "model_id": "5ebf73b0ef33aac5451319990092e2bd",
+          "raw_sha256": "b64cc26bf97e3fe75c2d02e309094fcb18c02fa140c8af34c9869fcaac8dc291",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4408,
+          "unique_positions": 4406,
+          "source_faces": 14834,
+          "unique_faces": 7417,
+          "opposite_winding_pairs": 7417
+        },
+        {
+          "model_id": "ef793b2369c5dcd9bb63f7ad325b6424",
+          "raw_sha256": "78fb93e0447cb058b23c199602e72fa7616cdc9fd240d3b98c5e5cf5d98bc7d4",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "60765697073cc44cec7e019402cb7bad",
+          "raw_sha256": "09c87fa901311837cadf2603bfd6aa6965b10f171618c98a10ac1f9c11ffb629",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "9ea3e05166af97ed20363e2561dd589a",
+          "raw_sha256": "4edda97acbb56c6e3b5f1412c88bf2a410d9c8c076dc6201cc5d52a4165abd3e",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 12696,
+          "unique_positions": 12612,
+          "source_faces": 49048,
+          "unique_faces": 24524,
+          "opposite_winding_pairs": 24524
+        },
+        {
+          "model_id": "dd3f884d9b5b3c0de7b7e97e5332a9cf",
+          "raw_sha256": "454244a6ace954ce689724c177c820c49fa160281f355cce6ae23e35b37bb056",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 727,
+          "unique_positions": 727,
+          "source_faces": 2554,
+          "unique_faces": 1277,
+          "opposite_winding_pairs": 1277
+        },
+        {
+          "model_id": "84a87ff36612b3e53ef7ad0f5cedb0e3",
+          "raw_sha256": "e6342e99f5e586274a88b3a1162b586b46ea2283f01ef55175bee9adef1436bc",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 6371,
+          "unique_positions": 6371,
+          "source_faces": 25716,
+          "unique_faces": 12858,
+          "opposite_winding_pairs": 12858
+        },
+        {
+          "model_id": "ed0f8fdfd9e1182cf83b540214901572",
+          "raw_sha256": "893bad4a5cab54d2921537237e47045253e1613004858b166a5dbae1155dc632",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "73c76faf92402a9183247f812f2eaa97",
+          "raw_sha256": "e1276ecb7f3f0bc53381509cbe2941074642afe9d723c35286b8faa0f350c338",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2490,
+          "unique_positions": 2489,
+          "source_faces": 8992,
+          "unique_faces": 4496,
+          "opposite_winding_pairs": 4496
+        },
+        {
+          "model_id": "2c8cb15e2d973bc847cf5450436b1047",
+          "raw_sha256": "88844a3afa55fbb9236cef58e21a64d3955c4abdbb864a852fbb73e6b8647886",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 7725,
+          "unique_positions": 7455,
+          "source_faces": 29560,
+          "unique_faces": 14780,
+          "opposite_winding_pairs": 14780
+        },
+        {
+          "model_id": "7dd0a1aaaf29b18529d8eecf3827c486",
+          "raw_sha256": "b95c2b43750d8ca6f13dd3cb14062cdc95934523a8d47bdd9080042358d18a02",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1646,
+          "unique_positions": 1646,
+          "source_faces": 6488,
+          "unique_faces": 3244,
+          "opposite_winding_pairs": 3244
+        },
+        {
+          "model_id": "dc73b4f97b493d18176ac8585fbd7fcc",
+          "raw_sha256": "893e2f95fe8152020502720fa092a818944346ca6f43bb6e76dfa6387c18f3f9",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1270,
+          "unique_positions": 1270,
+          "source_faces": 5012,
+          "unique_faces": 2506,
+          "opposite_winding_pairs": 2506
+        },
+        {
+          "model_id": "7a7193771ada6796a1b0d9ebe362f8f3",
+          "raw_sha256": "bb7e81aea4df24f371896abd79cb7df8fd3f4d9d7da3cb1bd89ea6894e2857c6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 543,
+          "unique_positions": 543,
+          "source_faces": 2180,
+          "unique_faces": 1090,
+          "opposite_winding_pairs": 1090
+        },
+        {
+          "model_id": "29b26d5aeae88531574d21c0c95092f",
+          "raw_sha256": "12ec1c1c05ed710916610900c2137a30be7b697f0d13166997f3186b216ca950",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "2325005b09d12b2585d624cfcd9a37a7",
+          "raw_sha256": "17a13affc1b7e1079b35fd2e675e31af3a146ec90c9ded40da2edeabbc5af19a",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 130,
+          "unique_positions": 130,
+          "source_faces": 496,
+          "unique_faces": 248,
+          "opposite_winding_pairs": 248
+        },
+        {
+          "model_id": "a25819c97470bcb09dd0351f01396cda",
+          "raw_sha256": "c4195f558f1ceb2102c9d1a18915b0c0bece8a9d882c82ee4537be165b723c20",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1842,
+          "unique_positions": 1821,
+          "source_faces": 7866,
+          "unique_faces": 3933,
+          "opposite_winding_pairs": 3933
+        },
+        {
+          "model_id": "ac8fb298f7795ba47f1358f741bb7fa6",
+          "raw_sha256": "147349a0bbdc14edf29d14bbf6048327028c3967970c31aecb6e55ebcf3b60dc",
+          "eligible": false,
+          "reason": "Triangle has repeated positions"
+        },
+        {
+          "model_id": "2336a8ba5ba8a9f0ce029fab54b6cfbd",
+          "raw_sha256": "c7f645c20784a9b171b373a252b1d1aa23a4a0b61506cef2434953c71fae9c46",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "40007a605a25c71d747b49524a1246e",
+          "raw_sha256": "aeceaa8e4833a7fdc79b70780346e8af117dfb089fd1b54a98fb5424e3b2a77a",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "49e47ec81395e290d3e5b33a5e1cb23e",
+          "raw_sha256": "d7d0097f345e6c1f4172e1b71532576fe344973fbedc72b3e0c9ea8972f8d31c",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 340,
+          "unique_positions": 306,
+          "source_faces": 1206,
+          "unique_faces": 603,
+          "opposite_winding_pairs": 603
+        },
+        {
+          "model_id": "6aa3bca1ec6b261edbddba07a492a0ac",
+          "raw_sha256": "a4621972e5470c0173c30b0bd18260721a4698b80f8b14adff3c5d04dee28d6b",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "e34b3e11083387b9c9d5b08933b9e0c1",
+          "raw_sha256": "f09b65a3c3364dfe864c5899ba74a3b6cd9c0b6483c5ee51845e64120f63f505",
+          "eligible": false,
+          "reason": "Triangle has repeated positions"
+        },
+        {
+          "model_id": "ba85d89312054ee95793a80f4f864500",
+          "raw_sha256": "1e9b5cb514287ab70f69d51ef2f37905a571f12493811e914dbb8355bb8d32cf",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 238,
+          "unique_positions": 238,
+          "source_faces": 912,
+          "unique_faces": 456,
+          "opposite_winding_pairs": 456
+        },
+        {
+          "model_id": "209086558286d4621ad88f716ea80910",
+          "raw_sha256": "844a4ad2d71b1124a641794ebf24a9752a8a5444853a4601872e04197e3c334c",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "9d180f7f43dff3d51ec48bc3c478566d",
+          "raw_sha256": "776c0f67ca7bad0f9cac7acf528418ed56eedfad83a7f44e563b89513b977402",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 543,
+          "unique_positions": 543,
+          "source_faces": 2128,
+          "unique_faces": 1064,
+          "opposite_winding_pairs": 1064
+        },
+        {
+          "model_id": "1ca17d2cadd47286c066b9622c005c53",
+          "raw_sha256": "38ecc54ea477455c824a2a8dcaf60b0d9f65c4cd79030d9835e9f9f611a8e95a",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 10015,
+          "unique_positions": 10015,
+          "source_faces": 40372,
+          "unique_faces": 20186,
+          "opposite_winding_pairs": 20186
+        },
+        {
+          "model_id": "f1d170b03b23a3139cdd3031da0f98f5",
+          "raw_sha256": "352ebaf7cc4bc2f76cbb0eb71908080fe20430952aedb71733c037d72ee19250",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "1e52b6d474a08635c10555abb2efb430",
+          "raw_sha256": "31c7b1e1c37856998c79026c5398b362f400860580fd5f6bb5f6390519264f66",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 12,
+          "unique_positions": 12,
+          "source_faces": 40,
+          "unique_faces": 20,
+          "opposite_winding_pairs": 20
+        },
+        {
+          "model_id": "b638ef590025961f5adfd0d9df77c16d",
+          "raw_sha256": "a0fe6081a9061c24eaf69175793ab9a5f0cd3371af2cca35cccdf420418b092b",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 630,
+          "unique_positions": 630,
+          "source_faces": 2420,
+          "unique_faces": 1210,
+          "opposite_winding_pairs": 1210
+        },
+        {
+          "model_id": "b00c5ddc2efe42eea64e5c46abb30c70",
+          "raw_sha256": "33bf74c71509a8670a2366bd462cf00eec9cbd5b2b44b5224dccf9569adb9875",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 420,
+          "unique_positions": 420,
+          "source_faces": 1648,
+          "unique_faces": 824,
+          "opposite_winding_pairs": 824
+        },
+        {
+          "model_id": "161de75c52763afade3a1fb6044fe536",
+          "raw_sha256": "b0bfbdd5fc7d20a8b5dcbcb86aace5e5fdb151297cef851da92208bf5580d668",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 312,
+          "unique_positions": 312,
+          "source_faces": 1186,
+          "unique_faces": 593,
+          "opposite_winding_pairs": 593
+        },
+        {
+          "model_id": "d4ae1449bdee448b1ab68128992ea30",
+          "raw_sha256": "b849ef38916e1835bb81b0f13d8b4783c98682365c7e3684d7eb241f7dcd1764",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 129,
+          "unique_positions": 129,
+          "source_faces": 484,
+          "unique_faces": 242,
+          "opposite_winding_pairs": 242
+        },
+        {
+          "model_id": "6503d74fb534ca43d4e62d99c536bbaf",
+          "raw_sha256": "9cfdf4f79a8dde3acae5d5fd1edb751578f7b0a76a507500a36661bcbbcfecd8",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 29678,
+          "unique_positions": 29678,
+          "source_faces": 122124,
+          "unique_faces": 61062,
+          "opposite_winding_pairs": 61062
+        },
+        {
+          "model_id": "4a158b46d8e943f2d612e9885a7318aa",
+          "raw_sha256": "0d9abcadf92d9ba96610343b2f2d6796dacf585a384543ca7d6bb6e32a867e6a",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 39,
+          "unique_positions": 39,
+          "source_faces": 156,
+          "unique_faces": 78,
+          "opposite_winding_pairs": 78
+        },
+        {
+          "model_id": "80aab147daf83cde332fd8bcb8108236",
+          "raw_sha256": "e2a0b1018ed18f8d49eb7fe0369e84a7b367973949a5a58411b89618f2f00584",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 665,
+          "unique_positions": 665,
+          "source_faces": 2636,
+          "unique_faces": 1318,
+          "opposite_winding_pairs": 1318
+        },
+        {
+          "model_id": "79c0d4ba54cb08ccec29f84f96a7e29f",
+          "raw_sha256": "1cdc0a35c756fd0852a00cdf434f5b3dd0ff18b6e194eee67797b4daa431e75f",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4032,
+          "unique_positions": 4032,
+          "source_faces": 16100,
+          "unique_faces": 8050,
+          "opposite_winding_pairs": 8050
+        },
+        {
+          "model_id": "a9d7e7bb4d72c52f1574d21c0c95092f",
+          "raw_sha256": "f30a9e79ca1b9df542c9a17c6403f9452611a46e3023691ed24a8b1990b83e7e",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "c389dd22f9209798f72fe2e3cc67d234",
+          "raw_sha256": "2df31ded0a0dc394e484f85c0f5fba9f17769ae6386f19aaaef7b15ef56e28e3",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 225,
+          "unique_positions": 225,
+          "source_faces": 1016,
+          "unique_faces": 508,
+          "opposite_winding_pairs": 508
+        },
+        {
+          "model_id": "542bc1ef866548c3d24fc75b2f944a91",
+          "raw_sha256": "5dd23482ce8fe1f789b50758b620823f4e4a95ab64cc1dffbd6d1b53b6469339",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 402,
+          "unique_positions": 360,
+          "source_faces": 1452,
+          "unique_faces": 726,
+          "opposite_winding_pairs": 726
+        },
+        {
+          "model_id": "f663176a43096b35a43ada367b02a4fb",
+          "raw_sha256": "7d6ee63609ed30f7b7264fb9fe504d0408568d909f5dd32c7ec75b612f131e54",
+          "eligible": false,
+          "reason": "Mesh has degenerate or numerically tiny faces",
+          "source_positions": 504,
+          "unique_positions": 504,
+          "source_faces": 2004,
+          "unique_faces": 1002,
+          "opposite_winding_pairs": 1002
+        },
+        {
+          "model_id": "375b903579b795abe3917427ea7a0e20",
+          "raw_sha256": "344d93f539f502e42111893f27678cd9c7870b5490817c0a512260bfebd5f5e6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 12,
+          "unique_positions": 12,
+          "source_faces": 40,
+          "unique_faces": 20,
+          "opposite_winding_pairs": 20
+        },
+        {
+          "model_id": "2240cfeefea8b69fb90623b288d5691f",
+          "raw_sha256": "29e10ef9077495b19410620a9df3490dd3939731945ce4c85e4ce10030345d06",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "6be15f4f6dd64490d747b49524a1246e",
+          "raw_sha256": "bd4e67467d41ff29b7c748f8bdf7cbc9d2f4e3a57bf4b5c582f37b688c3ac136",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 814,
+          "unique_positions": 814,
+          "source_faces": 3166,
+          "unique_faces": 1583,
+          "opposite_winding_pairs": 1583
+        },
+        {
+          "model_id": "6d5698eba0fbb1cb2a9eb0f146e94477",
+          "raw_sha256": "2abc6fd5bcacd1e5946f5da6c24afe2ef44b8320803a93500c57a64e5b7458b9",
+          "eligible": false,
+          "reason": "Triangle has repeated positions"
+        },
+        {
+          "model_id": "abbca9c2aa1ab018ad65e8e6cc8ad9b8",
+          "raw_sha256": "7fc9d59c9aa5e11523e64781499cf9383d48aafa68659de35ee55d0f0aa1055e",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3649,
+          "unique_positions": 3649,
+          "source_faces": 14018,
+          "unique_faces": 7009,
+          "opposite_winding_pairs": 7009
+        },
+        {
+          "model_id": "a4180d6214012dc7363d10d9d37a65e5",
+          "raw_sha256": "6559bbe57f860a41dbb9455673029f9a67fede0f728e9b52bd2fdbc617e2a79c",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1136,
+          "unique_positions": 1136,
+          "source_faces": 4100,
+          "unique_faces": 2050,
+          "opposite_winding_pairs": 2050
+        },
+        {
+          "model_id": "ae66dc3ecd9c8932fc459988e6a7eba7",
+          "raw_sha256": "0e1e86bca0cdfddc6358017cd74e52916db42c51618dd15a74f9669f4cd47a1c",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "3fc0513ac3bf11c873d25f4e2e3775f1",
+          "raw_sha256": "bb1156606a17063fd437d64e313fdb787d0a689fa7d5467aea98e4bb8d5ea2b0",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3479,
+          "unique_positions": 3479,
+          "source_faces": 13880,
+          "unique_faces": 6940,
+          "opposite_winding_pairs": 6940
+        },
+        {
+          "model_id": "1ba62454cd137945337410fccb2e7331",
+          "raw_sha256": "8c10ddea6a2dfbb08cb01f662084d7d9625b35bf88b4bb577002b578694dad7b",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 435,
+          "unique_positions": 435,
+          "source_faces": 1728,
+          "unique_faces": 864,
+          "opposite_winding_pairs": 864
+        },
+        {
+          "model_id": "64aed24bbb7542c6afac285245c66df0",
+          "raw_sha256": "87fb73b366c2374fdb5c457fc5aa8427b5d7756afc3f23947b077e2aa3b3d947",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1915,
+          "unique_positions": 1909,
+          "source_faces": 7686,
+          "unique_faces": 3843,
+          "opposite_winding_pairs": 3843
+        },
+        {
+          "model_id": "38007ed3e5ce40ab13dd6eafe1477be1",
+          "raw_sha256": "208a4e81c22fa9ea58f69651e8bf570ff630267bcf5ba8e5b8bc54af77c0a0ee",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 672,
+          "unique_positions": 672,
+          "source_faces": 2550,
+          "unique_faces": 1275,
+          "opposite_winding_pairs": 1275
+        },
+        {
+          "model_id": "a8f3e98220f34623b3d8c1107f6ae528",
+          "raw_sha256": "210b8a89f4f5a66ed1891e18eab70cedc8ceca22c4995305d6ddb14535a19074",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 456,
+          "unique_positions": 456,
+          "source_faces": 1896,
+          "unique_faces": 948,
+          "opposite_winding_pairs": 948
+        },
+        {
+          "model_id": "c1fd0e8de18620ba27e7754e513f7fef",
+          "raw_sha256": "cd7a98f7b496c81a16333f7ae3cddd1bdf1770a2c6609e6135a8278699b1c176",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "f4b733690a0fae8ff357e7c4167f3100",
+          "raw_sha256": "132e2fa22116b5c8442a1c68269a5ecbf3e1113a97f358041c0ce50e6f6295d0",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 63,
+          "unique_positions": 63,
+          "source_faces": 152,
+          "unique_faces": 76,
+          "opposite_winding_pairs": 76
+        },
+        {
+          "model_id": "d8023575778364b035cd53a06b1d2317",
+          "raw_sha256": "0300658fbfed1561680ffac95f96c9823c71566d6e36767fbaa2306b2ad597c9",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 6677,
+          "unique_positions": 6677,
+          "source_faces": 27452,
+          "unique_faces": 13726,
+          "opposite_winding_pairs": 13726
+        },
+        {
+          "model_id": "60d58e77382f081a69d22ff82177f51b",
+          "raw_sha256": "463b758392fa8df5fe792a8bd555aeefc339c098d193dae47f15843711304549",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 218,
+          "unique_positions": 218,
+          "source_faces": 864,
+          "unique_faces": 432,
+          "opposite_winding_pairs": 432
+        },
+        {
+          "model_id": "9f7eb24e82020dcf40df330a2f73b17c",
+          "raw_sha256": "bfe3041898fa48b1c444078591ac854eed6dc5ec7a3cceae5f70fd7aa2690065",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 185,
+          "unique_positions": 112,
+          "source_faces": 444,
+          "unique_faces": 222,
+          "opposite_winding_pairs": 222
+        },
+        {
+          "model_id": "b526ef9f77ce64d398ed31a2f734ab49",
+          "raw_sha256": "88837809498c63d0b1a87545eebfeb79d971f4f18d5c66924600d486366d0c28",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 7447,
+          "unique_positions": 7212,
+          "source_faces": 28480,
+          "unique_faces": 14240,
+          "opposite_winding_pairs": 14240
+        },
+        {
+          "model_id": "cfc38353ff8392e73a7dda43d8d95517",
+          "raw_sha256": "875b4fdcd3d536aeb616bd6b0d69e8d790cdea8bf3f0f714bd73c4d072dff1e8",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 103,
+          "unique_positions": 103,
+          "source_faces": 396,
+          "unique_faces": 198,
+          "opposite_winding_pairs": 198
+        },
+        {
+          "model_id": "9c5a473824505151fdd0cc0c1a7bf8f5",
+          "raw_sha256": "fbec8bb12cae84dd55fe777beddbc994bd579c6d4d253a886cdb98e88b585622",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 530,
+          "unique_positions": 530,
+          "source_faces": 2152,
+          "unique_faces": 1076,
+          "opposite_winding_pairs": 1076
+        },
+        {
+          "model_id": "73a337691b4015ff1ef58b31c4ba0d15",
+          "raw_sha256": "a63d4d4765c95461c6f5b988568326322a2ad61220192a2930642f745f0af1b3",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2572,
+          "unique_positions": 2572,
+          "source_faces": 10012,
+          "unique_faces": 5006,
+          "opposite_winding_pairs": 5006
+        },
+        {
+          "model_id": "8cc5a2ac83bcc120e7a1105f5e7667c",
+          "raw_sha256": "afc6b9f123dde334a4577feb162c2cce62d57f4a4390cf772f51438ffbd65262",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "f529e7d74d5ec3d9a1bb636e72c59b32",
+          "raw_sha256": "ecf99d7cd025be2f41ce0d3f168431f1cafaf2334fada7ee02ee1d0452409d56",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 748,
+          "unique_positions": 748,
+          "source_faces": 2952,
+          "unique_faces": 1476,
+          "opposite_winding_pairs": 1476
+        },
+        {
+          "model_id": "4a124e8015bc6122778ed5a91adef178",
+          "raw_sha256": "c3b7b904c2fcca1b33a7f00a99978103cc78d8cb979861d1ee01f8aa778c6e67",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1990,
+          "unique_positions": 1990,
+          "source_faces": 6636,
+          "unique_faces": 3318,
+          "opposite_winding_pairs": 3318
+        },
+        {
+          "model_id": "19b900dfc658cdcbd4b4ae2ff4c58b57",
+          "raw_sha256": "26a9404bd2570b75b7e295c9306cfc914cde8576677c0f4b8eca3a48ff845818",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 23984,
+          "unique_positions": 23984,
+          "source_faces": 96096,
+          "unique_faces": 48048,
+          "opposite_winding_pairs": 48048
+        },
+        {
+          "model_id": "76566bf65b49e49c864d68471e7fba29",
+          "raw_sha256": "a9e9c68a7f65ee2659f414ebd92cc87985fa2bf23c1d481e205c257100cdc794",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "4d276aacd5e4c510de7da340cde8d034",
+          "raw_sha256": "602389a0562103e91c0f1d49e48550923a4d93b790c806b56c32636a6aabbba6",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "da23f8427db17c3c627a66821130f814",
+          "raw_sha256": "03c59409f92b023c932f3fcb75b44024e22167ca81d56e61f0fe2014ee264c78",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3582,
+          "unique_positions": 3451,
+          "source_faces": 13676,
+          "unique_faces": 6838,
+          "opposite_winding_pairs": 6838
+        },
+        {
+          "model_id": "5edee1135040e2a9aa2b654345545ea",
+          "raw_sha256": "6dbf2e927d536453084f637eaabdbb36ec71fc3754d1e1c8f2aa08761901a963",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 64,
+          "unique_positions": 64,
+          "source_faces": 192,
+          "unique_faces": 96,
+          "opposite_winding_pairs": 96
+        },
+        {
+          "model_id": "f98620e647a77e1f8b5ea808b63cd2a6",
+          "raw_sha256": "9914e5c8bebb2f41a1636eab8a5b6edccf4a20888e7a8047bf7991a7d859b852",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "43990265c9b6be4a989542bab68e6843",
+          "raw_sha256": "23f1d7a8d3d0cae2a8b6b5f69b5f3d6aff56c7eaf75d8043039848f3d968aac6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4035,
+          "unique_positions": 4035,
+          "source_faces": 16324,
+          "unique_faces": 8162,
+          "opposite_winding_pairs": 8162
+        },
+        {
+          "model_id": "77f5a7479859ef79d97a4c09acdc158a",
+          "raw_sha256": "2968dbfee355994960005d6f65607061d2bb3c4bc54464e7da26ffd2a75ef444",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "39c15f4b2ccd699bf0a8b62260a2a216",
+          "raw_sha256": "e20b595a27157aee165780486818fc70c9046c52ccf01cc6560bedc8cb63de75",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 480,
+          "unique_positions": 480,
+          "source_faces": 1962,
+          "unique_faces": 981,
+          "opposite_winding_pairs": 981
+        },
+        {
+          "model_id": "3b6f73cc36cdabd2b3b44ad99a214777",
+          "raw_sha256": "4f52e9a3d27aca183a56064e9f994fd34c9c28ab4bb7d4c8ebcbe56b56f08297",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "d05c2dfdb34f38433e8a91ffbc9ffd64",
+          "raw_sha256": "151264ae7f4298844b9d108b834531dd3d009aac218f2c7c6f683ea82de526e3",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "513775c0ca44462d912b963d265d5e8",
+          "raw_sha256": "120540eed11771385c97dda6b9e9e3c60f23733129b104b861ed43fe679ecece",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 621,
+          "unique_positions": 621,
+          "source_faces": 2670,
+          "unique_faces": 1335,
+          "opposite_winding_pairs": 1335
+        },
+        {
+          "model_id": "a34c80e1f6175711c9d5b08933b9e0c1",
+          "raw_sha256": "c1990abe7fa783261bae0ef2f48f60830b747b452110ab523d5b52a81186dfe8",
+          "eligible": false,
+          "reason": "Triangle has repeated positions"
+        },
+        {
+          "model_id": "d04ece855d678568d74f2f4a7f5598c2",
+          "raw_sha256": "fa463f7720d6e3e42ea42d60c7179193d9590770108d375195d24342916b57b4",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 56,
+          "unique_positions": 56,
+          "source_faces": 216,
+          "unique_faces": 108,
+          "opposite_winding_pairs": 108
+        },
+        {
+          "model_id": "75112a1fb101921edc1b62a5dd6fee95",
+          "raw_sha256": "4af67c81beb0d951258df4469a56a233bfcd80ed77d7d4987dd091721933308b",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 54907,
+          "unique_positions": 54907,
+          "source_faces": 212140,
+          "unique_faces": 106070,
+          "opposite_winding_pairs": 106070
+        },
+        {
+          "model_id": "f0e562c21dfcaaa1d1936ff8c5fb2337",
+          "raw_sha256": "b71afd30cbb81ccd714d6d6c3660d1f00600bede947c2822762604308b9305a3",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1493,
+          "unique_positions": 1493,
+          "source_faces": 5904,
+          "unique_faces": 2952,
+          "opposite_winding_pairs": 2952
+        },
+        {
+          "model_id": "ccffe9befaec2d1c4ffa46d1fcb77f51",
+          "raw_sha256": "65a8cbbc25658f62327280dec07688e1dd2001ced2bfec143cbf286ff6341621",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "8e55b303ce059ac5aca1a38908852eab",
+          "raw_sha256": "e0be734abdf2e3757975c8761cac9b6787871fbc36dba8ad64d246184b441e17",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 442,
+          "unique_positions": 442,
+          "source_faces": 1760,
+          "unique_faces": 880,
+          "opposite_winding_pairs": 880
+        },
+        {
+          "model_id": "ccd635e4cdca96e33b6e05aed261d1e8",
+          "raw_sha256": "5d7526b22f975d3a75ec32a01f03bea22b1e1c0ff4291e49140521928438e803",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "1cfd7a56b1d59ed837f7fabf76ffe0b0",
+          "raw_sha256": "02c241a89019a50539df46cfcc1cbda8a9aeaf7110023395ae42a3ebfdbabcfd",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "d3817d6003473f1c3971c6f4f1d0a4a0",
+          "raw_sha256": "c35e357690de36fe0b939b01537e4170b2c3e92af1db728f33197eed8c558c03",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "dbfcda5d40ebc2148bbd829479b32606",
+          "raw_sha256": "155f78ba2b33c47748c0f2170d524441f79e217122ba6fc9c36720f93e0c61a4",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3472,
+          "unique_positions": 3360,
+          "source_faces": 13248,
+          "unique_faces": 6624,
+          "opposite_winding_pairs": 6624
+        },
+        {
+          "model_id": "9a91398e66a8c980ebc29484102f14e3",
+          "raw_sha256": "166b3449197e0886568c9a40852b817965e2699b8afdbf2e5873ff8c50ae19e6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4241,
+          "unique_positions": 4135,
+          "source_faces": 16582,
+          "unique_faces": 8291,
+          "opposite_winding_pairs": 8291
+        },
+        {
+          "model_id": "5bd42cdbb91db055f7e08add4085d009",
+          "raw_sha256": "4c45a5cd3183f750df233b4c528a456984a4c16eb97cec7ec04e44d8ae8dae60",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 946,
+          "unique_positions": 946,
+          "source_faces": 4326,
+          "unique_faces": 2163,
+          "opposite_winding_pairs": 2163
+        },
+        {
+          "model_id": "451f3d4fd10530b9d5a56ecdb5a1cd39",
+          "raw_sha256": "56789f786302287339a20b54a49514801b7389e5e5aad1cd1b9bff3b591e7d07",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1429,
+          "unique_positions": 1429,
+          "source_faces": 5712,
+          "unique_faces": 2856,
+          "opposite_winding_pairs": 2856
+        },
+        {
+          "model_id": "123f9066606d80206454c2aa07613033",
+          "raw_sha256": "4aaba62080b1a4f5ce0b14ed312cc4011103a0e82d639665247d9a59b3a37194",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "26369dd5c4cc8c55e9e3ed40810044f",
+          "raw_sha256": "4b8928f7f1641850d53b773d965ec5ddcc44506660f99961a532f76a437a92b2",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 482,
+          "unique_positions": 482,
+          "source_faces": 1938,
+          "unique_faces": 969,
+          "opposite_winding_pairs": 969
+        },
+        {
+          "model_id": "91a98a5ab36cd751cf99e87135c925d6",
+          "raw_sha256": "8030005e6b9c0c25f594429b54e45b13ae93a9f33eeb4d075913bc119326a577",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "8080831f18e0cbe1b22b2ae1c9a24291",
+          "raw_sha256": "e00dcce1f0c6ed1881f9228fb039ac8fac1c30684f32a1853e8dd0eb589db4d4",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 668,
+          "unique_positions": 668,
+          "source_faces": 3788,
+          "unique_faces": 1894,
+          "opposite_winding_pairs": 1894
+        },
+        {
+          "model_id": "fb2755146e61262fd50505ee01b106d8",
+          "raw_sha256": "b4ae273a57b2a83b88d32a41b6d6c2951d38e65b0ac26b40a8a3a14ea6642839",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 312,
+          "unique_positions": 312,
+          "source_faces": 1240,
+          "unique_faces": 620,
+          "opposite_winding_pairs": 620
+        },
+        {
+          "model_id": "79cbb3c5f6bad447abc635d6ed355bef",
+          "raw_sha256": "8bb07498824e61f076c4de423031095ab27631961c6ce898cd61afd822049cf1",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4052,
+          "unique_positions": 4012,
+          "source_faces": 15912,
+          "unique_faces": 7956,
+          "opposite_winding_pairs": 7956
+        },
+        {
+          "model_id": "7e105d770e297ee43dd0d6160c4dfd18",
+          "raw_sha256": "15cd6cda852e964cf399ca89db5903e5f3fa4553afcaec9944dad76aac1883d9",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 404,
+          "unique_positions": 404,
+          "source_faces": 1828,
+          "unique_faces": 914,
+          "opposite_winding_pairs": 914
+        },
+        {
+          "model_id": "923b7f0a4bf93c4fb66814b45dc64bc9",
+          "raw_sha256": "b18c4c1dcf44ec9242d066c2147cf5a533c047020cad23011d32d1cb873f1d70",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 270,
+          "unique_positions": 270,
+          "source_faces": 1052,
+          "unique_faces": 526,
+          "opposite_winding_pairs": 526
+        },
+        {
+          "model_id": "3ff725e1e30e4ed6a939d6b77e949639",
+          "raw_sha256": "e0f83ba9bf5af3bc868c81ed7c8056926fe3c691d8a3bfbea7d0f328dd741dac",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "4a4132b1bbc364f573c609379da5b9c2",
+          "raw_sha256": "1f39526ac21afb1428e89d88819115d5174b9aa68caa3a9bdd73bed48e5c7520",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3992,
+          "unique_positions": 3992,
+          "source_faces": 15636,
+          "unique_faces": 7818,
+          "opposite_winding_pairs": 7818
+        },
+        {
+          "model_id": "90a050674ebcfffe475649efc0ac5403",
+          "raw_sha256": "0fb3a7516323c9a994512a63c4ed27d234ef11c81f276cd0f501868e38defbd2",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 4500,
+          "unique_positions": 4500,
+          "source_faces": 18732,
+          "unique_faces": 9366,
+          "opposite_winding_pairs": 9366
+        },
+        {
+          "model_id": "5e9e7b6cd01eb0edbdeac9f0a8ab72fc",
+          "raw_sha256": "ff6d20377a4aef3b1689ac62d736907f5996767b82fea33e91436abc3743bf46",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3518,
+          "unique_positions": 3518,
+          "source_faces": 14384,
+          "unique_faces": 7192,
+          "opposite_winding_pairs": 7192
+        },
+        {
+          "model_id": "864546c6fbf636a2d0d6252a768bb9c",
+          "raw_sha256": "0e3d9e4da814328fb0d1daf1c4037c04f3a78b2d0420f40299eb0e9adc6e79b1",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 979,
+          "unique_positions": 979,
+          "source_faces": 4178,
+          "unique_faces": 2089,
+          "opposite_winding_pairs": 2089
+        },
+        {
+          "model_id": "40e4ae14fac94d0b45bf366c0f22b100",
+          "raw_sha256": "c1e7ae3d202c1105a790ab0b67128aeec5800d59238656f4a423698d4ff0c494",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 7741,
+          "unique_positions": 7491,
+          "source_faces": 29892,
+          "unique_faces": 14946,
+          "opposite_winding_pairs": 14946
+        },
+        {
+          "model_id": "b10f7a407b4a3722296ecd3bbf65f1a3",
+          "raw_sha256": "8a7eda92645170417358357083553ea5b51e07f1e9127aeda136232247ed5ccd",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "519b0f5581c72a25db30e42459dcb06f",
+          "raw_sha256": "db738de34abc586ca4d1a02efd3fe59632824e2aa737d26761c0495edba9c5ff",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 924,
+          "unique_positions": 924,
+          "source_faces": 3688,
+          "unique_faces": 1844,
+          "opposite_winding_pairs": 1844
+        },
+        {
+          "model_id": "4f53602d946e024af7617b7ba3f8e259",
+          "raw_sha256": "ddd53c03275fad453053121526663542b1b2d8ff0602d7618e4d360840986231",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3244,
+          "unique_positions": 3244,
+          "source_faces": 12788,
+          "unique_faces": 6394,
+          "opposite_winding_pairs": 6394
+        },
+        {
+          "model_id": "1b31f250deb7e124fae32a4a57dfb78",
+          "raw_sha256": "c5b03537a74b7f27604e81b9f6cc0686cf4c435db0e99d7b9cb3ebd0fd4bde38",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 876,
+          "unique_positions": 876,
+          "source_faces": 3434,
+          "unique_faces": 1717,
+          "opposite_winding_pairs": 1717
+        },
+        {
+          "model_id": "a543d9e58d4501422a9eb0f146e94477",
+          "raw_sha256": "2f406eadbff0f9a8ceb349d27260a84a63f03e3a73052a075f5e5680dc1d6bcf",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 9717,
+          "unique_positions": 9405,
+          "source_faces": 26992,
+          "unique_faces": 13496,
+          "opposite_winding_pairs": 13496
+        },
+        {
+          "model_id": "a1f0c93f000051c7f1aca3fcb64b7fb2",
+          "raw_sha256": "1093bb542db061f3c71ea2c44ab12c1745b01b7a104de8a9a672f54f37330071",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 558,
+          "unique_positions": 558,
+          "source_faces": 2212,
+          "unique_faces": 1106,
+          "opposite_winding_pairs": 1106
+        },
+        {
+          "model_id": "1ba6735cd32d907ad493bfe20f94b6ab",
+          "raw_sha256": "135be53497415705cd4ce7a617f1f16f32e6fb1582f6a0975fbdd8e6e5e15eaf",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "bd2d91052e6c10804c6c80caaf15808d",
+          "raw_sha256": "5bc20ed55d148e2b33b472499dbc39989af2ed511b2c8b28fd6d5ffb8ad636e3",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 604,
+          "unique_positions": 604,
+          "source_faces": 2824,
+          "unique_faces": 1412,
+          "opposite_winding_pairs": 1412
+        },
+        {
+          "model_id": "b2ed74172242cd805b2ae1f253050025",
+          "raw_sha256": "a2125cbfb3cbb8b94c53d76ddff7c4466ab80e9732e8b87ba6275834be6b924f",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "f25cae5549e30302803f272bf12359d9",
+          "raw_sha256": "d0c114e112902da2070af6fe9f28f7189f8ca6370a89e43744afddc6b9f98994",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 779,
+          "unique_positions": 779,
+          "source_faces": 3224,
+          "unique_faces": 1612,
+          "opposite_winding_pairs": 1612
+        },
+        {
+          "model_id": "b1fa05d508d9ed81753a010738a20397",
+          "raw_sha256": "a700ce4cf1e25c9e88dcfa97e9a9f78d627d1326306c609ed6bc4a067889061e",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2255,
+          "unique_positions": 2255,
+          "source_faces": 8826,
+          "unique_faces": 4413,
+          "opposite_winding_pairs": 4413
+        },
+        {
+          "model_id": "c6c88ee9ea728a3220815abab29462c3",
+          "raw_sha256": "53f3efd662600fd1b32aef560c245edce20ddb5e20f0b365dcd2839cb5f731f5",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1904,
+          "unique_positions": 1904,
+          "source_faces": 7534,
+          "unique_faces": 3767,
+          "opposite_winding_pairs": 3767
+        },
+        {
+          "model_id": "d956f40d4b3cf48f7889725d46ad23",
+          "raw_sha256": "61f5506ea0da57c22b7dd7c3c76130237578100ac2dd30796632c99fd0f56056",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 269,
+          "unique_positions": 269,
+          "source_faces": 1116,
+          "unique_faces": 558,
+          "opposite_winding_pairs": 558
+        },
+        {
+          "model_id": "3855f5027ab422fae6ee52444763d57c",
+          "raw_sha256": "03656216b973290d1e4220482012ba0a4c4e1ba3d8f6e9137c2c600a8a4d8c97",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 20,
+          "unique_positions": 20,
+          "source_faces": 68,
+          "unique_faces": 34,
+          "opposite_winding_pairs": 34
+        },
+        {
+          "model_id": "55e68ac8c812b332ce1db673cf70420f",
+          "raw_sha256": "a7972dbe6027feeca48459eb9b1eec19cb1ea027eeb8760e707d7a50e9642e22",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 684,
+          "unique_positions": 684,
+          "source_faces": 1720,
+          "unique_faces": 860,
+          "opposite_winding_pairs": 860
+        },
+        {
+          "model_id": "73c40350f07efb92d207241113bee327",
+          "raw_sha256": "8d596ad698eaf4f05bb5c8f4375d3d09f62bd8d3454fe834fae4e515ca0f3de3",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "3b3f46308f2ad119988b934ce1e16bb7",
+          "raw_sha256": "5a2edb264ba36729d910d916e0c0ec61420a6d4614facbbf579a893d30db48b0",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "f8b0dcf0788e775db98f9e89101e3f14",
+          "raw_sha256": "861ba621b925b13c88bbf834ec315cc504c4362ce8548d1a6ce850b8565fcf90",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 2974,
+          "unique_positions": 2974,
+          "source_faces": 12740,
+          "unique_faces": 6370,
+          "opposite_winding_pairs": 6370
+        },
+        {
+          "model_id": "93900698e7d9ff4d104831d5b063e54b",
+          "raw_sha256": "6a014a7d1626536fd314230580f820e58e167ba0a48db588c5ac00a1e5e45bbc",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "3fe90423ef5b56386af2396cb8af8a8e",
+          "raw_sha256": "2c08893d51d1c1899c74dd630f15832952bdef0092259ca2efdabbcd34279a22",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "95b29837dd0209a413e18f148987464c",
+          "raw_sha256": "c4079554ff9bb08be6c4ad50381b4ad01b129a42d752789413cbc2d6ace4a8e0",
+          "eligible": false,
+          "reason": "Triangle has repeated positions"
+        },
+        {
+          "model_id": "707f0e44e935dd55edfd593a4f114036",
+          "raw_sha256": "52be6907565c2ab131372ff9e8b5df9dc7e7c293fbc2f73d281776f8b5568b25",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 13969,
+          "unique_positions": 13705,
+          "source_faces": 58708,
+          "unique_faces": 29354,
+          "opposite_winding_pairs": 29354
+        },
+        {
+          "model_id": "f6958e13ea65bd521b45df3fb820c9cc",
+          "raw_sha256": "79d13575decd3df3991e761ac6fb14dae0ae9046785f04a0fe2f7c2520643511",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "7f7ca259133096cc4d8df313232fc497",
+          "raw_sha256": "d6aa26d7a60b48a11d4c4987bcebd242f800c1c0bf5d63164931f4ce58a57318",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 12911,
+          "unique_positions": 12741,
+          "source_faces": 41716,
+          "unique_faces": 20858,
+          "opposite_winding_pairs": 20858
+        },
+        {
+          "model_id": "8df018bf733ff01cf00aae52edb0b7b",
+          "raw_sha256": "40fbd52aedee384c14e08267112827ebd093fbcb1a1222be72eee98e96d5e37a",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "8bd1d73922ebc098627a66821130f814",
+          "raw_sha256": "8cbe8e9c2392caba069ae04a7a92a80b1edb906c21d25d3d9c971c97e41b34f4",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1095,
+          "unique_positions": 1087,
+          "source_faces": 3976,
+          "unique_faces": 1988,
+          "opposite_winding_pairs": 1988
+        },
+        {
+          "model_id": "8d698e60c436d75cf398d0c5832df00e",
+          "raw_sha256": "724998004c263502b0b7c21729cbcc004f70354436dfd62539792ac26cfe382e",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 3666,
+          "unique_positions": 3666,
+          "source_faces": 8574,
+          "unique_faces": 4287,
+          "opposite_winding_pairs": 4287
+        },
+        {
+          "model_id": "be2df150c86b57d2c9db3276cf490d3d",
+          "raw_sha256": "13d56ea2c6784f8ae184c3029409681bc8b2b1a74abc2acf841b4ca4e685f634",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1460,
+          "unique_positions": 1460,
+          "source_faces": 5832,
+          "unique_faces": 2916,
+          "opposite_winding_pairs": 2916
+        },
+        {
+          "model_id": "3575177296452c98f149a4641e0b7067",
+          "raw_sha256": "4b652529c33a84f4711dbdeebdfc3e22654f0afa643e9a8fd15ab247bab0d8b5",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "b56efe51e12dfcd72c730e00f4721fb5",
+          "raw_sha256": "9ed05a28755317a63f4d01bbf779487eb62bf1b94cd4869d013e112d1d96b616",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1468,
+          "unique_positions": 1468,
+          "source_faces": 4708,
+          "unique_faces": 2354,
+          "opposite_winding_pairs": 2354
+        },
+        {
+          "model_id": "3a346d78102ca842b996cd669da05484",
+          "raw_sha256": "1fdf6d2be69855c71b372838ea3c20d9f85a70c100383134f973bcb0553d1a1c",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 1306,
+          "unique_positions": 1306,
+          "source_faces": 5312,
+          "unique_faces": 2656,
+          "opposite_winding_pairs": 2656
+        },
+        {
+          "model_id": "a50af511d8cbc8df520f563b6d5bc71a",
+          "raw_sha256": "c55fa18924c468cd469e3db8fce6f83ffbd53e9c2a0faf6eb31437a3f37892bd",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "48a2091454502770408d050f12518231",
+          "raw_sha256": "2006dfbd477ccc9cf13708c08e321a358892845d2b04df07c2540076dc37e45f",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 628,
+          "unique_positions": 628,
+          "source_faces": 2472,
+          "unique_faces": 1236,
+          "opposite_winding_pairs": 1236
+        },
+        {
+          "model_id": "6803540650949be89c4081063e213a15",
+          "raw_sha256": "10338045ccfb3485bdbe2871710a973a41f9c821ede04aa6bc2eebdb3e121f18",
+          "eligible": false,
+          "reason": "Duplicate triangle is not a single opposite-winding pair"
+        },
+        {
+          "model_id": "774214a85b87204c33dbc1ea1716bde",
+          "raw_sha256": "c268d79bb928520309852dba49d56afa6a6e12700e42686c7c5b7300347bcf3f",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 396,
+          "unique_positions": 396,
+          "source_faces": 1596,
+          "unique_faces": 798,
+          "opposite_winding_pairs": 798
+        },
+        {
+          "model_id": "908202c73ba60671c0d274eb53f065ff",
+          "raw_sha256": "cab26a38f866568fd7e1d60a571dc9a66c26358de31215a07dd417c4e7cef8d8",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 29032,
+          "unique_positions": 28868,
+          "source_faces": 114124,
+          "unique_faces": 57062,
+          "opposite_winding_pairs": 57062
+        },
+        {
+          "model_id": "469f794b77f3f82b5f1f3016f773503",
+          "raw_sha256": "2cf6a0685deb70687079a0c5279432b16bc4dac4c7144dc37e9c7143ad01f7da",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 7308,
+          "unique_positions": 7303,
+          "source_faces": 28492,
+          "unique_faces": 14246,
+          "opposite_winding_pairs": 14246
+        },
+        {
+          "model_id": "acf4daa2ed704ef36a27540a4ffd1b08",
+          "raw_sha256": "0398fbdf4c1d4f62230650c01f9b16a8efa3f8c8066c7e453bb69ce336fe7d2a",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 180,
+          "unique_positions": 180,
+          "source_faces": 712,
+          "unique_faces": 356,
+          "opposite_winding_pairs": 356
+        },
+        {
+          "model_id": "181d03027d30429dced68ac20944148",
+          "raw_sha256": "dc1956ea8aa901400d8ee251e5ed5534a8bdc424b14af871ff599ebd9a19b8b6",
+          "eligible": false,
+          "reason": "Initial experiment requires watertight, consistently wound geometry",
+          "source_positions": 18406,
+          "unique_positions": 18406,
+          "source_faces": 75656,
+          "unique_faces": 37828,
+          "opposite_winding_pairs": 37828
+        },
+        {
+          "model_id": "b03efb93acd16a49699abba79f165934",
+          "raw_sha256": "e8923ec372fb1b00a6115ed3cd322a247871252175cdae93bd4e8aa890d19907",
+          "eligible": true,
+          "source_positions": 174,
+          "unique_positions": 174,
+          "source_faces": 688,
+          "unique_faces": 344,
+          "opposite_winding_pairs": 344,
+          "faces": 344,
+          "vertices": 174,
+          "euler_number": 2,
+          "sha256": "9637a00bb738a9011cfed69cac8b4385a75a4e430689f2e3ed28ad0e9b632ee0",
+          "sign_checks": {
+            "outward_positive_fraction": 1.0,
+            "inward_negative_fraction": 0.99609375,
+            "surface_max_abs_sdf": 2.5401599046404044e-08
+          }
+        }
+      ]
+    }
+  }
+}

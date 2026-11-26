@@ -1,0 +1,591 @@
+{
+  "resolution": 128,
+  "domain": [
+    -1,
+    1
+  ],
+  "weight_seed": 0,
+  "torch": "2.15.0",
+  "cpu_threads": 1,
+  "queries_per_object": 4096,
+  "query_profile": "fresh equal-quarter common mixture",
+  "timing": "Seven interleaved timing rounds, 20 batches of 1024 per path per round after four warmups. Same shuffled queries for both methods. Build time reported separately.",
+  "results": [
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #129916",
+      "method": "mlp",
+      "checkpoint_sha256": "bf0ee0abc961d8ab6ab28cb15a3abfba6d5f61e74c9521de7f96671990f84548",
+      "probe_seed": 2026112600,
+      "build_seconds": 1.557077958015725,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.004298316314816475,
+      "grid_mae": 0.004307219758629799,
+      "mean_prediction_change": 9.367484017275274e-05,
+      "max_prediction_change": 0.001990983262658119,
+      "direct_mesh_topology": [
+        true,
+        1,
+        0
+      ],
+      "grid_mesh_topology": [
+        true,
+        1,
+        0
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 0.7859374978579581,
+      "direct_ms_repeats": [
+        0.7895541493780911,
+        0.7861666497774422,
+        0.7814603974111378,
+        0.7880707969889045,
+        0.7859374978579581,
+        0.7814917014911771,
+        0.7837521028704941
+      ],
+      "grid_ms_per_1024": 0.014927051961421967,
+      "grid_ms_repeats": [
+        0.01565625425428152,
+        0.015266705304384232,
+        0.014785409439355135,
+        0.013168749865144491,
+        0.015389546751976013,
+        0.014554208610206842,
+        0.014927051961421967
+      ]
+    },
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #129916",
+      "method": "learned",
+      "checkpoint_sha256": "abeef77bb68ac71f664fb938cfeb1c3e4a6454ec006b4cdc207179e2811319a4",
+      "probe_seed": 2026112600,
+      "build_seconds": 6.039596375077963,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.0036295857280492783,
+      "grid_mae": 0.003670769976451993,
+      "mean_prediction_change": 0.0001023038785206154,
+      "max_prediction_change": 0.0017382304649800062,
+      "direct_mesh_topology": [
+        true,
+        1,
+        0
+      ],
+      "grid_mesh_topology": [
+        true,
+        1,
+        0
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 3.2033812487497926,
+      "direct_ms_repeats": [
+        3.205589600838721,
+        3.1976291560567915,
+        3.204987500794232,
+        3.1966457958333194,
+        3.2068521017208695,
+        3.2033812487497926,
+        3.196247899904847
+      ],
+      "grid_ms_per_1024": 0.014891696628183126,
+      "grid_ms_repeats": [
+        0.015689595602452755,
+        0.014691706746816635,
+        0.015585450455546379,
+        0.010262499563395977,
+        0.014722906053066254,
+        0.015068752691149712,
+        0.014891696628183126
+      ]
+    },
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #95497",
+      "method": "mlp",
+      "checkpoint_sha256": "b7d7c063ff5295b6da14fee4986ed80f38f77683b7aeeb932b4153fcd96e14e9",
+      "probe_seed": 2026112601,
+      "build_seconds": 1.554104584036395,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.005046856123954058,
+      "grid_mae": 0.005282367579638958,
+      "mean_prediction_change": 0.0008601197623647749,
+      "max_prediction_change": 0.004716384690254927,
+      "direct_mesh_topology": [
+        true,
+        7,
+        10
+      ],
+      "grid_mesh_topology": [
+        true,
+        7,
+        10
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 0.7899520453065634,
+      "direct_ms_repeats": [
+        0.7943395990878344,
+        0.7899520453065634,
+        0.7963457959704101,
+        0.7853750023059547,
+        0.7886062492616475,
+        0.7900583441369236,
+        0.7840999984182417
+      ],
+      "grid_ms_per_1024": 0.013543746899813414,
+      "grid_ms_repeats": [
+        0.013347901403903961,
+        0.013466703239828348,
+        0.014904153067618608,
+        0.010947941336780787,
+        0.013543746899813414,
+        0.013945845421403646,
+        0.013818754814565182
+      ]
+    },
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #95497",
+      "method": "learned",
+      "checkpoint_sha256": "393da54378d9e533fdb44f6a53ee856ecba1a64c255c64fd1ca9c1a2abb696c3",
+      "probe_seed": 2026112601,
+      "build_seconds": 6.1029406250454485,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.005107301287353039,
+      "grid_mae": 0.005143485497683287,
+      "mean_prediction_change": 0.0009486100170761347,
+      "max_prediction_change": 0.004923058673739433,
+      "direct_mesh_topology": [
+        true,
+        6,
+        2
+      ],
+      "grid_mesh_topology": [
+        true,
+        6,
+        2
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 3.2280396088026464,
+      "direct_ms_repeats": [
+        3.2288145972415805,
+        3.2271479023620486,
+        3.233299998100847,
+        3.22673125192523,
+        3.2232396071776748,
+        3.23305205674842,
+        3.2280396088026464
+      ],
+      "grid_ms_per_1024": 0.01384584465995431,
+      "grid_ms_repeats": [
+        0.014004146214574575,
+        0.01384584465995431,
+        0.013854156713932753,
+        0.013358297292143106,
+        0.013477099128067493,
+        0.01677710097283125,
+        0.013816694263368845
+      ]
+    },
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #276935",
+      "method": "mlp",
+      "checkpoint_sha256": "e5af48fe521b9eea2a32643ca1e3e00455ac4275b671a4a9dbceb8cb6f9aab1d",
+      "probe_seed": 2026112602,
+      "build_seconds": 1.5528245421592146,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.01646844483911991,
+      "grid_mae": 0.01635276898741722,
+      "mean_prediction_change": 0.00034016306744888425,
+      "max_prediction_change": 0.003093155100941658,
+      "direct_mesh_topology": [
+        true,
+        3,
+        -24
+      ],
+      "grid_mesh_topology": [
+        true,
+        3,
+        -24
+      ],
+      "source_topology": [
+        true,
+        1,
+        -36
+      ],
+      "direct_ms_per_1024": 0.7918103947304189,
+      "direct_ms_repeats": [
+        0.7917750044725835,
+        0.7918103947304189,
+        0.7873125025071204,
+        0.7823479012586176,
+        0.793243758380413,
+        0.7920395466499031,
+        0.7924687466584146
+      ],
+      "grid_ms_per_1024": 0.014825002290308475,
+      "grid_ms_repeats": [
+        0.014539598487317562,
+        0.016022904310375452,
+        0.01464375527575612,
+        0.009893754031509161,
+        0.015350000467151403,
+        0.014825002290308475,
+        0.020054203923791647
+      ]
+    },
+    {
+      "dataset": "Thingi10K",
+      "object": "Thingi10K #276935",
+      "method": "learned",
+      "checkpoint_sha256": "707db4b99fc851264b2a7278e5a9e90301ca93c24dfba778783a92f578b4fbef",
+      "probe_seed": 2026112602,
+      "build_seconds": 6.036930500064045,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.01565464586019516,
+      "grid_mae": 0.01562577858567238,
+      "mean_prediction_change": 0.000376587500795722,
+      "max_prediction_change": 0.0031625796109437943,
+      "direct_mesh_topology": [
+        true,
+        1,
+        -28
+      ],
+      "grid_mesh_topology": [
+        true,
+        1,
+        -28
+      ],
+      "source_topology": [
+        true,
+        1,
+        -36
+      ],
+      "direct_ms_per_1024": 3.2117979018948972,
+      "direct_ms_repeats": [
+        3.2171749975532293,
+        3.2147062476724386,
+        3.2115937559865415,
+        3.221422911155969,
+        3.1996562494896352,
+        3.2117979018948972,
+        3.1959541491232812
+      ],
+      "grid_ms_per_1024": 0.016483303625136614,
+      "grid_ms_repeats": [
+        0.017885398119688034,
+        0.016122893430292606,
+        0.016864598728716373,
+        0.009872904047369957,
+        0.016483303625136614,
+        0.01650204649195075,
+        0.01628749305382371
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "mug",
+      "method": "mlp",
+      "checkpoint_sha256": "ee306c4a37b575fceddcca51d77240e01c2b5ff8b8ed4da8008fc1b74223da45",
+      "probe_seed": 2026112603,
+      "build_seconds": 1.5854564579203725,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.01146654598414898,
+      "grid_mae": 0.011444431729614735,
+      "mean_prediction_change": 0.00024084637698251754,
+      "max_prediction_change": 0.003353634849190712,
+      "direct_mesh_topology": [
+        true,
+        2,
+        2
+      ],
+      "grid_mesh_topology": [
+        true,
+        2,
+        2
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 0.7894812501035631,
+      "direct_ms_repeats": [
+        0.7846770458854735,
+        0.7897458039224148,
+        0.7864604471251369,
+        0.790995848365128,
+        0.7902729092165828,
+        0.7894812501035631,
+        0.7768937502987683
+      ],
+      "grid_ms_per_1024": 0.01509165158495307,
+      "grid_ms_repeats": [
+        0.013706251047551632,
+        0.01509165158495307,
+        0.015241699293255806,
+        0.014914607163518667,
+        0.01585000427439809,
+        0.014129152987152338,
+        0.01702294684946537
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "mug",
+      "method": "learned",
+      "checkpoint_sha256": "351717c0a91b8a007959fa5c1abe46d38fd0a0752682c37bc8cc6324b3716406",
+      "probe_seed": 2026112603,
+      "build_seconds": 6.004374125041068,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.013104940764605999,
+      "grid_mae": 0.012973103672266006,
+      "mean_prediction_change": 0.00029913592152297497,
+      "max_prediction_change": 0.002590407617390156,
+      "direct_mesh_topology": [
+        false,
+        1,
+        -7
+      ],
+      "grid_mesh_topology": [
+        false,
+        1,
+        -7
+      ],
+      "source_topology": [
+        true,
+        1,
+        0
+      ],
+      "direct_ms_per_1024": 3.1929062446579337,
+      "direct_ms_repeats": [
+        3.208783350419253,
+        3.203762508928776,
+        3.192783345002681,
+        3.1950020929798484,
+        3.182945807930082,
+        3.1929062446579337,
+        3.187943750526756
+      ],
+      "grid_ms_per_1024": 0.014770857524126768,
+      "grid_ms_repeats": [
+        0.01680415589362383,
+        0.014645839110016823,
+        0.016406248323619366,
+        0.011477095540612936,
+        0.015647942200303078,
+        0.014770857524126768,
+        0.014495849609375
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "can",
+      "method": "mlp",
+      "checkpoint_sha256": "18ff31c4a2aefbf33ab024e35244d12f11adc5e005960a3a837d67138774d206",
+      "probe_seed": 2026112604,
+      "build_seconds": 1.5488984999246895,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.003326327772811055,
+      "grid_mae": 0.0033228991087526083,
+      "mean_prediction_change": 8.722040365682915e-05,
+      "max_prediction_change": 0.001392066478729248,
+      "direct_mesh_topology": [
+        true,
+        1,
+        2
+      ],
+      "grid_mesh_topology": [
+        true,
+        1,
+        2
+      ],
+      "source_topology": [
+        true,
+        1,
+        2
+      ],
+      "direct_ms_per_1024": 0.787437497638166,
+      "direct_ms_repeats": [
+        0.788033299613744,
+        0.7880354067310691,
+        0.7857958436943591,
+        0.787437497638166,
+        0.7833666983060539,
+        0.7884000078774989,
+        0.7839291938580573
+      ],
+      "grid_ms_per_1024": 0.015049998182803392,
+      "grid_ms_repeats": [
+        0.015810446348041296,
+        0.015674997121095657,
+        0.015049998182803392,
+        0.013816647697240114,
+        0.015622901264578104,
+        0.014891650062054396,
+        0.015004153829067945
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "can",
+      "method": "learned",
+      "checkpoint_sha256": "1c2a9ffda9798bb483e1a5b3177a2b78d52f6d6871665eee1bdf92bedbeb2634",
+      "probe_seed": 2026112604,
+      "build_seconds": 6.054142958018929,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.002343670930713415,
+      "grid_mae": 0.0023508421145379543,
+      "mean_prediction_change": 8.938246173784137e-05,
+      "max_prediction_change": 0.0011065900325775146,
+      "direct_mesh_topology": [
+        true,
+        1,
+        2
+      ],
+      "grid_mesh_topology": [
+        true,
+        1,
+        2
+      ],
+      "source_topology": [
+        true,
+        1,
+        2
+      ],
+      "direct_ms_per_1024": 3.214731242042035,
+      "direct_ms_repeats": [
+        3.2179875066503882,
+        3.2213395927101374,
+        3.213454142678529,
+        3.2050437526777387,
+        3.2065562554635108,
+        3.214731242042035,
+        3.2151291496120393
+      ],
+      "grid_ms_per_1024": 0.015335401985794306,
+      "grid_ms_repeats": [
+        0.016262498684227467,
+        0.017818750347942114,
+        0.015335401985794306,
+        0.01087499549612403,
+        0.015560444444417953,
+        0.015314598567783833,
+        0.015225005336105824
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "bathtub",
+      "method": "mlp",
+      "checkpoint_sha256": "3047fd29976e8e43c71d460e137a57b51984e5007bb8d5f69d639b398bc32443",
+      "probe_seed": 2026112605,
+      "build_seconds": 1.5802916660904884,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.0051070754416286945,
+      "grid_mae": 0.005383654031902552,
+      "mean_prediction_change": 0.002478826092556119,
+      "max_prediction_change": 0.009561105631291866,
+      "direct_mesh_topology": [
+        true,
+        100,
+        126
+      ],
+      "grid_mesh_topology": [
+        true,
+        100,
+        126
+      ],
+      "source_topology": [
+        true,
+        1,
+        -2
+      ],
+      "direct_ms_per_1024": 0.7940520998090506,
+      "direct_ms_repeats": [
+        0.7946146070025861,
+        0.7940520998090506,
+        0.7874041562899947,
+        0.7940875017084181,
+        0.7971458020620048,
+        0.7860687444917858,
+        0.793237506877631
+      ],
+      "grid_ms_per_1024": 0.01337914727628231,
+      "grid_ms_repeats": [
+        0.013054150622338057,
+        0.013347901403903961,
+        0.013672898057848215,
+        0.01621665433049202,
+        0.01337914727628231,
+        0.013056246098130941,
+        0.013393745757639408
+      ]
+    },
+    {
+      "dataset": "ShapeNet",
+      "object": "bathtub",
+      "method": "learned",
+      "checkpoint_sha256": "81d2478dd0e49e4ba3f4b1ae024e94371838227c1fafc34988be90b4ea14527d",
+      "probe_seed": 2026112605,
+      "build_seconds": 6.117147375131026,
+      "grid_bytes": 8388608,
+      "direct_mae": 0.005867179948836565,
+      "grid_mae": 0.0066721574403345585,
+      "mean_prediction_change": 0.0019988014828413725,
+      "max_prediction_change": 0.009906476363539696,
+      "direct_mesh_topology": [
+        true,
+        16,
+        4
+      ],
+      "grid_mesh_topology": [
+        true,
+        16,
+        4
+      ],
+      "source_topology": [
+        true,
+        1,
+        -2
+      ],
+      "direct_ms_per_1024": 3.200099989771843,
+      "direct_ms_repeats": [
+        3.209835395682603,
+        3.216695843730122,
+        3.1940249959006906,
+        3.198795858770609,
+        3.2230520504526794,
+        3.200099989771843,
+        3.1853312510065734
+      ],
+      "grid_ms_per_1024": 0.013502105139195919,
+      "grid_ms_repeats": [
+        0.015854148659855127,
+        0.013352045789361,
+        0.013772898819297552,
+        0.009689596481621265,
+        0.01372914994135499,
+        0.013439590111374855,
+        0.013502105139195919
+      ]
+    }
+  ]
+}

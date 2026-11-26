@@ -1,0 +1,116 @@
+{
+  "purpose": "Thin-wall gating mechanism: test normal/tangent separation and thickness caps before integrating learned content or residual experts. No training and no claim of original novelty or task-level reconstruction superiority.",
+  "modes": {
+    "isotropic": {
+      "tangent_sigma": 0.35,
+      "normal_sigma": 0.35
+    },
+    "anisotropic": {
+      "tangent_sigma": 0.35,
+      "normal_sigma": 0.05
+    },
+    "thickness-anisotropic": {
+      "tangent_sigma": 0.35,
+      "normal_sigma": "min(0.05,0.25*local_thickness)"
+    },
+    "thickness-isotropic": {
+      "tangent_sigma": "min(0.05,0.25*local_thickness)",
+      "normal_sigma": "min(0.05,0.25*local_thickness)"
+    }
+  },
+  "alpha": 0.25,
+  "thicknesses": [
+    0.2,
+    0.08,
+    0.04,
+    0.02,
+    0.01
+  ],
+  "geometry_sampling_seeds": [
+    0,
+    1,
+    2
+  ],
+  "plane": {
+    "full_thickness_t": true,
+    "true_sdf": "abs(z)-t/2",
+    "anchors": "4x4 matched grid on each plane; tangent coordinates [-.45,-.15,.15,.45]",
+    "surface_probe_points": 512,
+    "offset_fraction_of_t": 0.1,
+    "root_domain": [
+      -1.0,
+      1.0
+    ],
+    "root_solver": "two-sided brentq plus analytic tanh identity",
+    "pair_formula": "z*tanh((t/2)*z/sigma_normal**2)-t/2"
+  },
+  "shell": {
+    "outer_radius": 0.6,
+    "true_sdf": "abs(norm(x)-(R-t/2))-t/2",
+    "experts_total": [
+      32,
+      128,
+      512
+    ],
+    "anchors": "matched Fibonacci directions on inner/outer spheres; seeded random rotation; no jitter across paired sheets",
+    "expert_values": [
+      "tangent-plane",
+      "exact-sheet"
+    ],
+    "rays": 16,
+    "surface_probe_directions": 512,
+    "distance_probe_queries": 2048,
+    "profile_radii": "union of257 global radii [0.05,0.95] and513 radii [R-3t,R+2t], clipped lower bound0.01",
+    "root_rule": "count all sign crossings, linearly interpolate brackets; exactly two roots with each error<=0.05*t and thickness relative error<=0.05",
+    "offset_fraction_of_t": 0.1,
+    "slice": {
+      "thickness": 0.04,
+      "experts_total": 128,
+      "seed": 0,
+      "resolution": 257,
+      "range": [
+        -0.8,
+        0.8
+      ]
+    },
+    "coverage_diagnostic": "R*(1-max_direction_dot)/t on shell probe directions; identify curvature-offset versus thickness regime"
+  },
+  "counts": {
+    "plane_cells": 60,
+    "shell_cells": 180,
+    "shell_fields": 360
+  },
+  "acceptance": "Plane cap methods must preserve two true boundaries to relative thickness error<=0.005; shell success is separately reported by16-ray criterion, not whole-mesh topology. Do not silently promote plane success to curved surfaces.",
+  "output_dtype": "float64 CPU one thread, fixed gates and zero residuals",
+  "stop_rule": "One fixed sweep; no outcome-based changes to alpha/bandwidth/anchors, no mesh repair, no trained-method performance claim. All failures retained.",
+  "frozen_test_policy": "Never load or tune on multiseed-step8 final-query arrays or metrics; use only new analytic development shapes with known geometry. Analytic thickness is an ideal supplied prior for mechanism study, not an estimated real-mesh feature.",
+  "legacy_source_sha256": {
+    "sdf_project/run_study.py": "19d602d3d4d9423b1e6cc52f2ea6cbc48c82be849eb9b115e8b8a89bd24da1fa",
+    "sdf_project/journal.py": "16034fbf60b345e24499eb666380e292ab68ecb565b6563cdc52d0ecbfaa800b",
+    "sdf_project/models.py": "b6c140eb46224085abbf08c0b167e8e58403be7f0c052cdf8b594dfe2b1171fb",
+    "sdf_project/kernel_model.py": "dcd72e4ae0ae0ec93a54c77db48db28ecd5ce2c9584f4c800c24ef9b4d8e8c61",
+    "sdf_project/diagnostics.py": "3612e1862aa0f8af42bd16a313d436c9c8d3ff2e57eaa10bbbee79449c5af2a1",
+    "sdf_project/anchor_metrics.py": "a991ead6859b86a9f0c81b0b3fae2a5cc2e44bf0ac45a74b7351e274877be28c",
+    "sdf_project/__init__.py": "76ccaa8d00e378960c8ab5843752e8ff9e899bc2c8ed079f0fd491ead689a91c",
+    "sdf_project/mesh_evaluation.py": "33fcc96e41acaf0da952976b99e3fe1fc1fe9673318513d0d6dc8e76a395c459",
+    "sdf_project/fetch_example.py": "6866f855feefb20dc4192f9158495c765f3c1388ccd207a888f61600a26c3005",
+    "sdf_project/mesh_data.py": "5337a51bdb7c696aa0e8b7b80cbcd8b3db0ea1f9cc96ad63e0c9e938773940b8",
+    "sdf_project/geometry.py": "6907ac30ef77b75c9a21eb9b9a56ba3eaf9f79ea7742975b40127b35f96f6aa2",
+    "sdf_project/train.py": "f33795c43ff4a6992910ae34e150fea92d976ddb1be2ea997dcfeea674852eac",
+    "sdf_project/prepare_mesh.py": "082db678a41d37fa45f87884db72cbe65902bc696ff5441f83566578a82c3af6",
+    "sdf_project/evaluate.py": "75aa026ba949357ad835d9a620438622153384d826347a899711d29517386d26",
+    "sdf_project/study.py": "f1bdbd44640bf28c595f0290d6c3ac35f03b7efbcdf90d86b4e7be872ae0001c",
+    "sdf_project/linear_attention.py": "267ac90b451adb06242b4aba0be7659eb18be2b4b9d570f867636e2f9102d73c",
+    "sdf_project/benchmark_kernel.py": "c56b02d530695c1581434c12c713def87cff5ef1f14b3d8d8ac748def8c1272e"
+  },
+  "prior_art_references": [
+    {
+      "title": "Neural Experts",
+      "url": "https://papers.nips.cc/paper_files/paper/2024/hash/b83fae17d73b079b1b98ab200276db9f-Abstract-Conference.html"
+    },
+    {
+      "title": "Anisotropic Kernels for Neural Implicit Surface Reconstruction",
+      "url": "https://openjournals.uwaterloo.ca/vsl/article/view/7135"
+    }
+  ]
+}

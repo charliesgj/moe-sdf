@@ -1,0 +1,74 @@
+{
+  "models": [
+    {
+      "name": "mlp",
+      "model": "baseline",
+      "width": 99,
+      "depth": 3
+    },
+    {
+      "name": "distance",
+      "model": "moe",
+      "width": 32,
+      "depth": 2
+    },
+    {
+      "name": "content",
+      "model": "attention",
+      "attention_mode": "content",
+      "width": 32,
+      "depth": 2
+    },
+    {
+      "name": "learned",
+      "model": "attention",
+      "attention_mode": "learned",
+      "width": 32,
+      "depth": 2
+    },
+    {
+      "name": "kernel",
+      "model": "kernel",
+      "width": 120,
+      "depth": 2
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 4000,
+  "threads": 1,
+  "device": "cpu",
+  "experts": 16,
+  "anchors": "fps",
+  "batch_size": 256,
+  "grad_batch_size": 64,
+  "lr": 0.001,
+  "validation_every": 100,
+  "evaluation_samples": 4096,
+  "grid_resolution": 64,
+  "loss_weights": {
+    "sdf": 1.0,
+    "eikonal": 0.05,
+    "surface": 0.1,
+    "normal": 0.01
+  },
+  "query_width": 32,
+  "attention_dim": 16,
+  "attention_temperature": 4.0,
+  "kernel_features": 16,
+  "residual_features": 32,
+  "feature_floor": 0.0001,
+  "candidate_order_sha256": "80ea69d1647eda4146fdf58eb0ef1aead0e4bbe3cd3a0bdb25d8e280d9e01dd1",
+  "initial_sigma": 0.35,
+  "notes": [
+    "three new objects from distinct Thing IDs",
+    "fresh per-object data seeds 1042/1142/1242; optimizer seeds 0/1/2",
+    "baseline width99 gives20296 parameters, exactly matching kernel; all families within4.7%",
+    "no search/tuning after test outcomes",
+    "do not drop reconstruction failures from denominators",
+    "macro mean gives equal object weight; report within-object seed sample SD separately from between-object sample SD"
+  ]
+}

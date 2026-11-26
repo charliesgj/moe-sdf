@@ -1,0 +1,8 @@
+{
+  "trained_kernel_checkpoints": 9,
+  "queries_per_checkpoint": 97,
+  "rng_seed": 20261125,
+  "dtype": "float64",
+  "max_abs_field_error": 4.440892098500626e-16,
+  "max_abs_input_gradient_error": 1.7763568394002505e-15
+}

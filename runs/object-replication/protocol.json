@@ -1,0 +1,147 @@
+{
+  "dataset": "Thingi10K and ShapeNetCore v2 replication",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "steps": 12000,
+  "resolution": 128,
+  "counts": {
+    "train": 32768,
+    "eval": 4096,
+    "surface": 8192
+  },
+  "models": {
+    "mlp": [
+      "--model",
+      "baseline",
+      "--width",
+      "99",
+      "--depth",
+      "3"
+    ],
+    "learned": [
+      "--model",
+      "attention",
+      "--width",
+      "32",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--attention-mode",
+      "learned"
+    ]
+  },
+  "objects": [
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "129916",
+      "category": "Thingi10K #129916",
+      "thing_id": 48377,
+      "name": "Tamiya M-series Mini Cooper",
+      "author": "apdesigns",
+      "license": "Creative Commons - Attribution",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/129916.stl",
+      "face_range": [
+        200,
+        499
+      ],
+      "raw_sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+      "sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+      "raw_path": "thingi/129916.stl",
+      "path": "thingi/129916.stl"
+    },
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "95497",
+      "category": "Thingi10K #95497",
+      "thing_id": 33096,
+      "name": "Maths cookie cutter set",
+      "author": "mrbenbritton",
+      "license": "Creative Commons - Attribution",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/95497.stl",
+      "face_range": [
+        500,
+        1499
+      ],
+      "raw_sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+      "sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+      "raw_path": "thingi/95497.stl",
+      "path": "thingi/95497.stl"
+    },
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "276935",
+      "category": "Thingi10K #276935",
+      "thing_id": 135718,
+      "name": "Involute Blower",
+      "author": "Benjamin",
+      "license": "GNU - GPL",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/276935.stl",
+      "face_range": [
+        1500,
+        3000
+      ],
+      "raw_sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+      "sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+      "raw_path": "thingi/276935.stl",
+      "path": "thingi/276935.stl"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "mug",
+      "synset": "03797390",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "archive": "03797390.zip",
+      "member": "03797390/d0a3fdd33c7e1eb040bc4e38b9ba163e/models/model_normalized.obj",
+      "raw_sha256": "9949406a9396ebbcfe0447bb7236722b49aa07319b9b711a049e53a9d596756b",
+      "raw_path": "shape/03797390/d0a3fdd33c7e1eb040bc4e38b9ba163e/model_normalized.obj",
+      "sha256": "4e8dda253f98f868579d1cbcd49e412497a0c233389d724915cf1e03f7c18ede",
+      "path": "shape/03797390/d0a3fdd33c7e1eb040bc4e38b9ba163e/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "can",
+      "synset": "02946921",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "archive": "02946921.zip",
+      "member": "02946921/129880fda38f3f2ba1ab68e159bfb347/models/model_normalized.obj",
+      "raw_sha256": "bf4814f92cb784f25c505eb95058636cbda763858193ca2f954cbaa183dcae40",
+      "raw_path": "shape/02946921/129880fda38f3f2ba1ab68e159bfb347/model_normalized.obj",
+      "sha256": "5c96adaefb4a7882d844dfd65b5972a72fb2ac387d6d2a8451c66e0166246f23",
+      "path": "shape/02946921/129880fda38f3f2ba1ab68e159bfb347/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "bathtub",
+      "synset": "02808440",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "archive": "02808440.zip",
+      "member": "02808440/d917f63efd341a0f54d7082b34825ef0/models/model_normalized.obj",
+      "raw_sha256": "ce8ff86ed9e61558bc150fb873402646c29d8c573362c558e6d0e91519cb2224",
+      "raw_path": "shape/02808440/d917f63efd341a0f54d7082b34825ef0/model_normalized.obj",
+      "sha256": "d33347494132b3083dc0fb11e43b11a9dddb6700a4e754637f3b1f3101f6e530",
+      "path": "shape/02808440/d917f63efd341a0f54d7082b34825ef0/geometry.obj"
+    }
+  ],
+  "source_sha256": [
+    "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+    "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+    "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+    "4e8dda253f98f868579d1cbcd49e412497a0c233389d724915cf1e03f7c18ede",
+    "5c96adaefb4a7882d844dfd65b5972a72fb2ac387d6d2a8451c66e0166246f23",
+    "d33347494132b3083dc0fb11e43b11a9dddb6700a4e754637f3b1f3101f6e530"
+  ],
+  "training_workers": 6,
+  "data_seed_base": 26112501
+}

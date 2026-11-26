@@ -1,0 +1,135 @@
+{
+  "plan_sha256": "9c5f3748dcb6cabf99bfec8b1eb41335bd1bd8656eca8dc299d8e8f0ea11bf9e",
+  "input_manifest_sha256": "00e5f6085053b3c9f93ac3a8c8d136c0d86862da31eb6629ac81633277546b20",
+  "objects": [
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "bowl",
+      "synset": "02880940",
+      "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+      "archive": "02880940.zip",
+      "member": "02880940/c399bfee7f25f0ff95aab58c1db71c10/models/model_normalized.obj",
+      "raw_sha256": "5f30c665033bc246241568985551c7daf19f2bb08f42fd6b142e6b76ce4c90b7",
+      "raw_path": "02880940/c399bfee7f25f0ff95aab58c1db71c10/model_normalized.obj",
+      "sha256": "574a6d3d48ef1a0c34e4bb2e9047b1c5c67ce7f75cc45b7b0194fed2b1e07203",
+      "path": "02880940/c399bfee7f25f0ff95aab58c1db71c10/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "mug",
+      "synset": "03797390",
+      "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+      "archive": "03797390.zip",
+      "member": "03797390/5ef0c4f8c0884a24762241154bf230ce/models/model_normalized.obj",
+      "raw_sha256": "6f2f8ca863b0dea8077e70a8c02fc5bf152909ad4335c7064c7859c550da234b",
+      "raw_path": "03797390/5ef0c4f8c0884a24762241154bf230ce/model_normalized.obj",
+      "sha256": "bbbe6dcb0b4faac2ddcbfad22e90d2d394612cf36aae90857836e0aded30d63d",
+      "path": "03797390/5ef0c4f8c0884a24762241154bf230ce/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "bathtub",
+      "synset": "02808440",
+      "model_id": "63c4c61e156c25d23321831d2245cf06",
+      "archive": "02808440.zip",
+      "member": "02808440/63c4c61e156c25d23321831d2245cf06/models/model_normalized.obj",
+      "raw_sha256": "e203ddd1ba0f4757ec397bdf4b6e45d063b1ee32717f2458b2918606805ecb0b",
+      "raw_path": "02808440/63c4c61e156c25d23321831d2245cf06/model_normalized.obj",
+      "sha256": "ee4ee8747c66ad48568cd3ac1c23ab38ef1ca14c8953a66e7dc6ec6bfd040666",
+      "path": "02808440/63c4c61e156c25d23321831d2245cf06/geometry.obj"
+    }
+  ],
+  "geometry": {
+    "bowl": {
+      "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+      "selection_rank": 9,
+      "distinct_source_triangles": 672,
+      "raw_sha256": "5f30c665033bc246241568985551c7daf19f2bb08f42fd6b142e6b76ce4c90b7",
+      "geometry_sha256": "574a6d3d48ef1a0c34e4bb2e9047b1c5c67ce7f75cc45b7b0194fed2b1e07203"
+    },
+    "mug": {
+      "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+      "selection_rank": 8,
+      "distinct_source_triangles": 1196,
+      "raw_sha256": "6f2f8ca863b0dea8077e70a8c02fc5bf152909ad4335c7064c7859c550da234b",
+      "geometry_sha256": "bbbe6dcb0b4faac2ddcbfad22e90d2d394612cf36aae90857836e0aded30d63d"
+    },
+    "bathtub": {
+      "model_id": "63c4c61e156c25d23321831d2245cf06",
+      "selection_rank": 209,
+      "distinct_source_triangles": 4780,
+      "raw_sha256": "e203ddd1ba0f4757ec397bdf4b6e45d063b1ee32717f2458b2918606805ecb0b",
+      "geometry_sha256": "ee4ee8747c66ad48568cd3ac1c23ab38ef1ca14c8953a66e7dc6ec6bfd040666"
+    }
+  },
+  "fits": {
+    "methods": [
+      "mlp",
+      "learned",
+      "kernel"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "distance_loss": "scaled-huber",
+    "steps": 12000,
+    "expected_cells": 27,
+    "grid_resolution": 128
+  },
+  "model_args": {
+    "mlp": [
+      "--model",
+      "baseline",
+      "--width",
+      "99",
+      "--depth",
+      "3"
+    ],
+    "learned": [
+      "--model",
+      "attention",
+      "--width",
+      "32",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--attention-mode",
+      "learned"
+    ],
+    "kernel": [
+      "--model",
+      "kernel",
+      "--width",
+      "120",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--kernel-features",
+      "16",
+      "--residual-features",
+      "32",
+      "--query-width",
+      "32",
+      "--feature-floor",
+      "0.0001"
+    ]
+  },
+  "source_sha256": {
+    "sdf_project/train.py": "4a2cc6ae5c18f1acfb2e2f22a01278f791687b7b44ed00073ff89ced3304b23f",
+    "sdf_project/models.py": "b6c140eb46224085abbf08c0b167e8e58403be7f0c052cdf8b594dfe2b1171fb",
+    "sdf_project/kernel_model.py": "dcd72e4ae0ae0ec93a54c77db48db28ecd5ce2c9584f4c800c24ef9b4d8e8c61",
+    "runs/shapenet-extension/compare.py": "501effc3c4f8121c37f1c4f3372870abb85333ae399a28d9c53dfd3035565c54",
+    "runs/shapenet-kernel-round/train_study.py": "49563fc70c7f57c758df6ec54dfe14390383436ff9e43a24fd7fce6e5f23ebee"
+  }
+}

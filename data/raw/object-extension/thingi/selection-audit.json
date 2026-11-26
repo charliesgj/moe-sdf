@@ -1,0 +1,95 @@
+[
+  {
+    "face_range": [
+      200,
+      499
+    ],
+    "checked": [
+      {
+        "model_id": "40311",
+        "thing_id": 12476,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "129916",
+        "thing_id": 48377,
+        "rank": 2,
+        "eligible": true,
+        "raw_sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+        "faces": 416,
+        "vertices": 208,
+        "euler_number": 0,
+        "sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 3.126129399788624e-08
+        }
+      }
+    ]
+  },
+  {
+    "face_range": [
+      500,
+      1499
+    ],
+    "checked": [
+      {
+        "model_id": "1536353",
+        "thing_id": 950452,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "95497",
+        "thing_id": 33096,
+        "rank": 2,
+        "eligible": true,
+        "raw_sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+        "faces": 1422,
+        "vertices": 711,
+        "euler_number": 0,
+        "sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 2.973992607735454e-08
+        }
+      }
+    ]
+  },
+  {
+    "face_range": [
+      1500,
+      3000
+    ],
+    "checked": [
+      {
+        "model_id": "472082",
+        "thing_id": 259005,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "276935",
+        "thing_id": 135718,
+        "rank": 2,
+        "eligible": true,
+        "raw_sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+        "faces": 2608,
+        "vertices": 1268,
+        "euler_number": -36,
+        "sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 3.333732578880699e-08
+        }
+      }
+    ]
+  }
+]

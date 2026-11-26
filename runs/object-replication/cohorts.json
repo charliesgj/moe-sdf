@@ -1,0 +1,505 @@
+{
+  "datasets": {
+    "Thingi10K": {
+      "original": {
+        "object_count": 3,
+        "paired_cells": 9,
+        "mlp": {
+          "mae": 0.004448728221986029,
+          "broad_near_mae": 0.004544914907051457,
+          "median_cpu_ms": 0.7837594848954015,
+          "topology_matches": 6
+        },
+        "learned": {
+          "mae": 0.004206853660030497,
+          "broad_near_mae": 0.004787254405932293,
+          "median_cpu_ms": 3.220842129343914,
+          "topology_matches": 6
+        },
+        "change_pct": {
+          "mae": -5.4369372523177635,
+          "broad_near_mae": 5.3321020049208245
+        },
+        "latency_ratio": 4.109477705107147,
+        "lower_pairs": {
+          "mae": 7,
+          "broad_near_mae": 3
+        },
+        "lower_objects": {
+          "mae": 3,
+          "broad_near_mae": 0
+        }
+      },
+      "replication": {
+        "object_count": 3,
+        "paired_cells": 9,
+        "mlp": {
+          "mae": 0.008087676303047272,
+          "broad_near_mae": 0.010295916115865111,
+          "median_cpu_ms": 0.9972291597579087,
+          "topology_matches": 3
+        },
+        "learned": {
+          "mae": 0.007975915007086264,
+          "broad_near_mae": 0.009441912898586856,
+          "median_cpu_ms": 3.9801104188275835,
+          "topology_matches": 3
+        },
+        "change_pct": {
+          "mae": -1.381871526174927,
+          "broad_near_mae": -8.29458212040316
+        },
+        "latency_ratio": 3.991169311368523,
+        "lower_pairs": {
+          "mae": 5,
+          "broad_near_mae": 6
+        },
+        "lower_objects": {
+          "mae": 2,
+          "broad_near_mae": 2
+        }
+      },
+      "all_six": {
+        "object_count": 6,
+        "paired_cells": 18,
+        "mlp": {
+          "mae": 0.00626820226251665,
+          "broad_near_mae": 0.007420415511458284,
+          "median_cpu_ms": 0.8904943223266552,
+          "topology_matches": 9
+        },
+        "learned": {
+          "mae": 0.006091384333558381,
+          "broad_near_mae": 0.007114583652259574,
+          "median_cpu_ms": 3.6004762740857488,
+          "topology_matches": 9
+        },
+        "change_pct": {
+          "mae": -2.8208714644648136,
+          "broad_near_mae": -4.1214923709657185
+        },
+        "latency_ratio": 4.043233273715367,
+        "lower_pairs": {
+          "mae": 12,
+          "broad_near_mae": 9
+        },
+        "lower_objects": {
+          "mae": 5,
+          "broad_near_mae": 2
+        }
+      },
+      "common_mae_gain_replicated": true
+    },
+    "ShapeNetCore v2": {
+      "original": {
+        "object_count": 3,
+        "paired_cells": 9,
+        "mlp": {
+          "mae": 0.004476398902220859,
+          "broad_near_mae": 0.004615422571077943,
+          "median_cpu_ms": 0.7991023128852248,
+          "topology_matches": 9
+        },
+        "learned": {
+          "mae": 0.003911868798443013,
+          "broad_near_mae": 0.004154171691172653,
+          "median_cpu_ms": 3.2369981442267695,
+          "topology_matches": 9
+        },
+        "change_pct": {
+          "mae": -12.611255522776755,
+          "broad_near_mae": -9.993686879196495
+        },
+        "latency_ratio": 4.050793111259209,
+        "lower_pairs": {
+          "mae": 6,
+          "broad_near_mae": 6
+        },
+        "lower_objects": {
+          "mae": 2,
+          "broad_near_mae": 2
+        }
+      },
+      "replication": {
+        "object_count": 3,
+        "paired_cells": 9,
+        "mlp": {
+          "mae": 0.006592944031581283,
+          "broad_near_mae": 0.006472967228748731,
+          "median_cpu_ms": 0.9430194441746508,
+          "topology_matches": 3
+        },
+        "learned": {
+          "mae": 0.0067032090284758145,
+          "broad_near_mae": 0.0069674684459136585,
+          "median_cpu_ms": 3.496179856463439,
+          "topology_matches": 3
+        },
+        "change_pct": {
+          "mae": 1.6724697853697013,
+          "broad_near_mae": 7.639482785710272
+        },
+        "latency_ratio": 3.7074313558013268,
+        "lower_pairs": {
+          "mae": 4,
+          "broad_near_mae": 4
+        },
+        "lower_objects": {
+          "mae": 1,
+          "broad_near_mae": 1
+        }
+      },
+      "all_six": {
+        "object_count": 6,
+        "paired_cells": 18,
+        "mlp": {
+          "mae": 0.0055346714669010704,
+          "broad_near_mae": 0.005544194899913337,
+          "median_cpu_ms": 0.8710608785299377,
+          "topology_matches": 12
+        },
+        "learned": {
+          "mae": 0.005307538913459414,
+          "broad_near_mae": 0.005560820068543156,
+          "median_cpu_ms": 3.366589000345104,
+          "topology_matches": 12
+        },
+        "change_pct": {
+          "mae": -4.103812752030089,
+          "broad_near_mae": 0.29986623720748007
+        },
+        "latency_ratio": 3.8649296315853277,
+        "lower_pairs": {
+          "mae": 10,
+          "broad_near_mae": 10
+        },
+        "lower_objects": {
+          "mae": 3,
+          "broad_near_mae": 3
+        }
+      },
+      "common_mae_gain_replicated": false
+    }
+  },
+  "objects": [
+    {
+      "dataset": "Thingi10K",
+      "cohort": "original",
+      "model_id": "40311",
+      "label": "#40311",
+      "mlp": {
+        "mae": 0.00423083050797383,
+        "broad_near_mae": 0.003927402043094237,
+        "median_cpu_ms": 0.7824125001206994,
+        "topology_matches": 0
+      },
+      "learned": {
+        "mae": 0.004088658684243758,
+        "broad_near_mae": 0.003966715497275193,
+        "median_cpu_ms": 3.2506576351200542,
+        "topology_matches": 0
+      },
+      "change_pct": {
+        "mae": -3.3603762538376603,
+        "broad_near_mae": 1.0010040670545228
+      },
+      "lower_pairs": {
+        "mae": 2,
+        "broad_near_mae": 2
+      }
+    },
+    {
+      "dataset": "Thingi10K",
+      "cohort": "original",
+      "model_id": "1536353",
+      "label": "#1536353",
+      "mlp": {
+        "mae": 0.004402460840841134,
+        "broad_near_mae": 0.004562660896529754,
+        "median_cpu_ms": 0.7837048498913646,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.00416818850984176,
+        "broad_near_mae": 0.005230853334069252,
+        "median_cpu_ms": 3.1900319542425373,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -5.321394998589346,
+        "broad_near_mae": 14.644797250825903
+      },
+      "lower_pairs": {
+        "mae": 3,
+        "broad_near_mae": 0
+      }
+    },
+    {
+      "dataset": "Thingi10K",
+      "cohort": "original",
+      "model_id": "472082",
+      "label": "#472082",
+      "mlp": {
+        "mae": 0.004712893317143123,
+        "broad_near_mae": 0.00514468178153038,
+        "median_cpu_ms": 0.7851611046741406,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.004363713786005974,
+        "broad_near_mae": 0.0051641943864524364,
+        "median_cpu_ms": 3.2218367986691496,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -7.409026846990363,
+        "broad_near_mae": 0.37927719829256024
+      },
+      "lower_pairs": {
+        "mae": 2,
+        "broad_near_mae": 1
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "original",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "label": "bowl",
+      "mlp": {
+        "mae": 0.006971702134857575,
+        "broad_near_mae": 0.007353110238909721,
+        "median_cpu_ms": 0.8172388887032866,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.005552817601710558,
+        "broad_near_mae": 0.005706077286352714,
+        "median_cpu_ms": 3.272822918370366,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -20.352053281978087,
+        "broad_near_mae": -22.399133142891937
+      },
+      "lower_pairs": {
+        "mae": 3,
+        "broad_near_mae": 3
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "original",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "label": "bottle",
+      "mlp": {
+        "mae": 0.002671381846691171,
+        "broad_near_mae": 0.002584814947719375,
+        "median_cpu_ms": 0.7985826348885894,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.002120144742851456,
+        "broad_near_mae": 0.002268220608433088,
+        "median_cpu_ms": 3.2147978975748024,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -20.634904909700147,
+        "broad_near_mae": -12.248240036124203
+      },
+      "lower_pairs": {
+        "mae": 3,
+        "broad_near_mae": 3
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "original",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "label": "loudspeaker",
+      "mlp": {
+        "mae": 0.003786112725113829,
+        "broad_near_mae": 0.003908342526604732,
+        "median_cpu_ms": 0.7814854150637984,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.004062644050767024,
+        "broad_near_mae": 0.004488217178732157,
+        "median_cpu_ms": 3.2233736167351403,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": 7.303832340197447,
+        "broad_near_mae": 14.836843193249383
+      },
+      "lower_pairs": {
+        "mae": 0,
+        "broad_near_mae": 0
+      }
+    },
+    {
+      "dataset": "Thingi10K",
+      "cohort": "replication",
+      "model_id": "129916",
+      "label": "Thingi10K #129916",
+      "mlp": {
+        "mae": 0.003940400900319219,
+        "broad_near_mae": 0.0038546447176486254,
+        "median_cpu_ms": 1.0237687500193715,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.00361748063005507,
+        "broad_near_mae": 0.0036832435677448907,
+        "median_cpu_ms": 3.996288904454559,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -8.195112082072365,
+        "broad_near_mae": -4.446613435447588
+      },
+      "lower_pairs": {
+        "mae": 3,
+        "broad_near_mae": 3
+      }
+    },
+    {
+      "dataset": "Thingi10K",
+      "cohort": "replication",
+      "model_id": "95497",
+      "label": "Thingi10K #95497",
+      "mlp": {
+        "mae": 0.004561119092007478,
+        "broad_near_mae": 0.005477526535590489,
+        "median_cpu_ms": 0.9717284507739047,
+        "topology_matches": 0
+      },
+      "learned": {
+        "mae": 0.004986533895134926,
+        "broad_near_mae": 0.006368023964265983,
+        "median_cpu_ms": 4.017154166164498,
+        "topology_matches": 0
+      },
+      "change_pct": {
+        "mae": 9.326983017674518,
+        "broad_near_mae": 16.257291003328668
+      },
+      "lower_pairs": {
+        "mae": 0,
+        "broad_near_mae": 0
+      }
+    },
+    {
+      "dataset": "Thingi10K",
+      "cohort": "replication",
+      "model_id": "276935",
+      "label": "Thingi10K #276935",
+      "mlp": {
+        "mae": 0.01576150891681512,
+        "broad_near_mae": 0.02155557709435622,
+        "median_cpu_ms": 0.9961902784804503,
+        "topology_matches": 0
+      },
+      "learned": {
+        "mae": 0.015323730496068796,
+        "broad_near_mae": 0.018274471163749695,
+        "median_cpu_ms": 3.9268881858636937,
+        "topology_matches": 0
+      },
+      "change_pct": {
+        "mae": -2.777515928562413,
+        "broad_near_mae": -15.221610241488726
+      },
+      "lower_pairs": {
+        "mae": 2,
+        "broad_near_mae": 3
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "replication",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "label": "mug",
+      "mlp": {
+        "mae": 0.011151967570185661,
+        "broad_near_mae": 0.0079581953274707,
+        "median_cpu_ms": 1.0621006833389401,
+        "topology_matches": 0
+      },
+      "learned": {
+        "mae": 0.012046740079919497,
+        "broad_near_mae": 0.008935256550709406,
+        "median_cpu_ms": 3.671355549401293,
+        "topology_matches": 0
+      },
+      "change_pct": {
+        "mae": 8.023449710578202,
+        "broad_near_mae": 12.277421991214688
+      },
+      "lower_pairs": {
+        "mae": 0,
+        "broad_near_mae": 0
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "replication",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "label": "can",
+      "mlp": {
+        "mae": 0.0032080335076898336,
+        "broad_near_mae": 0.00306745160681506,
+        "median_cpu_ms": 0.9225847160754105,
+        "topology_matches": 3
+      },
+      "learned": {
+        "mae": 0.002322814737757047,
+        "broad_near_mae": 0.002241218617806832,
+        "median_cpu_ms": 3.4763388878976307,
+        "topology_matches": 3
+      },
+      "change_pct": {
+        "mae": -27.593813088637265,
+        "broad_near_mae": -26.93548570326452
+      },
+      "lower_pairs": {
+        "mae": 3,
+        "broad_near_mae": 3
+      }
+    },
+    {
+      "dataset": "ShapeNetCore v2",
+      "cohort": "replication",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "label": "bathtub",
+      "mlp": {
+        "mae": 0.005418831016868353,
+        "broad_near_mae": 0.008393254751960436,
+        "median_cpu_ms": 0.8443729331096014,
+        "topology_matches": 0
+      },
+      "learned": {
+        "mae": 0.005740072267750899,
+        "broad_near_mae": 0.009725930169224739,
+        "median_cpu_ms": 3.340845132091393,
+        "topology_matches": 0
+      },
+      "change_pct": {
+        "mae": 5.9282389482630204,
+        "broad_near_mae": 15.877933610355699
+      },
+      "lower_pairs": {
+        "mae": 1,
+        "broad_near_mae": 1
+      }
+    }
+  ],
+  "source_sha256": {
+    "plan": "ee74f3fcb73f0d3c98718bbaaa035c3c721932892c01081f817fd59fb7a4e268",
+    "original_thingi": "cf771b12c23920c3d8b3dd8b9876d5492041ad5a45098fd514dd730414f5cf62",
+    "original_shape": "08aff6b58897c8a603058b886b930413eeb379a69e8358bfc6507712710f2ce5",
+    "replication_summary": "6e0929d1aa594ac037cd4387336d56874575af823f18aa39b05724ef5b322734",
+    "replication_audit": "4ccff6aeea18af7bef4300a67887987fc0a561212d8d97f93e75298ad4081046"
+  }
+}

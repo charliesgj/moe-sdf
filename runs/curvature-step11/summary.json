@@ -1,0 +1,102 @@
+{
+  "by_radius": {
+    "0.46": {
+      "tangent": {
+        "thickness-wide": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 0,
+          "balanced_sign": 0.5175509982638888,
+          "wrong_sheet_weight": 0.30301853351261604
+        },
+        "thickness-isotropic": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 79,
+          "balanced_sign": 0.7388509114583334,
+          "wrong_sheet_weight": 0.060581532417703726
+        },
+        "curvature-support": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 4,
+          "balanced_sign": 0.5589192708333334,
+          "wrong_sheet_weight": 0.0920868755110856
+        }
+      },
+      "exact": {
+        "thickness-wide": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 0,
+          "balanced_sign": 0.7642686631944444,
+          "wrong_sheet_weight": 0.30301853351261604
+        },
+        "thickness-isotropic": {
+          "cases": 18,
+          "passes": 11,
+          "rays": 249,
+          "balanced_sign": 0.9678548177083334,
+          "wrong_sheet_weight": 0.060581532417703726
+        },
+        "curvature-support": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 82,
+          "balanced_sign": 0.9570041232638888,
+          "wrong_sheet_weight": 0.0920868755110856
+        }
+      }
+    },
+    "0.72": {
+      "tangent": {
+        "thickness-wide": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 0,
+          "balanced_sign": 0.5349934895833334,
+          "wrong_sheet_weight": 0.3039362947882207
+        },
+        "thickness-isotropic": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 51,
+          "balanced_sign": 0.6733127170138888,
+          "wrong_sheet_weight": 0.1038793331732997
+        },
+        "curvature-support": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 1,
+          "balanced_sign": 0.559326171875,
+          "wrong_sheet_weight": 0.13813404313252817
+        }
+      },
+      "exact": {
+        "thickness-wide": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 0,
+          "balanced_sign": 0.7658148871527778,
+          "wrong_sheet_weight": 0.3039362947882207
+        },
+        "thickness-isotropic": {
+          "cases": 18,
+          "passes": 6,
+          "rays": 216,
+          "balanced_sign": 0.944091796875,
+          "wrong_sheet_weight": 0.1038793331732997
+        },
+        "curvature-support": {
+          "cases": 18,
+          "passes": 0,
+          "rays": 45,
+          "balanced_sign": 0.91943359375,
+          "wrong_sheet_weight": 0.13813404313252817
+        }
+      }
+    }
+  },
+  "advance_to_real_mesh": false,
+  "fields": 216
+}

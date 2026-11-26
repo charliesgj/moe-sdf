@@ -1,0 +1,282 @@
+{
+  "steps": 12000,
+  "batch_size": 256,
+  "grad_batch_size": 64,
+  "lr": 0.001,
+  "threads": 1,
+  "device": "cpu",
+  "loss_weights": {
+    "sdf": 1.0,
+    "eikonal": 0.05,
+    "surface": 0.1,
+    "normal": 0.01
+  },
+  "train_queries": 32768,
+  "validation_queries": 4096,
+  "validation_surface_points": 4096,
+  "query_mix": {
+    "uniform_cube": 0.25,
+    "gaussian_surface_sigma_0.003": 0.25,
+    "gaussian_surface_sigma_0.01": 0.25,
+    "paired_normal_offsets_0.003": 0.25
+  },
+  "surface_regularizer": "Reuse the original 8192 training surface points/normals for each object; same data across seeds",
+  "checkpoint_selection": "minimum fresh common validation SDF MSE every100 steps; retain last separately",
+  "diagnostics": {
+    "checkpoints": [
+      "selected",
+      "last"
+    ],
+    "resolutions": [
+      64,
+      128
+    ],
+    "primary_resolution": 128,
+    "sign_threshold": 0.0,
+    "sign_distance_filter": null,
+    "mesh_cleanup": false
+  },
+  "objects": [
+    {
+      "object_id": "40311",
+      "dataset": "Thingi10K",
+      "thing_id": 12476,
+      "name": "Parametric Pirate Hook",
+      "author": "SuperAmi",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "faces": 376,
+      "euler_number": 0,
+      "data_seed": 1042,
+      "mesh_sha256": "1a194895ea0c3c77c5542347ebb06fd8a77d6d526003c3cd0016c9c75e336462",
+      "raw_mesh_sha256": "828bb9dd153ab63d6ef33e5410d3afc937388465c42a23e1a44630953902ea9a",
+      "candidate_index": 324,
+      "stratum": [
+        200,
+        499
+      ],
+      "parent_data": "data/prepared/subset-step5/40311",
+      "data": "data/prepared/topology-stability-step6/40311",
+      "query_seeds": {
+        "train": 91001,
+        "validation": 91002,
+        "validation_surface": 91003
+      },
+      "original_samples_sha256": "de815b4996788e64f0235d3c87bbddabb5690e1d79fb42287a3779f5db2c8279",
+      "samples_sha256": "6cde96639ec059ce7836219cc4706bdeda955a20108eb4f8ad062169197813c1",
+      "validation_diagnostics_sha256": "16285864af0f1e9276e2b441beca895f4cf7bc0cc45e3a2b876a301c0af886e2"
+    },
+    {
+      "object_id": "1536353",
+      "dataset": "Thingi10K",
+      "thing_id": 950452,
+      "name": "The Bicycle Bubble Machine",
+      "author": "heinzdrei",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "faces": 1164,
+      "euler_number": -2,
+      "data_seed": 1142,
+      "mesh_sha256": "415eb79f4abb65d45ce5734af108c9c52ec9f3dde22a6e0b6e285c0d9eff7b65",
+      "raw_mesh_sha256": "7a04f14a7602067cc718fb2b07cb279dbd01c44107482c88d313ce3552476e8a",
+      "candidate_index": 1222,
+      "stratum": [
+        500,
+        1499
+      ],
+      "parent_data": "data/prepared/subset-step5/1536353",
+      "data": "data/prepared/topology-stability-step6/1536353",
+      "query_seeds": {
+        "train": 92001,
+        "validation": 92002,
+        "validation_surface": 92003
+      },
+      "original_samples_sha256": "1c24779b92c4ac582e0c9c98f3fa9b758f322dcf213a71f895f014653fa7e079",
+      "samples_sha256": "e176290a3cbf0325612bf9e5d815f16b6ad2452a358ad28b7e8a158321a60abd",
+      "validation_diagnostics_sha256": "2975672cbbe1f44b8bc2c1ba89e47acfcdc07497c18f06e187a6a86d9c8ad3f1"
+    },
+    {
+      "object_id": "472082",
+      "dataset": "Thingi10K",
+      "thing_id": 259005,
+      "name": "4-8-8-4 Big Boy Locomotive",
+      "author": "MakerBot",
+      "license": "Creative Commons - Attribution",
+      "faces": 1612,
+      "euler_number": -4,
+      "data_seed": 1242,
+      "mesh_sha256": "8e4ef62fd5b85a26e6dedc463cbf28ed8d6bf45a3f5ea258aa5732865c02be14",
+      "raw_mesh_sha256": "60d0bab234e71bcfe40b79fd665ac846bdbc294365ecab89b636ad4da5f54bee",
+      "candidate_index": 1517,
+      "stratum": [
+        1500,
+        3000
+      ],
+      "parent_data": "data/prepared/subset-step5/472082",
+      "data": "data/prepared/topology-stability-step6/472082",
+      "query_seeds": {
+        "train": 93001,
+        "validation": 93002,
+        "validation_surface": 93003
+      },
+      "original_samples_sha256": "d55747868e24447133d04dd323a128f4e90c644738bffffe5c2bc108d16421de",
+      "samples_sha256": "ac58dd351f1f490d396695b25320cd4422b7a954e6c905e5b2792a7961708ba0",
+      "validation_diagnostics_sha256": "6cbfa6895ab5940b303e56a77920643d7633b9495e269cfdfeda723909752cfe"
+    }
+  ],
+  "families": [
+    {
+      "name": "mlp",
+      "model": "baseline",
+      "width": 99,
+      "depth": 3,
+      "parameters": 20296,
+      "reuse": true
+    },
+    {
+      "name": "distance",
+      "model": "moe",
+      "width": 32,
+      "depth": 2,
+      "parameters": 19472
+    },
+    {
+      "name": "content",
+      "model": "attention",
+      "attention_mode": "content",
+      "width": 32,
+      "depth": 2,
+      "parameters": 20384
+    },
+    {
+      "name": "learned",
+      "model": "attention",
+      "attention_mode": "learned",
+      "width": 32,
+      "depth": 2,
+      "parameters": 20385
+    },
+    {
+      "name": "kernel",
+      "model": "kernel",
+      "width": 120,
+      "depth": 2,
+      "parameters": 20296
+    }
+  ],
+  "experts": 16,
+  "anchors": "fps",
+  "anchor_candidates": 4096,
+  "initial_sigma": 0.35,
+  "query_width": 32,
+  "attention_dim": 16,
+  "attention_temperature": 4.0,
+  "kernel_features": 16,
+  "residual_features": 32,
+  "feature_floor": 0.0001,
+  "benchmark": {
+    "batch_size": 1024,
+    "query_indices": "every fourth common-validation query; four equal groups",
+    "warmups": 3,
+    "repeats": 7,
+    "batches": 20,
+    "order": "rotate family order across repeats; reverse every second repeat; alternate dense/cache",
+    "device": "CPU one thread float32 inference_mode",
+    "cache_construction": "aggregate and full snapshot separately, same7x20 protocol",
+    "timing_exclusions": "loading, preparation, FPS, gradients, meshing and cache construction excluded from query timing"
+  },
+  "kernel_identity": {
+    "checkpoints": [
+      "selected",
+      "last"
+    ],
+    "field_queries": "all4096 common validation points",
+    "gradient_queries": "256 evenly spaced validation points",
+    "float32": {
+      "atol": 1e-05,
+      "rtol": 0.0001
+    },
+    "float64": {
+      "atol": 1e-10,
+      "rtol": 1e-10
+    },
+    "payload_reload": true,
+    "quality_inference": "standalone frozen field, no live K-sized aggregation during queries",
+    "caveat": "exact dense/cache equality within finite-kernel and separable-residual family; no softmax equality claim"
+  },
+  "source_sha256": {
+    "sdf_project/__init__.py": "76ccaa8d00e378960c8ab5843752e8ff9e899bc2c8ed079f0fd491ead689a91c",
+    "sdf_project/anchor_metrics.py": "a991ead6859b86a9f0c81b0b3fae2a5cc2e44bf0ac45a74b7351e274877be28c",
+    "sdf_project/benchmark_kernel.py": "c56b02d530695c1581434c12c713def87cff5ef1f14b3d8d8ac748def8c1272e",
+    "sdf_project/diagnostics.py": "3612e1862aa0f8af42bd16a313d436c9c8d3ff2e57eaa10bbbee79449c5af2a1",
+    "sdf_project/evaluate.py": "75aa026ba949357ad835d9a620438622153384d826347a899711d29517386d26",
+    "sdf_project/fetch_example.py": "6866f855feefb20dc4192f9158495c765f3c1388ccd207a888f61600a26c3005",
+    "sdf_project/geometry.py": "6907ac30ef77b75c9a21eb9b9a56ba3eaf9f79ea7742975b40127b35f96f6aa2",
+    "sdf_project/journal.py": "16034fbf60b345e24499eb666380e292ab68ecb565b6563cdc52d0ecbfaa800b",
+    "sdf_project/kernel_model.py": "dcd72e4ae0ae0ec93a54c77db48db28ecd5ce2c9584f4c800c24ef9b4d8e8c61",
+    "sdf_project/linear_attention.py": "267ac90b451adb06242b4aba0be7659eb18be2b4b9d570f867636e2f9102d73c",
+    "sdf_project/mesh_data.py": "5337a51bdb7c696aa0e8b7b80cbcd8b3db0ea1f9cc96ad63e0c9e938773940b8",
+    "sdf_project/mesh_evaluation.py": "33fcc96e41acaf0da952976b99e3fe1fc1fe9673318513d0d6dc8e76a395c459",
+    "sdf_project/models.py": "b6c140eb46224085abbf08c0b167e8e58403be7f0c052cdf8b594dfe2b1171fb",
+    "sdf_project/prepare_mesh.py": "082db678a41d37fa45f87884db72cbe65902bc696ff5441f83566578a82c3af6",
+    "sdf_project/run_study.py": "19d602d3d4d9423b1e6cc52f2ea6cbc48c82be849eb9b115e8b8a89bd24da1fa",
+    "sdf_project/study.py": "f1bdbd44640bf28c595f0290d6c3ac35f03b7efbcdf90d86b4e7be872ae0001c",
+    "sdf_project/train.py": "f33795c43ff4a6992910ae34e150fea92d976ddb1be2ea997dcfeea674852eac"
+  },
+  "purpose": "Original MoE/attention/kernel SDF quality-efficiency task: complete3 objects x3 seeds x5 families under frozen improved protocol; evaluate independent fresh query splits after all selected checkpoints are frozen. No unseen-shape or full-dataset claim.",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_seeds": [
+    1,
+    2
+  ],
+  "anchor_seed_rule": "optimizer seed +100; identical training-only FPS indices across expert families for each object/seed",
+  "planned_cells": 45,
+  "new_trainings": 24,
+  "reused_cells": 21,
+  "training_concurrency": 3,
+  "per_process_threads": 1,
+  "training_time_caveat": "Concurrent training runtime is descriptive, not an equal-time or isolated throughput benchmark; all inference timing runs after training finishes.",
+  "aggregation": "equal object means after averaging3 seeds; sample SD between object means and within-object seed SD separately; retain failure denominators; withhold incomplete primary macro results",
+  "stop_rule": "Exactly24 new non-MLP cells; no tuning, mesh repair, source changes, object replacement, seed replacement or result-based retries. Retain execution and geometry failures.",
+  "test_policy": "Generate the predeclared fresh test queries only after all training/validation selection is finished and checkpoint hashes are frozen. Evaluate selected checkpoints once, without changing any weights or selections after test access.",
+  "final_test": {
+    "primary": "common-profile4096 query MAE: equal1024 uniform/Gaussian0.003/Gaussian0.01/paired-normal0.003; exact triangle labels",
+    "additional_uniform_queries": 4096,
+    "additional_near_std_0.05_queries": 4096,
+    "surface_points": 8192,
+    "predicted_surface_points": 8192,
+    "sign_threshold": 0.0,
+    "surface_mesh": "reuse unmodified selected128 mesh; do not re-extract or repair after test access",
+    "data_directory": "data/prepared/multiseed-step8-final-test",
+    "seeds": {
+      "40311": {
+        "common_profile": 120001,
+        "uniform": 120002,
+        "near_0.05": 120003,
+        "surface": 120004,
+        "predicted_surface": 120005
+      },
+      "1536353": {
+        "common_profile": 121001,
+        "uniform": 121002,
+        "near_0.05": 121003,
+        "surface": 121004,
+        "predicted_surface": 121005
+      },
+      "472082": {
+        "common_profile": 122001,
+        "uniform": 122002,
+        "near_0.05": 122003,
+        "surface": 122004,
+        "predicted_surface": 122005
+      }
+    },
+    "checkpoint_policy": "every planned successful selected checkpoint; failed cells retained in denominator; no choice by test scores",
+    "scope": "fresh queries on the same3 development meshes; not shape-level held-out generalization"
+  },
+  "reused_cells_sha256": "e7bb5ec292738abfb443d74c573b4946a523dc2dfbc733fa8c3543f721b8c9dc",
+  "quality_helper_sha256": "45339069a723ffe6f07a86ce24e8a47705089f7c73151a738c0699298380bf3a",
+  "sampler_sha256": "1fd289d89e601753bfc3df40218a34e0204e87e4fa6d582cfaa73c3053bdd552"
+}

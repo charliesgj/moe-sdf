@@ -1,0 +1,13 @@
+{
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "categories": [
+    {"name": "bowl", "synset": "02880940"},
+    {"name": "bottle", "synset": "02876657"},
+    {"name": "loudspeaker", "synset": "03691459"}
+  ],
+  "model_order": "Sort each category's normalized OBJ model IDs by the hex SHA-256 of the UTF-8 text moe-sdf-shapenet-20261124/{synset}/{model_id}, breaking ties by model_id.",
+  "selection": "Use the first candidate per category passing the existing normalized_mesh and check_signs checks. Keep candidate IDs and rejection reasons. Freeze all three selections before any training.",
+  "fits": {"methods": ["mlp", "learned"], "seeds": [0, 1, 2], "steps": 12000, "grid_resolution": 128},
+  "scope": "Individual shape fits on three categories, with fresh query evaluation. The authorization applies to local research access."
+}

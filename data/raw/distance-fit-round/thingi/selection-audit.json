@@ -1,0 +1,123 @@
+[
+  {
+    "face_range": [
+      200,
+      499
+    ],
+    "checked": [
+      {
+        "model_id": "40311",
+        "thing_id": 12476,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "129916",
+        "thing_id": 48377,
+        "rank": 2,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "48224",
+        "thing_id": 14599,
+        "rank": 3,
+        "eligible": true,
+        "raw_sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+        "faces": 288,
+        "vertices": 144,
+        "euler_number": 0,
+        "sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 2.9547866375878584e-08
+        }
+      }
+    ]
+  },
+  {
+    "face_range": [
+      500,
+      1499
+    ],
+    "checked": [
+      {
+        "model_id": "1536353",
+        "thing_id": 950452,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "95497",
+        "thing_id": 33096,
+        "rank": 2,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "472125",
+        "thing_id": 259005,
+        "rank": 3,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "40171",
+        "thing_id": 12419,
+        "rank": 4,
+        "eligible": true,
+        "raw_sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+        "faces": 1224,
+        "vertices": 614,
+        "euler_number": 2,
+        "sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 2.7292424320535247e-08
+        }
+      }
+    ]
+  },
+  {
+    "face_range": [
+      1500,
+      3000
+    ],
+    "checked": [
+      {
+        "model_id": "472082",
+        "thing_id": 259005,
+        "rank": 1,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "276935",
+        "thing_id": 135718,
+        "rank": 2,
+        "eligible": false,
+        "reason": "Previously studied or already selected Thing"
+      },
+      {
+        "model_id": "70831",
+        "thing_id": 23173,
+        "rank": 3,
+        "eligible": true,
+        "raw_sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+        "faces": 2768,
+        "vertices": 1386,
+        "euler_number": 2,
+        "sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+        "sign_checks": {
+          "outward_positive_fraction": 1.0,
+          "inward_negative_fraction": 1.0,
+          "surface_max_abs_sdf": 2.981376212574105e-08
+        }
+      }
+    ]
+  }
+]

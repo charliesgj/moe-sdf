@@ -1,0 +1,232 @@
+{
+  "completed": 27,
+  "objects": [
+    {
+      "category": "bowl",
+      "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+      "methods": {
+        "mlp": {
+          "mae": 0.003545323542008797,
+          "broad_mae": 0.0032373647360752025,
+          "query_ms": 0.7816965187278887,
+          "build_ms": 0.0,
+          "offset_sign": 0.7763671875,
+          "deployed_tensor_bytes": 81184.0,
+          "winding_mae": 0.003545323542008797,
+          "exhaustive_mae": 0.00354532384746626,
+          "winding_broad_mae": 0.0032373647360752025,
+          "exhaustive_broad_mae": 0.00323736485445877,
+          "topology_matches": 3
+        },
+        "learned": {
+          "mae": 0.0030837111795941987,
+          "broad_mae": 0.003411799514045318,
+          "query_ms": 3.1898763651649156,
+          "build_ms": 0.0,
+          "offset_sign": 0.794921875,
+          "deployed_tensor_bytes": 81932.0,
+          "winding_mae": 0.0030837111795941987,
+          "exhaustive_mae": 0.0030837114448776966,
+          "winding_broad_mae": 0.003411799514045318,
+          "exhaustive_broad_mae": 0.0034117995438902025,
+          "topology_matches": 3
+        },
+        "kernel": {
+          "mae": 0.0034139330964535475,
+          "broad_mae": 0.003407721252491077,
+          "query_ms": 0.7838520881099006,
+          "build_ms": 0.2607500646263361,
+          "offset_sign": 0.7945963541666666,
+          "deployed_tensor_bytes": 80480.0,
+          "winding_mae": 0.0034139330964535475,
+          "exhaustive_mae": 0.0034139340151972445,
+          "winding_broad_mae": 0.003407721252491077,
+          "exhaustive_broad_mae": 0.00340772192264654,
+          "topology_matches": 3,
+          "explicit_dense_ms": 0.903629146826764
+        }
+      }
+    },
+    {
+      "category": "mug",
+      "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+      "methods": {
+        "mlp": {
+          "mae": 0.003605678832779328,
+          "broad_mae": 0.003532729965324203,
+          "query_ms": 0.7746541678595046,
+          "build_ms": 0.0,
+          "offset_sign": 0.7698567708333334,
+          "deployed_tensor_bytes": 81184.0,
+          "winding_mae": 0.003605678832779328,
+          "exhaustive_mae": 0.003605678585788199,
+          "winding_broad_mae": 0.003532729965324203,
+          "exhaustive_broad_mae": 0.0035327302005558722,
+          "topology_matches": 3
+        },
+        "learned": {
+          "mae": 0.0028532984821746745,
+          "broad_mae": 0.002959291683509946,
+          "query_ms": 3.224638884421438,
+          "build_ms": 0.0,
+          "offset_sign": 0.8323567708333334,
+          "deployed_tensor_bytes": 81932.0,
+          "winding_mae": 0.0028532984821746745,
+          "exhaustive_mae": 0.0028532983852749554,
+          "winding_broad_mae": 0.002959291683509946,
+          "exhaustive_broad_mae": 0.002959291583653704,
+          "topology_matches": 3
+        },
+        "kernel": {
+          "mae": 0.004079057679822047,
+          "broad_mae": 0.003899763726318876,
+          "query_ms": 0.7829673510665695,
+          "build_ms": 0.230319332331419,
+          "offset_sign": 0.7799479166666666,
+          "deployed_tensor_bytes": 80480.0,
+          "winding_mae": 0.004079057679822047,
+          "exhaustive_mae": 0.004079055976792639,
+          "winding_broad_mae": 0.003899763726318876,
+          "exhaustive_broad_mae": 0.0038997617573887696,
+          "topology_matches": 1,
+          "explicit_dense_ms": 0.8985659612032274
+        }
+      }
+    },
+    {
+      "category": "bathtub",
+      "model_id": "63c4c61e156c25d23321831d2245cf06",
+      "methods": {
+        "mlp": {
+          "mae": 0.0032750011887401342,
+          "broad_mae": 0.0032837471614281335,
+          "query_ms": 0.7801187496321896,
+          "build_ms": 0.0,
+          "offset_sign": 0.8258463541666666,
+          "deployed_tensor_bytes": 81184.0,
+          "winding_mae": 0.0032750011887401342,
+          "exhaustive_mae": 0.0032750017334356543,
+          "winding_broad_mae": 0.0032837471614281335,
+          "exhaustive_broad_mae": 0.0032837470216350653,
+          "topology_matches": 2
+        },
+        "learned": {
+          "mae": 0.003102294479807218,
+          "broad_mae": 0.0037338665376106897,
+          "query_ms": 3.183389598658929,
+          "build_ms": 0.0,
+          "offset_sign": 0.8307291666666666,
+          "deployed_tensor_bytes": 81932.0,
+          "winding_mae": 0.003102294479807218,
+          "exhaustive_mae": 0.0031022973471016187,
+          "winding_broad_mae": 0.0037338665376106897,
+          "exhaustive_broad_mae": 0.0037338665197517583,
+          "topology_matches": 3
+        },
+        "kernel": {
+          "mae": 0.005248739384114742,
+          "broad_mae": 0.005316201131790876,
+          "query_ms": 0.7856902821610371,
+          "build_ms": 0.23886095732450485,
+          "offset_sign": 0.7086588541666666,
+          "deployed_tensor_bytes": 80480.0,
+          "winding_mae": 0.005248739384114742,
+          "exhaustive_mae": 0.00524874280930273,
+          "winding_broad_mae": 0.005316201131790876,
+          "exhaustive_broad_mae": 0.005316200724295936,
+          "topology_matches": 0,
+          "explicit_dense_ms": 0.9004451373281578
+        }
+      }
+    }
+  ],
+  "methods": {
+    "mlp": {
+      "mae": 0.0034753345211760863,
+      "broad_mae": 0.003351280620942513,
+      "query_ms": 0.7788231454065276,
+      "build_ms": 0.0,
+      "offset_sign": 0.7906901041666666,
+      "deployed_tensor_bytes": 81184.0,
+      "winding_mae": 0.0034753345211760863,
+      "exhaustive_mae": 0.0034753347222300376,
+      "winding_broad_mae": 0.003351280620942513,
+      "exhaustive_broad_mae": 0.003351280692216569,
+      "topology_matches": 8
+    },
+    "learned": {
+      "mae": 0.0030131013805253636,
+      "broad_mae": 0.003368319245055318,
+      "query_ms": 3.1993016160817604,
+      "build_ms": 0.0,
+      "offset_sign": 0.8193359375,
+      "deployed_tensor_bytes": 81932.0,
+      "winding_mae": 0.0030131013805253636,
+      "exhaustive_mae": 0.00301310239241809,
+      "winding_broad_mae": 0.003368319245055318,
+      "exhaustive_broad_mae": 0.0033683192157652215,
+      "topology_matches": 9
+    },
+    "kernel": {
+      "mae": 0.004247243386796779,
+      "broad_mae": 0.004207895370200276,
+      "query_ms": 0.7841699071125023,
+      "build_ms": 0.24331011809408665,
+      "offset_sign": 0.7610677083333334,
+      "deployed_tensor_bytes": 80480.0,
+      "winding_mae": 0.004247243386796779,
+      "exhaustive_mae": 0.0042472442670975375,
+      "winding_broad_mae": 0.004207895370200276,
+      "exhaustive_broad_mae": 0.004207894801443748,
+      "topology_matches": 4,
+      "explicit_dense_ms": 0.9008800817860497
+    }
+  },
+  "comparisons": {
+    "kernel_vs_mlp": {
+      "mae_change_pct": 22.211066615810893,
+      "broad_mae_change_pct": 25.560818270624242,
+      "exhaustive_mae_change_pct": 22.211084875651466,
+      "exhaustive_broad_mae_change_pct": 25.560798628914803,
+      "winding_mae_change_pct": 22.211066615810893,
+      "winding_broad_mae_change_pct": 25.560818270624242,
+      "query_speedup": 0.9931816285508038,
+      "lower_error_objects": 1,
+      "lower_error_seed_pairs": 2
+    },
+    "kernel_vs_learned": {
+      "mae_change_pct": 40.95919288504759,
+      "broad_mae_change_pct": 24.925669571773934,
+      "exhaustive_mae_change_pct": 40.959174762362395,
+      "exhaustive_broad_mae_change_pct": 24.925653772627676,
+      "winding_mae_change_pct": 40.95919288504759,
+      "winding_broad_mae_change_pct": 24.925669571773934,
+      "query_speedup": 4.079857677607573,
+      "lower_error_objects": 0,
+      "lower_error_seed_pairs": 0
+    },
+    "learned_vs_mlp": {
+      "mae_change_pct": -13.300392748790657,
+      "broad_mae_change_pct": 0.5084212884569839,
+      "exhaustive_mae_change_pct": -13.300368648098004,
+      "exhaustive_broad_mae_change_pct": 0.5084182768761991,
+      "winding_mae_change_pct": -13.300392748790657,
+      "winding_broad_mae_change_pct": 0.5084212884569839,
+      "query_speedup": 0.2434353614837871,
+      "lower_error_objects": 3,
+      "lower_error_seed_pairs": 6
+    }
+  },
+  "two_revised_loss_shapenet_cohorts": {
+    "distinct_objects": 6,
+    "previous_summary_sha256": "8ebf3d6a3d7e598b8ccb0ef3a788e95d7be9c81583585d412793323b0728b3a9",
+    "learned_vs_mlp": {
+      "mae_change_pct": -12.345425877531568,
+      "broad_mae_change_pct": 2.8015803994736688
+    }
+  },
+  "kernel_lower_mae_than_mlp_and_faster_than_softmax": false,
+  "plan_sha256": "9c5f3748dcb6cabf99bfec8b1eb41335bd1bd8656eca8dc299d8e8f0ea11bf9e",
+  "measurements_sha256": "62f91fea62d7fee0c53c56dd896f50840c21fdd165ba07fae7fc6b2cabaadf01",
+  "audit_sha256": "945389b67229d4796f924610ce696e7459f5cb024c99bb32e9409fa6cf3acb19"
+}

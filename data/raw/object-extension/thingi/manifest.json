@@ -1,0 +1,59 @@
+[
+  {
+    "dataset": "Thingi10K/Thingi10K",
+    "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+    "model_id": "129916",
+    "category": "Thingi10K #129916",
+    "thing_id": 48377,
+    "name": "Tamiya M-series Mini Cooper",
+    "author": "apdesigns",
+    "license": "Creative Commons - Attribution",
+    "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/129916.stl",
+    "face_range": [
+      200,
+      499
+    ],
+    "raw_sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+    "sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+    "raw_path": "129916.stl",
+    "path": "129916.stl"
+  },
+  {
+    "dataset": "Thingi10K/Thingi10K",
+    "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+    "model_id": "95497",
+    "category": "Thingi10K #95497",
+    "thing_id": 33096,
+    "name": "Maths cookie cutter set",
+    "author": "mrbenbritton",
+    "license": "Creative Commons - Attribution",
+    "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/95497.stl",
+    "face_range": [
+      500,
+      1499
+    ],
+    "raw_sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+    "sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+    "raw_path": "95497.stl",
+    "path": "95497.stl"
+  },
+  {
+    "dataset": "Thingi10K/Thingi10K",
+    "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+    "model_id": "276935",
+    "category": "Thingi10K #276935",
+    "thing_id": 135718,
+    "name": "Involute Blower",
+    "author": "Benjamin",
+    "license": "GNU - GPL",
+    "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/276935.stl",
+    "face_range": [
+      1500,
+      3000
+    ],
+    "raw_sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+    "sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+    "raw_path": "276935.stl",
+    "path": "276935.stl"
+  }
+]

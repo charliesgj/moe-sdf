@@ -1,0 +1,22 @@
+{
+  "question": "Does the paired common-query MAE advantage recur on three additional objects from each dataset under the frozen training budget?",
+  "date_local": "2026-11-25",
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "categories": [{"name":"mug","synset":"03797390"}, {"name":"can","synset":"02946921"}, {"name":"bathtub","synset":"02808440"}],
+  "order_salt": "moe-sdf-replication-20261125",
+  "shapenet_selection": "In each new category, sort by SHA-256 of order_salt/synset/model_id, then model_id. Select the first model passing the position-only OBJ conversion, existing geometry and sign checks. Record every attempted ID. A category's source geometry and learned outcomes do not change the ordering.",
+  "thingi": {
+    "dataset": "Thingi10K/Thingi10K",
+    "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+    "candidate_order_sha256": "80ea69d1647eda4146fdf58eb0ef1aead0e4bbe3cd3a0bdb25d8e280d9e01dd1",
+    "excluded_thing_ids": [26519,12476,950452,259005],
+    "selection": "Continue the published November candidate ordering in the 200-499, 500-1499 and 1500-3000 face strata. Use the first geometry- and sign-eligible mesh in each from a distinct Thing, excluding previously studied Things and duplicate source hashes. Retain original metadata, IDs, authors and licenses."
+  },
+  "fits": {"methods":["mlp","learned"],"seeds":[0,1,2],"steps":12000,"grid_resolution":128},
+  "object_order": "Three Thingi10K face strata in ascending order, then mug, can, bathtub.",
+  "data_seed_base": 26112501,
+  "data_seeds": "For zero-based object i use base+100*i, then offsets 0/1/2/3/4 for training, validation, training surfaces, common test and broad-near test.",
+  "frozen_protocol": "As in the original matched two-model study: 32768 training queries, 4096 validation, 8192 surface samples, 4096 fresh common and 4096 broad-near test queries per object. MLP width 99 depth 3, or K=16 FPS learned-distance MoE width 32 depth 2. Fixed original losses and optimizer settings. Choose the minimum validation SDF MSE and freeze all 36 checkpoints before generating test queries. Serial CPU timing and 128-cubed extraction.",
+  "analysis": "Primary: ratio of equal-object mean common MAE for learned versus MLP, separately for each new three-object cohort. Report each paired object and seed, wins, broad-near MAE, latency and topology. A gain replicates for a dataset if its new-cohort mean MAE strictly decreases. Also show original and six-object cumulative results per dataset. Each object has equal weight. All failed or missing cells stay in the planned denominator and preclude a complete-cohort claim."
+}

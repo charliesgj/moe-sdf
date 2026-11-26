@@ -1,0 +1,218 @@
+[
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-1/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "88b78a68ad245784ff22118f8721ce5a78bd04f3c1c9bab809e6e14e415ce47d"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-1/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "085477fe30924bbebe68cbe4de6eb09f36a9628bd8b7463e369db387d8c8c789"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "kernel",
+    "seed": 0,
+    "checkpoint": "object-1/kernel-scaled-huber-s0/checkpoint.pt",
+    "sha256": "04fe2181cdccbd81bffe68e57e41791a16c7207fae4561f1f42e3284b09ed65b"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-1/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "66a81360df1db31c9d805345372a25ff55b002ce34da23120c512a84c741b845"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-1/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "771e5133d73b80712a1bcd6a40cb735fd9609bd5d70d1e550c5ae43559bd8574"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "kernel",
+    "seed": 1,
+    "checkpoint": "object-1/kernel-scaled-huber-s1/checkpoint.pt",
+    "sha256": "120dcf360b1eb41b1c294f51436d92168edf33242ce8b1088e8bfdecfa85cf2a"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-1/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "80556c07cc7ce6aaa126e8fe4f0d89d38f046aab3d7bf1ba82e6a81c617481f3"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-1/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "20b69ba1d2e6bf65c9eb0c06612a1261efce8c62f8bd13958b77e237b3a5fa71"
+  },
+  {
+    "category": "bowl",
+    "model_id": "c399bfee7f25f0ff95aab58c1db71c10",
+    "method": "kernel",
+    "seed": 2,
+    "checkpoint": "object-1/kernel-scaled-huber-s2/checkpoint.pt",
+    "sha256": "c735ea72f52b369b40b4680696a8338153ed7197a8f79ad28a02f940c1c46ed9"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-2/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "59c4844976c880de12bb6df9a324acd1bd605bf5135c026b754611227bacc3ae"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-2/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "077ec178b2f2f770f6c5e5ebbc42b0a158aeb2ac6c2d116e8552c9079feecfb5"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "kernel",
+    "seed": 0,
+    "checkpoint": "object-2/kernel-scaled-huber-s0/checkpoint.pt",
+    "sha256": "f9fb571ac0e283a17de02842c33791b601c1fdc1f88765bbb65a5588b41fd065"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-2/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "9ad9ad791e6b86e3c155e00a9c26aaabe1525920c24ec571bdcb395b0d477912"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-2/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "1de9798cb93ba79a894947d9af357639dae2d65672a07e54c0b30fa8744b237a"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "kernel",
+    "seed": 1,
+    "checkpoint": "object-2/kernel-scaled-huber-s1/checkpoint.pt",
+    "sha256": "a7573b78c666ed5d6c27980db1684bccffd044bbecafef16f932abf35fd8b0f0"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-2/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "5f1785c3b837bf3875fe5ffed84443e2df850cb18c885dbe5c695c3a8b49e0bd"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-2/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "550006550857fffe953679b067f4886e8af582cc28e50e6669a21abc819e0e66"
+  },
+  {
+    "category": "mug",
+    "model_id": "5ef0c4f8c0884a24762241154bf230ce",
+    "method": "kernel",
+    "seed": 2,
+    "checkpoint": "object-2/kernel-scaled-huber-s2/checkpoint.pt",
+    "sha256": "0de383655cf84ce80838300a4d78689a91b8d7230a6dfab85b73c7fc224868c1"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-3/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "73e5a045132935854ee2fe15baf280bb95f18c53a242c21d55ea733342c47eb4"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-3/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "bd685203ff2c63bfcc07b8119802773356665a1f17d9e657fe3cd908b487239f"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "kernel",
+    "seed": 0,
+    "checkpoint": "object-3/kernel-scaled-huber-s0/checkpoint.pt",
+    "sha256": "1481495f98d43763a3e18cc7872e0b9005498ad2d48bd92cda704b41c4ebf69b"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-3/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "cc107b92ddab36c620fb800e3b6e2b831063d09801a34d244a1c9152125fe03d"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-3/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "a3a395d7e284cc32abbda37612f29e4827c9b8ea8aaaa8f0aa1f66f1e9fd82f3"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "kernel",
+    "seed": 1,
+    "checkpoint": "object-3/kernel-scaled-huber-s1/checkpoint.pt",
+    "sha256": "807d078e70ca60afc039a2a2fc9ea1d3ebf2bb34cfba259535b9752e86804913"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-3/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "1ecb930dfd2afc49e01d7d6e443c9a63898b82a0adf139b0310ad246074f7ba2"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-3/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "b08fcbfe9870e8f4a4d86bba4940a0dd4e79606abbffc1d26e07d8c8fbff9d12"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "63c4c61e156c25d23321831d2245cf06",
+    "method": "kernel",
+    "seed": 2,
+    "checkpoint": "object-3/kernel-scaled-huber-s2/checkpoint.pt",
+    "sha256": "eb9ff7cd0e214e967fef4400c28a2f88081b742c3460058e0549a9d84dd2d78c"
+  }
+]

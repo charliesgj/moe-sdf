@@ -1,0 +1,41 @@
+[
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "bowl",
+    "synset": "02880940",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "archive": "02880940.zip",
+    "member": "02880940/ea473a79fd2c98e5789eafad9d8a9394/models/model_normalized.obj",
+    "raw_sha256": "96a334793617dbfa4ae4a66c0494274ef45bf4f159584d0bcc4c67c1ec0c8a9a",
+    "raw_path": "02880940/ea473a79fd2c98e5789eafad9d8a9394/model_normalized.obj",
+    "sha256": "fce25e7d77eb84fbc58c9e089d4d171d8e78a98aaf4422fae17023b5cd79a323",
+    "path": "02880940/ea473a79fd2c98e5789eafad9d8a9394/geometry.obj"
+  },
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "bottle",
+    "synset": "02876657",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "archive": "02876657.zip",
+    "member": "02876657/10f709cecfbb8d59c2536abb1e8e5eab/models/model_normalized.obj",
+    "raw_sha256": "80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff",
+    "raw_path": "02876657/10f709cecfbb8d59c2536abb1e8e5eab/model_normalized.obj",
+    "sha256": "818c25da81e0639adabba2e2a4bf6903970caf3a12700759ea5e2152b57b58f7",
+    "path": "02876657/10f709cecfbb8d59c2536abb1e8e5eab/geometry.obj"
+  },
+  {
+    "dataset": "ShapeNet/ShapeNetCore",
+    "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+    "category": "loudspeaker",
+    "synset": "03691459",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "archive": "03691459.zip",
+    "member": "03691459/b03efb93acd16a49699abba79f165934/models/model_normalized.obj",
+    "raw_sha256": "e8923ec372fb1b00a6115ed3cd322a247871252175cdae93bd4e8aa890d19907",
+    "raw_path": "03691459/b03efb93acd16a49699abba79f165934/model_normalized.obj",
+    "sha256": "9637a00bb738a9011cfed69cac8b4385a75a4e430689f2e3ed28ad0e9b632ee0",
+    "path": "03691459/b03efb93acd16a49699abba79f165934/geometry.obj"
+  }
+]

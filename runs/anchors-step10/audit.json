@@ -1,0 +1,12 @@
+{
+  "paired_cells_verified": 18,
+  "paired_checkpoints": 18,
+  "reference_checkpoint_hashes": 9,
+  "independent_coverage": "scipy cKDTree",
+  "independent_query_error": "float64 absolute residuals",
+  "fresh_labels_per_object_rechecked": 64,
+  "curvature_fields": 216,
+  "sampled_root_lists_verified": 3456,
+  "old_final_query_arrays_read": false,
+  "unit_tests_passed": 60
+}

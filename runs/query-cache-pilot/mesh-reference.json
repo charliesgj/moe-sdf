@@ -1,0 +1,55 @@
+{
+  "pilot_sha256": "d91543d855c108f5bf3a4f501b2e4b3ecb670715d12a4943652fe22b664cd1c7",
+  "resolution": 128,
+  "label_convention": "Project triangle signed distance, evaluated at source grid vertices and fresh queries.",
+  "results": [
+    {
+      "object": "Thingi10K #129916",
+      "dataset": "Thingi10K",
+      "probe_seed": 2026112600,
+      "unique_grid_vertices": 26720,
+      "queries": 4096,
+      "mesh_grid_mae": 8.47759793769564e-05
+    },
+    {
+      "object": "Thingi10K #95497",
+      "dataset": "Thingi10K",
+      "probe_seed": 2026112601,
+      "unique_grid_vertices": 21825,
+      "queries": 4096,
+      "mesh_grid_mae": 0.0006507424494139817
+    },
+    {
+      "object": "Thingi10K #276935",
+      "dataset": "Thingi10K",
+      "probe_seed": 2026112602,
+      "unique_grid_vertices": 27912,
+      "queries": 4096,
+      "mesh_grid_mae": 0.0003689893443209478
+    },
+    {
+      "object": "mug",
+      "dataset": "ShapeNet",
+      "probe_seed": 2026112603,
+      "unique_grid_vertices": 26855,
+      "queries": 4096,
+      "mesh_grid_mae": 0.0021042050322889524
+    },
+    {
+      "object": "can",
+      "dataset": "ShapeNet",
+      "probe_seed": 2026112604,
+      "unique_grid_vertices": 25839,
+      "queries": 4096,
+      "mesh_grid_mae": 0.00011502039275574212
+    },
+    {
+      "object": "bathtub",
+      "dataset": "ShapeNet",
+      "probe_seed": 2026112605,
+      "unique_grid_vertices": 22341,
+      "queries": 4096,
+      "mesh_grid_mae": 0.0020808581537378064
+    }
+  ]
+}

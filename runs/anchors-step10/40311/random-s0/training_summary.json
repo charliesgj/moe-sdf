@@ -1,0 +1,19 @@
+{
+  "seconds": 103.37454225006513,
+  "steps": 12000,
+  "last_losses": {
+    "total": 0.0020758151076734066,
+    "sdf": 4.4868556869914755e-05,
+    "eikonal": 0.03020516410470009,
+    "surface": 3.346169614815153e-05,
+    "normal": 0.051734212785959244,
+    "step": 12000,
+    "validation_sdf_mse": 4.772513420903124e-05,
+    "validation_gate_entropy": 0.9823801517486572,
+    "validation_gate_effective_experts": 2.6708054542541504,
+    "validation_gate_max_weight": 0.6334600448608398,
+    "distance_sigma": 0.29120931029319763
+  },
+  "selected_step": 8900,
+  "best_validation_sdf_mse": 3.889464642270468e-05
+}

@@ -1,0 +1,193 @@
+{
+  "objects": {
+    "bowl": {
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "selection_rank": 2,
+      "distinct_source_triangles": 2064,
+      "raw_sha256": "96a334793617dbfa4ae4a66c0494274ef45bf4f159584d0bcc4c67c1ec0c8a9a",
+      "geometry_sha256": "fce25e7d77eb84fbc58c9e089d4d171d8e78a98aaf4422fae17023b5cd79a323",
+      "source_euler": 2,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "f8e9c87596204ae8567f11125b915e78918ead3a360b61b4d9355745a5bd4480"
+    },
+    "bottle": {
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "selection_rank": 14,
+      "distinct_source_triangles": 2156,
+      "raw_sha256": "80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff",
+      "geometry_sha256": "818c25da81e0639adabba2e2a4bf6903970caf3a12700759ea5e2152b57b58f7",
+      "source_euler": 2,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "a5f36b8e79cab9d472b27187d120d74ad9f8001f6a6600e1106ad5ab4955c92c"
+    },
+    "loudspeaker": {
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "selection_rank": 165,
+      "distinct_source_triangles": 344,
+      "raw_sha256": "e8923ec372fb1b00a6115ed3cd322a247871252175cdae93bd4e8aa890d19907",
+      "geometry_sha256": "9637a00bb738a9011cfed69cac8b4385a75a4e430689f2e3ed28ad0e9b632ee0",
+      "source_euler": 2,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "f4f0ccfa25f07441053c1d08c3c95f988c09ffcdf439be16ecbad95ab692cc79"
+    }
+  },
+  "by_object": {
+    "bowl": {
+      "mlp": {
+        "mae": 0.006971702134857575,
+        "broad_near_mae": 0.007353110238909721,
+        "median_cpu_ms": 0.8172388887032866,
+        "topology_match": 1.0
+      },
+      "learned": {
+        "mae": 0.005552817601710558,
+        "broad_near_mae": 0.005706077286352714,
+        "median_cpu_ms": 3.272822918370366,
+        "topology_match": 1.0
+      }
+    },
+    "bottle": {
+      "mlp": {
+        "mae": 0.002671381846691171,
+        "broad_near_mae": 0.002584814947719375,
+        "median_cpu_ms": 0.7985826348885894,
+        "topology_match": 1.0
+      },
+      "learned": {
+        "mae": 0.002120144742851456,
+        "broad_near_mae": 0.002268220608433088,
+        "median_cpu_ms": 3.2147978975748024,
+        "topology_match": 1.0
+      }
+    },
+    "loudspeaker": {
+      "mlp": {
+        "mae": 0.003786112725113829,
+        "broad_near_mae": 0.003908342526604732,
+        "median_cpu_ms": 0.7814854150637984,
+        "topology_match": 1.0
+      },
+      "learned": {
+        "mae": 0.004062644050767024,
+        "broad_near_mae": 0.004488217178732157,
+        "median_cpu_ms": 3.2233736167351403,
+        "topology_match": 1.0
+      }
+    }
+  },
+  "replayed_checkpoints": 18,
+  "checks": [
+    {
+      "category": "bowl",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 9600
+    },
+    {
+      "category": "bowl",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 10600
+    },
+    {
+      "category": "bowl",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 6500
+    },
+    {
+      "category": "bowl",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 7000
+    },
+    {
+      "category": "bowl",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 10400
+    },
+    {
+      "category": "bowl",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 10200
+    },
+    {
+      "category": "bottle",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 11600
+    },
+    {
+      "category": "bottle",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 9200
+    },
+    {
+      "category": "bottle",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 10000
+    },
+    {
+      "category": "bottle",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11600
+    },
+    {
+      "category": "bottle",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 10500
+    },
+    {
+      "category": "bottle",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 9400
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 11300
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11500
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 7300
+    },
+    {
+      "category": "loudspeaker",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 12000
+    }
+  ],
+  "recomputed_triangle_labels": 384,
+  "train_validation_test_coordinate_overlaps": 0,
+  "summary_sha256": "08aff6b58897c8a603058b886b930413eeb379a69e8358bfc6507712710f2ce5",
+  "selection_registry_sha256": "88b119dbdef8a86dff9a9872937acc3046e5b44ca35b6f90d98738b5b8efd806"
+}

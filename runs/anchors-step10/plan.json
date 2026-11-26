@@ -1,0 +1,17 @@
+{
+  "question": "With a fixed budget of 16 learned-distance experts, does better anchor coverage improve reconstruction?",
+  "reference": "runs/multiseed-step8/selected_frozen.json",
+  "objects": ["40311", "1536353", "472082"],
+  "seeds": [0, 1, 2],
+  "methods": ["fps", "random"],
+  "training": "Replay the nine learned-attention FPS commands with only the anchor policy and output directory changed. Use the same initialization, candidate pool, training queries, validation selection and 12000-step budget.",
+  "development_queries": {
+    "counts": {"sdf": 4096, "surface": 8192},
+    "seeds": {"40311": [231101, 231102], "1536353": [232101, 232102], "472082": [233101, 233102]},
+    "profile": "Equal uniform, Gaussian surface sigma 0.003, Gaussian surface sigma 0.01 and paired normal offsets 0.003; exact triangle SDF."
+  },
+  "primary": ["common query MAE", "surface-to-nearest-anchor p95 distance"],
+  "secondary": ["mean spatial coverage distance", "paired-offset balanced sign accuracy", "128-cubed watertightness, component count and Euler characteristic"],
+  "aggregation": "Keep all nine pairs. Report paired differences, equal-object means, per-object means and paired wins. Fresh queries are shared within each object. Selected checkpoints only.",
+  "frozen_test": "Do not open the step 8 final query arrays."
+}

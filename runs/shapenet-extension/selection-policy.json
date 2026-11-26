@@ -1,0 +1,15 @@
+{
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "version": 2,
+  "amendment": "Recorded before any model training. Direct OBJ screening exhausted all 186 bowls. Inspected candidates contained exactly coincident front/back triangles. The geometry reader retains one copy of each opposite-wound pair in original encounter order and ignores rendering seams. The category and ID order and all geometry checks are unchanged. Version 1 and its outcomes are retained.",
+  "categories": [
+    {"name": "bowl", "synset": "02880940"},
+    {"name": "bottle", "synset": "02876657"},
+    {"name": "loudspeaker", "synset": "03691459"}
+  ],
+  "model_order": "Sort each category's normalized OBJ model IDs by the hex SHA-256 of the UTF-8 text moe-sdf-shapenet-20261124/{synset}/{model_id}, breaking ties by model_id.",
+  "selection": "Use exact OBJ vertex positions and triangular faces. Collapse opposite-wound pairs of exactly coincident triangles, retaining the first winding and every distinct triangle. Reject other duplicates. Apply the existing normalized_mesh and check_signs checks to the resulting geometry. Choose the first eligible ID per category and freeze all three before training. Record all checked IDs and rejection reasons.",
+  "fits": {"methods": ["mlp", "learned"], "seeds": [0, 1, 2], "steps": 12000, "grid_resolution": 128},
+  "scope": "Individual shape fits on three categories, with fresh query evaluation. The authorization applies to local research access."
+}

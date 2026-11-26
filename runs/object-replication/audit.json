@@ -1,0 +1,373 @@
+{
+  "objects": {
+    "mug": {
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "selection_rank": 1,
+      "distinct_source_triangles": 824,
+      "raw_sha256": "9949406a9396ebbcfe0447bb7236722b49aa07319b9b711a049e53a9d596756b",
+      "geometry_sha256": "4e8dda253f98f868579d1cbcd49e412497a0c233389d724915cf1e03f7c18ede",
+      "source_euler": 0,
+      "sign_disagreements_on_128_probes": 13,
+      "fresh_queries_sha256": "fff9508c89e8cc2260d81c3110590bb1d43210e00cc1ed46de5292401a7e45d3"
+    },
+    "can": {
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "selection_rank": 1,
+      "distinct_source_triangles": 680,
+      "raw_sha256": "bf4814f92cb784f25c505eb95058636cbda763858193ca2f954cbaa183dcae40",
+      "geometry_sha256": "5c96adaefb4a7882d844dfd65b5972a72fb2ac387d6d2a8451c66e0166246f23",
+      "source_euler": 2,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "e891b62b49e89923278fdbb9d020c4eb09c3566b30127843ec52e7e2248f32c5"
+    },
+    "bathtub": {
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "selection_rank": 20,
+      "distinct_source_triangles": 6016,
+      "raw_sha256": "ce8ff86ed9e61558bc150fb873402646c29d8c573362c558e6d0e91519cb2224",
+      "geometry_sha256": "d33347494132b3083dc0fb11e43b11a9dddb6700a4e754637f3b1f3101f6e530",
+      "source_euler": -2,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "2091b4219ea83f207fa2ac45620995fb76ffc65b060809de6fc420b9a81df96a"
+    },
+    "Thingi10K #129916": {
+      "model_id": "129916",
+      "geometry_sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+      "raw_sha256": "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+      "distinct_source_triangles": 416,
+      "source_euler": 0,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "03b31517680d0332d609e6b87d75223eaed672ba939d2b9d909e8a9cf2c7e8a3"
+    },
+    "Thingi10K #95497": {
+      "model_id": "95497",
+      "geometry_sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+      "raw_sha256": "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+      "distinct_source_triangles": 1422,
+      "source_euler": 0,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "1980aab0aa1289d71ae07486f607d5c6d96c57d7e26ccb4161c52c98f7253546"
+    },
+    "Thingi10K #276935": {
+      "model_id": "276935",
+      "geometry_sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+      "raw_sha256": "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a",
+      "distinct_source_triangles": 2608,
+      "source_euler": -36,
+      "sign_disagreements_on_128_probes": 0,
+      "fresh_queries_sha256": "17111b04556fb02efed3ce79fb9e34276c6513dc04eb060a2988d69ad154fbf9"
+    }
+  },
+  "by_object": {
+    "Thingi10K #129916": {
+      "mlp": {
+        "mae": 0.003940400900319219,
+        "broad_near_mae": 0.0038546447176486254,
+        "median_cpu_ms": 1.0237687500193715,
+        "topology_match": 1.0
+      },
+      "learned": {
+        "mae": 0.00361748063005507,
+        "broad_near_mae": 0.0036832435677448907,
+        "median_cpu_ms": 3.996288904454559,
+        "topology_match": 1.0
+      }
+    },
+    "Thingi10K #95497": {
+      "mlp": {
+        "mae": 0.004561119092007478,
+        "broad_near_mae": 0.005477526535590489,
+        "median_cpu_ms": 0.9717284507739047,
+        "topology_match": 0.0
+      },
+      "learned": {
+        "mae": 0.004986533895134926,
+        "broad_near_mae": 0.006368023964265983,
+        "median_cpu_ms": 4.017154166164498,
+        "topology_match": 0.0
+      }
+    },
+    "Thingi10K #276935": {
+      "mlp": {
+        "mae": 0.01576150891681512,
+        "broad_near_mae": 0.02155557709435622,
+        "median_cpu_ms": 0.9961902784804503,
+        "topology_match": 0.0
+      },
+      "learned": {
+        "mae": 0.015323730496068796,
+        "broad_near_mae": 0.018274471163749695,
+        "median_cpu_ms": 3.9268881858636937,
+        "topology_match": 0.0
+      }
+    },
+    "mug": {
+      "mlp": {
+        "mae": 0.011151967570185661,
+        "broad_near_mae": 0.0079581953274707,
+        "median_cpu_ms": 1.0621006833389401,
+        "topology_match": 0.0
+      },
+      "learned": {
+        "mae": 0.012046740079919497,
+        "broad_near_mae": 0.008935256550709406,
+        "median_cpu_ms": 3.671355549401293,
+        "topology_match": 0.0
+      }
+    },
+    "can": {
+      "mlp": {
+        "mae": 0.0032080335076898336,
+        "broad_near_mae": 0.00306745160681506,
+        "median_cpu_ms": 0.9225847160754105,
+        "topology_match": 1.0
+      },
+      "learned": {
+        "mae": 0.002322814737757047,
+        "broad_near_mae": 0.002241218617806832,
+        "median_cpu_ms": 3.4763388878976307,
+        "topology_match": 1.0
+      }
+    },
+    "bathtub": {
+      "mlp": {
+        "mae": 0.005418831016868353,
+        "broad_near_mae": 0.008393254751960436,
+        "median_cpu_ms": 0.8443729331096014,
+        "topology_match": 0.0
+      },
+      "learned": {
+        "mae": 0.005740072267750899,
+        "broad_near_mae": 0.009725930169224739,
+        "median_cpu_ms": 3.340845132091393,
+        "topology_match": 0.0
+      }
+    }
+  },
+  "replayed_checkpoints": 36,
+  "checks": [
+    {
+      "category": "Thingi10K #129916",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "Thingi10K #129916",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 11200
+    },
+    {
+      "category": "Thingi10K #129916",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "Thingi10K #129916",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11200
+    },
+    {
+      "category": "Thingi10K #129916",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 12000
+    },
+    {
+      "category": "Thingi10K #129916",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 8900
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 11600
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 11000
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 8800
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 11400
+    },
+    {
+      "category": "Thingi10K #95497",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 11100
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 12000
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 12000
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 9500
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 12000
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 11400
+    },
+    {
+      "category": "Thingi10K #276935",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 11800
+    },
+    {
+      "category": "mug",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 10200
+    },
+    {
+      "category": "mug",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 8600
+    },
+    {
+      "category": "mug",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 9200
+    },
+    {
+      "category": "mug",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "mug",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 10800
+    },
+    {
+      "category": "mug",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 11900
+    },
+    {
+      "category": "can",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 12000
+    },
+    {
+      "category": "can",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 8600
+    },
+    {
+      "category": "can",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 9500
+    },
+    {
+      "category": "can",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11700
+    },
+    {
+      "category": "can",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 11200
+    },
+    {
+      "category": "can",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 10400
+    },
+    {
+      "category": "bathtub",
+      "seed": 0,
+      "method": "mlp",
+      "validation_selected_step": 11100
+    },
+    {
+      "category": "bathtub",
+      "seed": 0,
+      "method": "learned",
+      "validation_selected_step": 10900
+    },
+    {
+      "category": "bathtub",
+      "seed": 1,
+      "method": "mlp",
+      "validation_selected_step": 9600
+    },
+    {
+      "category": "bathtub",
+      "seed": 1,
+      "method": "learned",
+      "validation_selected_step": 11400
+    },
+    {
+      "category": "bathtub",
+      "seed": 2,
+      "method": "mlp",
+      "validation_selected_step": 10900
+    },
+    {
+      "category": "bathtub",
+      "seed": 2,
+      "method": "learned",
+      "validation_selected_step": 11500
+    }
+  ],
+  "recomputed_triangle_labels": 768,
+  "train_validation_test_coordinate_overlaps": 0,
+  "summary_sha256": "6e0929d1aa594ac037cd4387336d56874575af823f18aa39b05724ef5b322734",
+  "selection_registry_sha256": "233d49d73b89c85e100f9a75543ab0e01bf37c06e573bb5ad0b441f28b6778e4",
+  "all_checkpoints_frozen_before_test_queries": true,
+  "plan_sha256": "ee74f3fcb73f0d3c98718bbaaa035c3c721932892c01081f817fd59fb7a4e268",
+  "input_manifest_sha256": "0f7f3193b8f43500b35eda5504b963f1d1353ffee53062645efb7948ca03c09c"
+}

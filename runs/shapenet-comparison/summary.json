@@ -1,0 +1,508 @@
+{
+  "dataset": "ShapeNetCore v2",
+  "planned": 18,
+  "completed": 18,
+  "geometry_failures": [],
+  "results": [
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-1/mlp-s0/checkpoint.pt",
+      "sha256": "9c862be3554283fd2b96521f500abf35711c7b7d1d16b9ddf0b90848cc45ba62",
+      "mae": 0.006860862486064434,
+      "broad_near_mae": 0.007181838154792786,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 58136,
+        "reconstruction_faces": 116268,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8341624983586371
+    },
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-1/learned-s0/checkpoint.pt",
+      "sha256": "d20a667bef6fedecd1b8eab72d6eee271fdc6000f4012ff58dc82270ccd4e4f0",
+      "mae": 0.005340526811778545,
+      "broad_near_mae": 0.005495648831129074,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 57650,
+        "reconstruction_faces": 115296,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2579104066826403
+    },
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-1/mlp-s1/checkpoint.pt",
+      "sha256": "0ea2726562f0d97401d651197b15fa909430fd82e74dc097559f3f38a84cab89",
+      "mae": 0.006534034851938486,
+      "broad_near_mae": 0.007414650171995163,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 58168,
+        "reconstruction_faces": 116332,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8150375098921359
+    },
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-1/learned-s1/checkpoint.pt",
+      "sha256": "ae46ae6a99982356f1e22c3e0205bc8842255e67bb9ed2949a9351aabe3e2d1a",
+      "mae": 0.0059460061602294445,
+      "broad_near_mae": 0.005985325202345848,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 57728,
+        "reconstruction_faces": 115452,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2659333548508584
+    },
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-1/mlp-s2/checkpoint.pt",
+      "sha256": "15f0e48a4127015ddd65c137e3188642345b5104776d2d7f6280559d64336c8f",
+      "mae": 0.007520209066569805,
+      "broad_near_mae": 0.0074628423899412155,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 58526,
+        "reconstruction_faces": 117048,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.802516657859087
+    },
+    {
+      "category": "bowl",
+      "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-1/learned-s2/checkpoint.pt",
+      "sha256": "c0aa0dafcb2e2c8e3b939852abd047c042320e13896b9665f826e62fe7905598",
+      "mae": 0.005371919833123684,
+      "broad_near_mae": 0.0056372578255832195,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 57306,
+        "reconstruction_faces": 114608,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2946249935775995
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-2/mlp-s0/checkpoint.pt",
+      "sha256": "278da20b00f75263120ac6716203ed7efbc7cbeded0c14123abdf270f1dd6401",
+      "mae": 0.0031527704559266567,
+      "broad_near_mae": 0.0030510530341416597,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13856,
+        "reconstruction_faces": 27708,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.815656257327646
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-2/learned-s0/checkpoint.pt",
+      "sha256": "60732e3f51f43fe35cd459c0a2937902073d7b919e3a1d6ed59a6ab865455e37",
+      "mae": 0.002115121576935053,
+      "broad_near_mae": 0.002364997984841466,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13814,
+        "reconstruction_faces": 27624,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.216977044939995
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-2/mlp-s1/checkpoint.pt",
+      "sha256": "b6ab1032ac8f6482cc1cdb9718bbd9532d1d84e40beb88e97f15e62f227dae3c",
+      "mae": 0.0024421527050435543,
+      "broad_near_mae": 0.002331067342311144,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13758,
+        "reconstruction_faces": 27512,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.7988750003278255
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-2/learned-s1/checkpoint.pt",
+      "sha256": "6463f6a835ed8d2448c4ca29b543c6f90580955ca5655aea8ed87c8e9f722ac5",
+      "mae": 0.002056020312011242,
+      "broad_near_mae": 0.002142098732292652,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13788,
+        "reconstruction_faces": 27572,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2230062410235405
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-2/mlp-s2/checkpoint.pt",
+      "sha256": "02f12f8aa6bbd57a478eb502af699576012609de53544bedf4d967ca6d55cfb1",
+      "mae": 0.002419222379103303,
+      "broad_near_mae": 0.0023723244667053223,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13668,
+        "reconstruction_faces": 27332,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.7812166470102966
+    },
+    {
+      "category": "bottle",
+      "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-2/learned-s2/checkpoint.pt",
+      "sha256": "576743fe58d3e342d653f534fa18fbddfd98eca7d06266a0a9ea2b2b7cea4e5a",
+      "mae": 0.0021892923396080732,
+      "broad_near_mae": 0.002297565108165145,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13794,
+        "reconstruction_faces": 27584,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2044104067608714
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-3/mlp-s0/checkpoint.pt",
+      "sha256": "6bbacff2b602692e3913f32ce7dcd553a9bf9a42c08d7834b464af0fb24ecb8f",
+      "mae": 0.0041280509904026985,
+      "broad_near_mae": 0.00435170903801918,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 23477,
+        "reconstruction_faces": 46950,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.7830687565729022
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-3/learned-s0/checkpoint.pt",
+      "sha256": "00629cf4c076e4f61bf00fb1e8796cc440c5dd8eb9c4fb18e9e446125a3746fb",
+      "mae": 0.004188970196992159,
+      "broad_near_mae": 0.004627631977200508,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 23984,
+        "reconstruction_faces": 47964,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.253958304412663
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-3/mlp-s1/checkpoint.pt",
+      "sha256": "684cd46ce4cac80a1b15efe310819e7549ae5c3023883b1b1c3665c71b266f02",
+      "mae": 0.003786447225138545,
+      "broad_near_mae": 0.0037458851002156734,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 23034,
+        "reconstruction_faces": 46064,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.7830541464500129
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-3/learned-s1/checkpoint.pt",
+      "sha256": "c28c9e2ab36c8fa4ad38e325d398a5571bc081785215b2677c3b3855e59ebd84",
+      "mae": 0.0038620918057858944,
+      "broad_near_mae": 0.004324536304920912,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 23966,
+        "reconstruction_faces": 47928,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2145020901225507
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-3/mlp-s2/checkpoint.pt",
+      "sha256": "f4dd5fca4855f4b88bbdc2fe3ad19d7728c80a194aedaf990ca844607472abbf",
+      "mae": 0.0034438399598002434,
+      "broad_near_mae": 0.003627433441579342,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 23768,
+        "reconstruction_faces": 47532,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.7783333421684802
+    },
+    {
+      "category": "loudspeaker",
+      "model_id": "b03efb93acd16a49699abba79f165934",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-3/learned-s2/checkpoint.pt",
+      "sha256": "1b543a94ed9edfb390fda4b7654244320fc10ad95b6d4e162cf6ee7d0cead229",
+      "mae": 0.00413687014952302,
+      "broad_near_mae": 0.00451248325407505,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 24060,
+        "reconstruction_faces": 48116,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2016604556702077
+    }
+  ],
+  "macro": {
+    "mlp": {
+      "mae": 0.004476398902220858,
+      "broad_near_mae": 0.004615422571077943,
+      "median_cpu_ms": 0.7991023128852248,
+      "topology_match": 1.0
+    },
+    "learned": {
+      "mae": 0.003911868798443013,
+      "broad_near_mae": 0.004154171691172653,
+      "median_cpu_ms": 3.2369981442267695,
+      "topology_match": 1.0
+    }
+  }
+}

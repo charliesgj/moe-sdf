@@ -1,0 +1,146 @@
+[
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-1/mlp-s0/checkpoint.pt",
+    "sha256": "9c862be3554283fd2b96521f500abf35711c7b7d1d16b9ddf0b90848cc45ba62"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-1/learned-s0/checkpoint.pt",
+    "sha256": "d20a667bef6fedecd1b8eab72d6eee271fdc6000f4012ff58dc82270ccd4e4f0"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-1/mlp-s1/checkpoint.pt",
+    "sha256": "0ea2726562f0d97401d651197b15fa909430fd82e74dc097559f3f38a84cab89"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-1/learned-s1/checkpoint.pt",
+    "sha256": "ae46ae6a99982356f1e22c3e0205bc8842255e67bb9ed2949a9351aabe3e2d1a"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-1/mlp-s2/checkpoint.pt",
+    "sha256": "15f0e48a4127015ddd65c137e3188642345b5104776d2d7f6280559d64336c8f"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ea473a79fd2c98e5789eafad9d8a9394",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-1/learned-s2/checkpoint.pt",
+    "sha256": "c0aa0dafcb2e2c8e3b939852abd047c042320e13896b9665f826e62fe7905598"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-2/mlp-s0/checkpoint.pt",
+    "sha256": "278da20b00f75263120ac6716203ed7efbc7cbeded0c14123abdf270f1dd6401"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-2/learned-s0/checkpoint.pt",
+    "sha256": "60732e3f51f43fe35cd459c0a2937902073d7b919e3a1d6ed59a6ab865455e37"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-2/mlp-s1/checkpoint.pt",
+    "sha256": "b6ab1032ac8f6482cc1cdb9718bbd9532d1d84e40beb88e97f15e62f227dae3c"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-2/learned-s1/checkpoint.pt",
+    "sha256": "6463f6a835ed8d2448c4ca29b543c6f90580955ca5655aea8ed87c8e9f722ac5"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-2/mlp-s2/checkpoint.pt",
+    "sha256": "02f12f8aa6bbd57a478eb502af699576012609de53544bedf4d967ca6d55cfb1"
+  },
+  {
+    "category": "bottle",
+    "model_id": "10f709cecfbb8d59c2536abb1e8e5eab",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-2/learned-s2/checkpoint.pt",
+    "sha256": "576743fe58d3e342d653f534fa18fbddfd98eca7d06266a0a9ea2b2b7cea4e5a"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-3/mlp-s0/checkpoint.pt",
+    "sha256": "6bbacff2b602692e3913f32ce7dcd553a9bf9a42c08d7834b464af0fb24ecb8f"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-3/learned-s0/checkpoint.pt",
+    "sha256": "00629cf4c076e4f61bf00fb1e8796cc440c5dd8eb9c4fb18e9e446125a3746fb"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-3/mlp-s1/checkpoint.pt",
+    "sha256": "684cd46ce4cac80a1b15efe310819e7549ae5c3023883b1b1c3665c71b266f02"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-3/learned-s1/checkpoint.pt",
+    "sha256": "c28c9e2ab36c8fa4ad38e325d398a5571bc081785215b2677c3b3855e59ebd84"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-3/mlp-s2/checkpoint.pt",
+    "sha256": "f4dd5fca4855f4b88bbdc2fe3ad19d7728c80a194aedaf990ca844607472abbf"
+  },
+  {
+    "category": "loudspeaker",
+    "model_id": "b03efb93acd16a49699abba79f165934",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-3/learned-s2/checkpoint.pt",
+    "sha256": "1b543a94ed9edfb390fda4b7654244320fc10ad95b6d4e162cf6ee7d0cead229"
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "question": "On three new individually fitted ShapeNet instances, how much accuracy does a frozen, K-independent finite-kernel MoE retain at its measured query cost relative to a global MLP and a distance-modulated softmax MoE?",
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "categories": [
+    {
+      "name": "bowl",
+      "synset": "02880940"
+    },
+    {
+      "name": "mug",
+      "synset": "03797390"
+    },
+    {
+      "name": "bathtub",
+      "synset": "02808440"
+    }
+  ],
+  "order_salt": "moe-sdf-shapenet-kernel-transfer-20261126",
+  "selection": "One new bowl, mug and bathtub, in this order. Use the existing official archive member ordering by SHA-256 of order_salt/synset/model_id, the first eligible closed single-component geometry under the existing reader and sign checks, and exclusions below. Do not select by learned performance.",
+  "excluded_shape_ids": [
+    "10f709cecfbb8d59c2536abb1e8e5eab",
+    "129880fda38f3f2ba1ab68e159bfb347",
+    "97a2ac7e8ada9d981f003e83c2518be8",
+    "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "b03efb93acd16a49699abba79f165934",
+    "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "d917f63efd341a0f54d7082b34825ef0",
+    "dcec634f18e12427c2c72e575af174cd",
+    "ea473a79fd2c98e5789eafad9d8a9394"
+  ],
+  "excluded_shape_hashes": [
+    "4e8dda253f98f868579d1cbcd49e412497a0c233389d724915cf1e03f7c18ede",
+    "580e5796b391d831a6caf33fad04080c34dd88d11dc3033423b2ba1cb98d2bb4",
+    "5c96adaefb4a7882d844dfd65b5972a72fb2ac387d6d2a8451c66e0166246f23",
+    "60fd9dc71859b1d795af52c27256274fe1c41770893a70a0eaecd92c5532cd41",
+    "7c1514e0f303ad8b47c2a94e82a76856bb8cc2c01f420c2416b3fc97c128a9cf",
+    "7de20985c0c86c6fa7dc631b9f7372801a1f7963bca0a941eabc5afa677dbb8b",
+    "80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff",
+    "818c25da81e0639adabba2e2a4bf6903970caf3a12700759ea5e2152b57b58f7",
+    "9637a00bb738a9011cfed69cac8b4385a75a4e430689f2e3ed28ad0e9b632ee0",
+    "96a334793617dbfa4ae4a66c0494274ef45bf4f159584d0bcc4c67c1ec0c8a9a",
+    "9949406a9396ebbcfe0447bb7236722b49aa07319b9b711a049e53a9d596756b",
+    "bf4814f92cb784f25c505eb95058636cbda763858193ca2f954cbaa183dcae40",
+    "c974679480112e626a5f65a0e9651c78fea521f14566cc6889ec3b89c80b8529",
+    "ce8ff86ed9e61558bc150fb873402646c29d8c573362c558e6d0e91519cb2224",
+    "d33347494132b3083dc0fb11e43b11a9dddb6700a4e754637f3b1f3101f6e530",
+    "d46f92ebde7df4ae667780cda6c4b047a82aa55cbda8b8a230bc7d5d8ef2c325",
+    "e8923ec372fb1b00a6115ed3cd322a247871252175cdae93bd4e8aa890d19907",
+    "fce25e7d77eb84fbc58c9e089d4d171d8e78a98aaf4422fae17023b5cd79a323"
+  ],
+  "prior_manifests": {
+    "data/raw/shapenetcore-v2/manifest.json": "d994e9c897104dd22a37d8c8231f09191be05080e9256a10a841da4006c83310",
+    "data/raw/object-extension/shape/manifest.json": "8e08f304a1e81a7c0564125a2cb9dc7df50b5fc4905aeb517adb82c8466fc72a",
+    "data/raw/distance-fit-round/shape/manifest.json": "fee78dcba263f88003d179cbb55cabf5ccdfda7b62558d96775f1d074a0b2826"
+  },
+  "fits": {
+    "methods": [
+      "mlp",
+      "learned",
+      "kernel"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "distance_loss": "scaled-huber",
+    "steps": 12000,
+    "expected_cells": 27,
+    "grid_resolution": 128
+  },
+  "model_args": {
+    "mlp": [
+      "--model",
+      "baseline",
+      "--width",
+      "99",
+      "--depth",
+      "3"
+    ],
+    "learned": [
+      "--model",
+      "attention",
+      "--width",
+      "32",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--attention-mode",
+      "learned"
+    ],
+    "kernel": [
+      "--model",
+      "kernel",
+      "--width",
+      "120",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--kernel-features",
+      "16",
+      "--residual-features",
+      "32",
+      "--query-width",
+      "32",
+      "--feature-floor",
+      "0.0001"
+    ]
+  },
+  "parameters": {
+    "mlp": 20296,
+    "learned": 20385,
+    "kernel": 20296
+  },
+  "data_seed_base": 2026112640,
+  "counts": {
+    "train": 32768,
+    "eval": 4096,
+    "surface": 8192
+  },
+  "data_protocol": "Object index i starts at zero and adds 100*i. Add offsets 0,1,2 for train, validation, normals and 3,4 for fresh common and broad test points. Common is equal quarters of cube, surface Gaussian 0.003/0.01 and paired normal offsets at 0.003. Broad is Gaussian at 0.05. Use identical points, seeds, scaled Huber (0.1 x SmoothL1, beta 0.003), batch 256, gradient batch 64, Eikonal/surface/normal weights 0.05/0.1/0.01, Adam 0.001. Select by minimum validation SDF MSE every 100 steps, then freeze all 27 weights before drawing test coordinates.",
+  "measurement": "Deploy direct MLP and softmax, and the frozen algebraic snapshot for kernel; test the explicit dense kernel as an implementation reference. No spatial grid lookup for query timings. A grid of resolution 128 is used for mesh extraction. Measure median single-thread CPU milliseconds per 1024 shared queries over seven interleaved rounds of 20 calls after warmup. Measure complete kernel snapshot construction separately over seven repetitions and record tensor bytes. The other two fields need no equivalent after-load preprocessing.",
+  "analysis": "Give each seed equal weight inside each object, then each object equal weight. Report all three object means, common and broad MAE, sign on normal offsets, 128-cubed topology matches, direct query time and preprocessing. Report kernel relative to softmax and MLP (positive means higher MAE); also softmax relative to MLP. Speed and error are separate outcomes. The combined efficiency and accuracy claim requires lower cohort common MAE than the MLP and lower latency than softmax. Report broader errors and per-object results whatever the outcome.",
+  "verification": "Check source selection, disjoint coordinate splits, all validation-selected weights and the on-disk reconstructions. Compare dense and frozen finite-kernel fields on both complete test profiles and compare input gradients in float64 on fixed probes. Independently recompute unsigned distances on all test points with original signs; check signs by containment on fixed probes and report winding-sign sensitivity if triggered. Hold architecture, seed list and model-selection rule fixed."
+}

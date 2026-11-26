@@ -1,0 +1,824 @@
+{
+  "measurements_sha256": "1811f3066fc318160631028a6b8bb26c30f9f016c4ba488369a0b7bfeea7cb95",
+  "comparison": "Minimum over every source triangle, with the original signs. Flags use the original absolute 1e-6 and relative 1e-5 tolerance.",
+  "objects": {
+    "48224": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 2,
+        "max_absolute_change": 1.9794702026936103e-06,
+        "mean_absolute_change": 3.4571924509639666e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 5.5517691704976e-07,
+        "mean_absolute_change": 9.60619234458731e-10,
+        "outside_library_tie_rule": 0
+      }
+    },
+    "40171": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 5,
+        "max_absolute_change": 5.880659112812443e-06,
+        "mean_absolute_change": 5.531625031718317e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 2.690516778137281e-07,
+        "mean_absolute_change": 8.923752771240608e-10,
+        "outside_library_tie_rule": 0
+      }
+    },
+    "70831": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 7,
+        "max_absolute_change": 2.9491451313812256e-06,
+        "mean_absolute_change": 7.255793854543489e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 7.872589414979411e-07,
+        "mean_absolute_change": 1.509304697839219e-09,
+        "outside_library_tie_rule": 0
+      }
+    },
+    "ae5c7d8a453d3ef736b0f2a1430e993a": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 7.804143970730013e-07,
+        "mean_absolute_change": 2.5578040468223696e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 2.006332848365766e-07,
+        "mean_absolute_change": 7.091869749935184e-10,
+        "outside_library_tie_rule": 0
+      }
+    },
+    "dcec634f18e12427c2c72e575af174cd": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 1,
+        "max_absolute_change": 1.1448241799597546e-06,
+        "mean_absolute_change": 2.2998421811386596e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 0,
+        "max_absolute_change": 5.143232405654605e-07,
+        "mean_absolute_change": 1.030212039623091e-09,
+        "outside_library_tie_rule": 0
+      }
+    },
+    "97a2ac7e8ada9d981f003e83c2518be8": {
+      "common": {
+        "queries": 4096,
+        "outside_original_tolerance": 1,
+        "max_absolute_change": 1.251514760214345e-06,
+        "mean_absolute_change": 2.8901520007352914e-09,
+        "outside_library_tie_rule": 0
+      },
+      "broad": {
+        "queries": 4096,
+        "outside_original_tolerance": 1,
+        "max_absolute_change": 1.2412702118935748e-06,
+        "mean_absolute_change": 9.453308405927693e-10,
+        "outside_library_tie_rule": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0056337586479132855,
+      "grid_mae": 0.0056398248735420415,
+      "broad_mae": 0.0055537880608674765
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.004312528668712435,
+      "grid_mae": 0.004306382654716515,
+      "broad_mae": 0.004239933664950651
+    },
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0038554060497627022,
+      "grid_mae": 0.003885596802237919,
+      "broad_mae": 0.003874517741266916
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0027938884785570412,
+      "grid_mae": 0.0028167107040022155,
+      "broad_mae": 0.0030849257602777996
+    },
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.0054509331529177755,
+      "grid_mae": 0.005446701401166621,
+      "broad_mae": 0.004805263846560412
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.004396459294987548,
+      "grid_mae": 0.004398336640160413,
+      "broad_mae": 0.004275531439890502
+    },
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.003212929657045846,
+      "grid_mae": 0.003221276242943379,
+      "broad_mae": 0.0030437153225593835
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.002666845796725442,
+      "grid_mae": 0.0026886109494547394,
+      "broad_mae": 0.002973683208724741
+    },
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.005846283094763293,
+      "grid_mae": 0.005839994112517995,
+      "broad_mae": 0.005703192478933787
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.004568167481418523,
+      "grid_mae": 0.004567451771687839,
+      "broad_mae": 0.004693432668251754
+    },
+    {
+      "model_id": "48224",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.0034881814162029167,
+      "grid_mae": 0.003493176598940125,
+      "broad_mae": 0.0033285569455606193
+    },
+    {
+      "model_id": "48224",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.0027577064001390065,
+      "grid_mae": 0.002763135032804178,
+      "broad_mae": 0.003010135614017172
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0031428179229799377,
+      "grid_mae": 0.0032500095211356436,
+      "broad_mae": 0.0027998131061615006
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.002886962031561197,
+      "grid_mae": 0.0031197338592992446,
+      "broad_mae": 0.0023514925028730784
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0024261662786402597,
+      "grid_mae": 0.002539969737414585,
+      "broad_mae": 0.0021578494874977105
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.0019790646723997357,
+      "grid_mae": 0.0021569380461198802,
+      "broad_mae": 0.0017993742730326502
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.003417005433562656,
+      "grid_mae": 0.0035628157216068975,
+      "broad_mae": 0.003022611522757866
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.002897587737020282,
+      "grid_mae": 0.0030582486911643054,
+      "broad_mae": 0.002203012670775959
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.002312309534332999,
+      "grid_mae": 0.0024142582688197935,
+      "broad_mae": 0.001952225215373392
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.0020912544722959366,
+      "grid_mae": 0.002191312140861704,
+      "broad_mae": 0.0017631362345715256
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.0030617662107880386,
+      "grid_mae": 0.0031185954661782722,
+      "broad_mae": 0.0027093198860631304
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.002795073475468121,
+      "grid_mae": 0.0029987228131171492,
+      "broad_mae": 0.002144993573413236
+    },
+    {
+      "model_id": "40171",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.002637310295756922,
+      "grid_mae": 0.002671803063601423,
+      "broad_mae": 0.0025938268581825147
+    },
+    {
+      "model_id": "40171",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.0020397303967522764,
+      "grid_mae": 0.002172491058898136,
+      "broad_mae": 0.0018896170816745644
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.005828251055652817,
+      "grid_mae": 0.005829409436621625,
+      "broad_mae": 0.006801390273200916
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.005413501633411987,
+      "grid_mae": 0.005403133724355098,
+      "broad_mae": 0.006548265778794676
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.004294756412977626,
+      "grid_mae": 0.004265294432296464,
+      "broad_mae": 0.005162554745585525
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "Thingi10K",
+      "mae": 0.003757138870231362,
+      "grid_mae": 0.00378369110329626,
+      "broad_mae": 0.004948023332612768
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.005143100755173898,
+      "grid_mae": 0.0051421189218887695,
+      "broad_mae": 0.005742818822782518
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.005541101329343625,
+      "grid_mae": 0.005502760943201178,
+      "broad_mae": 0.006132199671165295
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.004064286449678035,
+      "grid_mae": 0.004061439436530475,
+      "broad_mae": 0.004902856099514273
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "Thingi10K",
+      "mae": 0.003839134329544791,
+      "grid_mae": 0.003856023626912973,
+      "broad_mae": 0.005439848987935205
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.00557278716908692,
+      "grid_mae": 0.005529480780774417,
+      "broad_mae": 0.0055796081326540976
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.005715693622843902,
+      "grid_mae": 0.005731021063249228,
+      "broad_mae": 0.006639324331734765
+    },
+    {
+      "model_id": "70831",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.004079825010574609,
+      "grid_mae": 0.004078940173838824,
+      "broad_mae": 0.005230710615695534
+    },
+    {
+      "model_id": "70831",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "Thingi10K",
+      "mae": 0.004238523213478878,
+      "grid_mae": 0.004224242204123282,
+      "broad_mae": 0.005895221714555547
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.0037356805356114353,
+      "grid_mae": 0.003753894387733085,
+      "broad_mae": 0.003876787261949179
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.0031679808705514013,
+      "grid_mae": 0.00316560037175612,
+      "broad_mae": 0.003173919739657578
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.0026943497770644505,
+      "grid_mae": 0.0027542860651080556,
+      "broad_mae": 0.002595669188278261
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.002256978179844603,
+      "grid_mae": 0.0022707387401158653,
+      "broad_mae": 0.002460004062948421
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0033351622778030037,
+      "grid_mae": 0.003321693889541263,
+      "broad_mae": 0.0031962039362856973
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0037240049781079184,
+      "grid_mae": 0.0037324232505097366,
+      "broad_mae": 0.0036541437704732402
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.002402447456799301,
+      "grid_mae": 0.002462465341036454,
+      "broad_mae": 0.0025554058801249366
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.002363804800319531,
+      "grid_mae": 0.0023991715103157864,
+      "broad_mae": 0.002746636013110862
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.003333743960844044,
+      "grid_mae": 0.0033494763504097916,
+      "broad_mae": 0.0030222807858471404
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.003449912775217981,
+      "grid_mae": 0.003417340658900799,
+      "broad_mae": 0.0036887438640193625
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.002097539250489354,
+      "grid_mae": 0.002132941418535126,
+      "broad_mae": 0.0019176635237686205
+    },
+    {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.0021810137308728617,
+      "grid_mae": 0.002210805121535116,
+      "broad_mae": 0.002527348124203095
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.0073596474526017065,
+      "grid_mae": 0.007416926663252556,
+      "broad_mae": 0.0070735914777879
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.005669034848186585,
+      "grid_mae": 0.005668926804188526,
+      "broad_mae": 0.005791609990972843
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.005078058317199653,
+      "grid_mae": 0.005068097602273598,
+      "broad_mae": 0.004872190502982118
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.003216353936374975,
+      "grid_mae": 0.0032217235836220944,
+      "broad_mae": 0.00360515042720308
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.006332281069173114,
+      "grid_mae": 0.006351488428427194,
+      "broad_mae": 0.005838585771994502
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.005734080224360007,
+      "grid_mae": 0.005717707355552067,
+      "broad_mae": 0.005989668423772526
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.003237571479184104,
+      "grid_mae": 0.003260695369783827,
+      "broad_mae": 0.003214076290945223
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0033771125293034516,
+      "grid_mae": 0.003386722888043722,
+      "broad_mae": 0.004063940816884179
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.0066062415344777005,
+      "grid_mae": 0.006568188110231433,
+      "broad_mae": 0.006446173889996127
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.005574571530275348,
+      "grid_mae": 0.005525943757752227,
+      "broad_mae": 0.005630927348832209
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.004138804392401694,
+      "grid_mae": 0.004145954719243651,
+      "broad_mae": 0.004015064560731141
+    },
+    {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.003435947971336263,
+      "grid_mae": 0.003414049716162014,
+      "broad_mae": 0.003975006438367425
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.004203369743399931,
+      "grid_mae": 0.004328286033911614,
+      "broad_mae": 0.004159507522497204
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.003930800212413863,
+      "grid_mae": 0.003957932624639324,
+      "broad_mae": 0.003893612960497524
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.002692885519312774,
+      "grid_mae": 0.002684647355350009,
+      "broad_mae": 0.002871706124291252
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 0,
+      "dataset": "ShapeNet",
+      "mae": 0.0026854618258078315,
+      "grid_mae": 0.002725143630900796,
+      "broad_mae": 0.003797331290885669
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.004688603545530778,
+      "grid_mae": 0.004850603270076701,
+      "broad_mae": 0.004522866535040993
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0042200544155981,
+      "grid_mae": 0.0041188354691607375,
+      "broad_mae": 0.004074615618771972
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0027693414631020374,
+      "grid_mae": 0.002875797889373243,
+      "broad_mae": 0.0026717371082596274
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 1,
+      "dataset": "ShapeNet",
+      "mae": 0.0024281820066228525,
+      "grid_mae": 0.0023904673299439023,
+      "broad_mae": 0.002505778685390338
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.004387549978114759,
+      "grid_mae": 0.004264170014638545,
+      "broad_mae": 0.004210085860120329
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "mse",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.0038784726402815678,
+      "grid_mae": 0.0037899560393802206,
+      "broad_mae": 0.0041106895926489705
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "mlp",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.002560385965696795,
+      "grid_mae": 0.0025905202577227258,
+      "broad_mae": 0.002565438631643902
+    },
+    {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "method": "learned",
+      "distance_loss": "scaled-huber",
+      "seed": 2,
+      "dataset": "ShapeNet",
+      "mae": 0.00260907457092852,
+      "grid_mae": 0.0026064794698550135,
+      "broad_mae": 0.0030536504678417473
+    }
+  ]
+}

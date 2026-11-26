@@ -1,0 +1,194 @@
+{
+  "plan_sha256": "668fcb73c77d052c284d5e20a988203f01b771fb8dfbb69d19d3c2607aba6045",
+  "input_manifest_sha256": "d29fe73a8cb0c4129d2da9e1b131becf60b8666de74ecd030e9e51230e54c5f1",
+  "objects": [
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "48224",
+      "category": "Thingi10K #48224",
+      "thing_id": 14599,
+      "name": "Tri-Track dual servo robot tank chassis",
+      "author": "Ktronics",
+      "license": "Creative Commons - Attribution - Share Alike",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/48224.stl",
+      "face_range": [
+        200,
+        499
+      ],
+      "raw_sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+      "sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+      "raw_path": "thingi/48224.stl",
+      "path": "thingi/48224.stl"
+    },
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "40171",
+      "category": "Thingi10K #40171",
+      "thing_id": 12419,
+      "name": "SuperEllipse in OpenScad",
+      "author": "WilliamAAdams",
+      "license": "Creative Commons - Attribution",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/40171.stl",
+      "face_range": [
+        500,
+        1499
+      ],
+      "raw_sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+      "sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+      "raw_path": "thingi/40171.stl",
+      "path": "thingi/40171.stl"
+    },
+    {
+      "dataset": "Thingi10K/Thingi10K",
+      "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+      "model_id": "70831",
+      "category": "Thingi10K #70831",
+      "thing_id": 23173,
+      "name": "Campfire",
+      "author": "MakerBot",
+      "license": "Creative Commons - Attribution",
+      "file_url": "https://huggingface.co/datasets/Thingi10K/Thingi10K/resolve/2d5d3b2f3cd3711028ad75b12788c13b25559ec6/raw_meshes/70831.stl",
+      "face_range": [
+        1500,
+        3000
+      ],
+      "raw_sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+      "sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+      "raw_path": "thingi/70831.stl",
+      "path": "thingi/70831.stl"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "bowl",
+      "synset": "02880940",
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "archive": "02880940.zip",
+      "member": "02880940/ae5c7d8a453d3ef736b0f2a1430e993a/models/model_normalized.obj",
+      "raw_sha256": "c974679480112e626a5f65a0e9651c78fea521f14566cc6889ec3b89c80b8529",
+      "raw_path": "shape/02880940/ae5c7d8a453d3ef736b0f2a1430e993a/model_normalized.obj",
+      "sha256": "d46f92ebde7df4ae667780cda6c4b047a82aa55cbda8b8a230bc7d5d8ef2c325",
+      "path": "shape/02880940/ae5c7d8a453d3ef736b0f2a1430e993a/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "mug",
+      "synset": "03797390",
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "archive": "03797390.zip",
+      "member": "03797390/dcec634f18e12427c2c72e575af174cd/models/model_normalized.obj",
+      "raw_sha256": "60fd9dc71859b1d795af52c27256274fe1c41770893a70a0eaecd92c5532cd41",
+      "raw_path": "shape/03797390/dcec634f18e12427c2c72e575af174cd/model_normalized.obj",
+      "sha256": "580e5796b391d831a6caf33fad04080c34dd88d11dc3033423b2ba1cb98d2bb4",
+      "path": "shape/03797390/dcec634f18e12427c2c72e575af174cd/geometry.obj"
+    },
+    {
+      "dataset": "ShapeNet/ShapeNetCore",
+      "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+      "category": "bathtub",
+      "synset": "02808440",
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "archive": "02808440.zip",
+      "member": "02808440/97a2ac7e8ada9d981f003e83c2518be8/models/model_normalized.obj",
+      "raw_sha256": "7de20985c0c86c6fa7dc631b9f7372801a1f7963bca0a941eabc5afa677dbb8b",
+      "raw_path": "shape/02808440/97a2ac7e8ada9d981f003e83c2518be8/model_normalized.obj",
+      "sha256": "7c1514e0f303ad8b47c2a94e82a76856bb8cc2c01f420c2416b3fc97c128a9cf",
+      "path": "shape/02808440/97a2ac7e8ada9d981f003e83c2518be8/geometry.obj"
+    }
+  ],
+  "fits": {
+    "methods": [
+      "mlp",
+      "learned"
+    ],
+    "distance_losses": [
+      "mse",
+      "scaled-huber"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 12000,
+    "grid_resolution": 128,
+    "expected_cells": 72
+  },
+  "model_args": {
+    "mlp": [
+      "--model",
+      "baseline",
+      "--width",
+      "99",
+      "--depth",
+      "3"
+    ],
+    "learned": [
+      "--model",
+      "attention",
+      "--width",
+      "32",
+      "--depth",
+      "2",
+      "--experts",
+      "16",
+      "--anchors",
+      "fps",
+      "--attention-mode",
+      "learned"
+    ]
+  },
+  "counts": {
+    "train": 32768,
+    "validation": 4096,
+    "train_surface": 8192,
+    "each_test_profile": 4096
+  },
+  "data_seed_base": 202611260,
+  "geometry_checks": {
+    "bowl": {
+      "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+      "selection_rank": 12,
+      "distinct_source_triangles": 524,
+      "raw_sha256": "c974679480112e626a5f65a0e9651c78fea521f14566cc6889ec3b89c80b8529",
+      "geometry_sha256": "d46f92ebde7df4ae667780cda6c4b047a82aa55cbda8b8a230bc7d5d8ef2c325"
+    },
+    "mug": {
+      "model_id": "dcec634f18e12427c2c72e575af174cd",
+      "selection_rank": 29,
+      "distinct_source_triangles": 2000,
+      "raw_sha256": "60fd9dc71859b1d795af52c27256274fe1c41770893a70a0eaecd92c5532cd41",
+      "geometry_sha256": "580e5796b391d831a6caf33fad04080c34dd88d11dc3033423b2ba1cb98d2bb4"
+    },
+    "bathtub": {
+      "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+      "selection_rank": 4,
+      "distinct_source_triangles": 220,
+      "raw_sha256": "7de20985c0c86c6fa7dc631b9f7372801a1f7963bca0a941eabc5afa677dbb8b",
+      "geometry_sha256": "7c1514e0f303ad8b47c2a94e82a76856bb8cc2c01f420c2416b3fc97c128a9cf"
+    },
+    "Thingi10K #48224": {
+      "model_id": "48224",
+      "geometry_sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+      "raw_sha256": "940b01b3e2131dea8a2864242bb43686f3c2b0e479e4311cec4e663d65b9d51e",
+      "distinct_source_triangles": 288
+    },
+    "Thingi10K #40171": {
+      "model_id": "40171",
+      "geometry_sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+      "raw_sha256": "5e114f42018a9abb7e65ed5720c8b38b33a9bc10c5c3e68b82b042f332236217",
+      "distinct_source_triangles": 1224
+    },
+    "Thingi10K #70831": {
+      "model_id": "70831",
+      "geometry_sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+      "raw_sha256": "5c8cfa5d93530dc9f061525d641d3aa61ef1d96fa2be4cb2d8a5b7ca5b550a66",
+      "distinct_source_triangles": 2768
+    }
+  },
+  "train_source_sha256": "4a2cc6ae5c18f1acfb2e2f22a01278f791687b7b44ed00073ff89ced3304b23f",
+  "model_source_sha256": "b6c140eb46224085abbf08c0b167e8e58403be7f0c052cdf8b594dfe2b1171fb"
+}

@@ -1,0 +1,407 @@
+[
+  {
+    "object_id": "40311",
+    "family": "mlp",
+    "seed": 0,
+    "checkpoint": "runs/topology-stability-step6/40311/mlp-s0/checkpoint.pt",
+    "sha256": "bcc8fcf479d52597ff3675045b65004ef55eb66a67b07295e8497000b6ca18df",
+    "geometry_out": "runs/topology-stability-step6/40311/mlp-s0",
+    "mesh_sha256": "8e3ce9f99aaf0433f564736441d21f73ab6f5f0c18528634ca0a8eff199ea5d3"
+  },
+  {
+    "object_id": "40311",
+    "family": "distance",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/40311/distance/checkpoint.pt",
+    "sha256": "ca5563b3a257dbd7b62ac5aadfdfc484fc22e59333cb6dd51f0648662c00a44e",
+    "geometry_out": "runs/method-comparison-step7/40311/distance",
+    "mesh_sha256": "12bffe29d3d45b404b0cf4a5ce31e9990df49cb428cdf5892c203e906760402f"
+  },
+  {
+    "object_id": "40311",
+    "family": "content",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/40311/content/checkpoint.pt",
+    "sha256": "5245ebfd1ff8499972efe7cf64b4264b73f78907a43768b6c5042e7b41d19f90",
+    "geometry_out": "runs/method-comparison-step7/40311/content",
+    "mesh_sha256": "2a20f6d09ca520aeac502a64af3c83dc1f15f8e81d06eedab175d177c35fad93"
+  },
+  {
+    "object_id": "40311",
+    "family": "learned",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/40311/learned/checkpoint.pt",
+    "sha256": "7af6e1c600cb1fb300f877b56d967f7127cd695e5031032a16c2c059f6e00059",
+    "geometry_out": "runs/method-comparison-step7/40311/learned",
+    "mesh_sha256": "20be98837ab6eade813d6094a163270fa69f6302cf132697f4a461fd66dd959d"
+  },
+  {
+    "object_id": "40311",
+    "family": "kernel",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/40311/kernel/checkpoint.pt",
+    "sha256": "c29e19b7a545e50c874964c679ce78eea3f91fe5bd86b0149bb32030875043bd",
+    "geometry_out": "runs/method-comparison-step7/40311/kernel",
+    "mesh_sha256": "dc8120e4589c69736eab8821fefcab0920224795e143015f6b5cbf0d355bf3ca"
+  },
+  {
+    "object_id": "40311",
+    "family": "mlp",
+    "seed": 1,
+    "checkpoint": "runs/topology-stability-step6/40311/mlp-s1/checkpoint.pt",
+    "sha256": "d6330f23c132bf7920c08fad9e6006fd69ed8f6138c89f40e9cba1e416f2b727",
+    "geometry_out": "runs/topology-stability-step6/40311/mlp-s1",
+    "mesh_sha256": "89accdd84890f92eb0776c9d695e94eb4dc999cee3b4caaa938368761998edf8"
+  },
+  {
+    "object_id": "40311",
+    "family": "distance",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/40311/distance/checkpoint.pt",
+    "sha256": "6d6d7838c74efe2c91d7c528b4739827b93f494785aa01892402d8bf0059714d",
+    "geometry_out": "runs/multiseed-step8/s1/40311/distance",
+    "mesh_sha256": "1fdaa4d422180905c3e154379507dafb73c7f8951e57da738db1dabc4595f700"
+  },
+  {
+    "object_id": "40311",
+    "family": "content",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/40311/content/checkpoint.pt",
+    "sha256": "305f54721ae68945be9155dc3b5b72eb6b4d4f67c649f4b942f797400d90d83c",
+    "geometry_out": "runs/multiseed-step8/s1/40311/content",
+    "mesh_sha256": "455f4a8aa675bcf4978db772ca22bfebc8e91fddedec662789937c4d3cdfd54a"
+  },
+  {
+    "object_id": "40311",
+    "family": "learned",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/40311/learned/checkpoint.pt",
+    "sha256": "a543fe5dba920d5e97bd586f581195bd12b5ee40534e829d93ccd5addbfc78b7",
+    "geometry_out": "runs/multiseed-step8/s1/40311/learned",
+    "mesh_sha256": "273e0282fb889d35e12e715e19c1e7cfbc9a91d36117d9cb482bf9cf9f616098"
+  },
+  {
+    "object_id": "40311",
+    "family": "kernel",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/40311/kernel/checkpoint.pt",
+    "sha256": "3f9ee3dc0632f2c75e0fdc16c3d1e2e521156300a51176ef909cf83190d73b8d",
+    "geometry_out": "runs/multiseed-step8/s1/40311/kernel",
+    "mesh_sha256": "29f67d386df88c33e7966a623b63a72c6a42b9181e77538db62dd899c7c4019d"
+  },
+  {
+    "object_id": "40311",
+    "family": "mlp",
+    "seed": 2,
+    "checkpoint": "runs/topology-stability-step6/40311/mlp-s2/checkpoint.pt",
+    "sha256": "b16a831eddb127c09eb9f525f9327d964a00155cefd9ad3ebc31e3a8c8ad5890",
+    "geometry_out": "runs/topology-stability-step6/40311/mlp-s2",
+    "mesh_sha256": "1e91bf840a56dca0c635891d67222128fc44a92c600fbc08efcbbb9d5b6aa33d"
+  },
+  {
+    "object_id": "40311",
+    "family": "distance",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/40311/distance/checkpoint.pt",
+    "sha256": "741f7097b18a315f9cc9d3ecc3067558783914d92330a8f10d2e1c7e3f890b49",
+    "geometry_out": "runs/multiseed-step8/s2/40311/distance",
+    "mesh_sha256": "6176f8cd1863b0dcc4250b9c178a713005830fc554e80624074e4fe376059e38"
+  },
+  {
+    "object_id": "40311",
+    "family": "content",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/40311/content/checkpoint.pt",
+    "sha256": "0ab0fa3df7a431295c8240048fdfd4de55670e78466f6925e6edaacee4073646",
+    "geometry_out": "runs/multiseed-step8/s2/40311/content",
+    "mesh_sha256": "e81b0d25e4bca0b988a4cc3ad285052026da1155cf0b90096e2e68a1c0c59c3f"
+  },
+  {
+    "object_id": "40311",
+    "family": "learned",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/40311/learned/checkpoint.pt",
+    "sha256": "fe0e36cc31a5a007c5a823af3c114cf0f1159236fd7b18f8613c53d22829e181",
+    "geometry_out": "runs/multiseed-step8/s2/40311/learned",
+    "mesh_sha256": "700b10ca343586c9145fe9acc8fde7a47abe85b2a18def8d99a76f93d16ffbf1"
+  },
+  {
+    "object_id": "40311",
+    "family": "kernel",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/40311/kernel/checkpoint.pt",
+    "sha256": "05b5a85ae95b73124f8869f63d16d3385a2c7e05508a70547d2cdcc235e1fbfd",
+    "geometry_out": "runs/multiseed-step8/s2/40311/kernel",
+    "mesh_sha256": "39c1336e14a4089810ef3181948d53c1f02e1af830590a37543a62b8a928072e"
+  },
+  {
+    "object_id": "1536353",
+    "family": "mlp",
+    "seed": 0,
+    "checkpoint": "runs/topology-stability-step6/1536353/mlp-s0/checkpoint.pt",
+    "sha256": "d190aaa51c097b04e753c80cf9fe00d62390965bae9db50df5a80a2f91ef377d",
+    "geometry_out": "runs/topology-stability-step6/1536353/mlp-s0",
+    "mesh_sha256": "b72435e634c9383ec0c1898074b50e1775318113ba362fdb54845e7e09e5ec93"
+  },
+  {
+    "object_id": "1536353",
+    "family": "distance",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/1536353/distance/checkpoint.pt",
+    "sha256": "33d8b5f573d0932720ba66cb7cb21195f6ee94b878d47a2adb93851836455331",
+    "geometry_out": "runs/method-comparison-step7/1536353/distance",
+    "mesh_sha256": "ebb506ab489f35dc1c3617bda8502941d5f55f6ec0a2425d945d2eecc4989c04"
+  },
+  {
+    "object_id": "1536353",
+    "family": "content",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/1536353/content/checkpoint.pt",
+    "sha256": "dbb4cd8a2645927cd1df6e94139a265e25b921a8666691a1aeb27ef78907d992",
+    "geometry_out": "runs/method-comparison-step7/1536353/content",
+    "mesh_sha256": "751db177f7d2206d0902421618dccf27161a11c34a9b61216df702821779096e"
+  },
+  {
+    "object_id": "1536353",
+    "family": "learned",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/1536353/learned/checkpoint.pt",
+    "sha256": "7b52208d161b89ea1a6beb1c2f4ab06af7d71d3e9f589334c59184ffadbeeb78",
+    "geometry_out": "runs/method-comparison-step7/1536353/learned",
+    "mesh_sha256": "5e8d016b3792ccc4c4de6e644342cb7490b4498d42ed657469e97040bf5221be"
+  },
+  {
+    "object_id": "1536353",
+    "family": "kernel",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/1536353/kernel/checkpoint.pt",
+    "sha256": "8bfb5d0dc40eb63da1fb9b4c73769d13979a08a86b8cbb1fd834108883f5f0e0",
+    "geometry_out": "runs/method-comparison-step7/1536353/kernel",
+    "mesh_sha256": "b6e237dda99d0118da786fed326a0e2b55ce61906ce8dd39c97111b6a3a62150"
+  },
+  {
+    "object_id": "1536353",
+    "family": "mlp",
+    "seed": 1,
+    "checkpoint": "runs/topology-stability-step6/1536353/mlp-s1/checkpoint.pt",
+    "sha256": "6d50a4c9fe95acf922a02f8d11c8a92c00e20bfcc22932085d46541b89010969",
+    "geometry_out": "runs/topology-stability-step6/1536353/mlp-s1",
+    "mesh_sha256": "2a753f55466a4825401723aa632cf313e74aec0274c1f7a900d588116be1b992"
+  },
+  {
+    "object_id": "1536353",
+    "family": "distance",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/1536353/distance/checkpoint.pt",
+    "sha256": "2d726ec3f7670d010ba1fe7e349ada0351e0d6d225252f7df486fc785f64e4d3",
+    "geometry_out": "runs/multiseed-step8/s1/1536353/distance",
+    "mesh_sha256": "328eaabb69c90870e56a836a3a2a3f7b93628a60397e4de3036ffa47f270572a"
+  },
+  {
+    "object_id": "1536353",
+    "family": "content",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/1536353/content/checkpoint.pt",
+    "sha256": "152d325f1030226e6402540b681519b6ba018269ae8c99ea5c08ed8056eb893a",
+    "geometry_out": "runs/multiseed-step8/s1/1536353/content",
+    "mesh_sha256": "8dfb2dba6504af45b66d6f4143b19796b10f0401b1fd6eab18ff2d52db8e4879"
+  },
+  {
+    "object_id": "1536353",
+    "family": "learned",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/1536353/learned/checkpoint.pt",
+    "sha256": "adcfb9bd4f485ef6d3e9e303c69c05ac0087648a6717bd589a056417401636f7",
+    "geometry_out": "runs/multiseed-step8/s1/1536353/learned",
+    "mesh_sha256": "ebf1bd2492758bd594046545d7a54b54e440e87947165a414a51c4e0d507bba7"
+  },
+  {
+    "object_id": "1536353",
+    "family": "kernel",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/1536353/kernel/checkpoint.pt",
+    "sha256": "e7d2dc380fb9e5e83c8a40e46de4aed6e42cbb4b66dbcd38af79ad5fd5059c5b",
+    "geometry_out": "runs/multiseed-step8/s1/1536353/kernel",
+    "mesh_sha256": "e7dfa88daa0283c955e6c1fd17f0e6b4ba0b24f84b92fa961bb4fe4f2f0f5375"
+  },
+  {
+    "object_id": "1536353",
+    "family": "mlp",
+    "seed": 2,
+    "checkpoint": "runs/topology-stability-step6/1536353/mlp-s2/checkpoint.pt",
+    "sha256": "56cf41cda7d8ad78fee170e65c474214779f97b3f6b44b422d9cc7c8ddcfff45",
+    "geometry_out": "runs/topology-stability-step6/1536353/mlp-s2",
+    "mesh_sha256": "05d2cfb6a61a0bcc21acbfd322e77c4af9904430e597e275fa06942dbbdc33c2"
+  },
+  {
+    "object_id": "1536353",
+    "family": "distance",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/1536353/distance/checkpoint.pt",
+    "sha256": "1c05fcc63fd36d0c73cc5b084bf8eee057bd71b0f04519a65388ec7fa270084e",
+    "geometry_out": "runs/multiseed-step8/s2/1536353/distance",
+    "mesh_sha256": "a85178c71faef1381a07d8408a70e1a021e6f94ffc4fd8adab3ac1fdd1b9733b"
+  },
+  {
+    "object_id": "1536353",
+    "family": "content",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/1536353/content/checkpoint.pt",
+    "sha256": "af3f2a8b2f7cf804af66f9170e9f83b60860b0d226786e9e1da25b9247267793",
+    "geometry_out": "runs/multiseed-step8/s2/1536353/content",
+    "mesh_sha256": "6b632632be30d2b985823ee797729a98e0c0712a3bd2cc617e5b29075b017552"
+  },
+  {
+    "object_id": "1536353",
+    "family": "learned",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/1536353/learned/checkpoint.pt",
+    "sha256": "02631a2ebf7e9a4683fb3ffb43264568d4b158c0755762f7af49301cfc92e951",
+    "geometry_out": "runs/multiseed-step8/s2/1536353/learned",
+    "mesh_sha256": "407fe6d5b08acb448f01218d2968d3fc3299490e3423f03ab312ca6422da2de6"
+  },
+  {
+    "object_id": "1536353",
+    "family": "kernel",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/1536353/kernel/checkpoint.pt",
+    "sha256": "6334b96cbc6e20df4179acecac49a57d362e7837878e8b2ceb40b98c3477f2b0",
+    "geometry_out": "runs/multiseed-step8/s2/1536353/kernel",
+    "mesh_sha256": "9025a6d2611b27655668325c3e68f11d0b24328c4cbeda0dc21df23ba0ce8e7a"
+  },
+  {
+    "object_id": "472082",
+    "family": "mlp",
+    "seed": 0,
+    "checkpoint": "runs/topology-stability-step6/472082/mlp-s0/checkpoint.pt",
+    "sha256": "3267dc799872eacf09dcb099423466ab7de891eaac6317f1462800185234681c",
+    "geometry_out": "runs/topology-stability-step6/472082/mlp-s0",
+    "mesh_sha256": "399e5bd9b776dd4941214abb283497b25b33928e52d15e198610be6dfba31036"
+  },
+  {
+    "object_id": "472082",
+    "family": "distance",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/472082/distance/checkpoint.pt",
+    "sha256": "be2797ebf88f8c52d4c414de3e7d5535cbed5d4426f4796525798c8ce47112ea",
+    "geometry_out": "runs/method-comparison-step7/472082/distance",
+    "mesh_sha256": "9996dd368df69ae4ee0f5ab525c58da6071863fda05288695fce610b16796578"
+  },
+  {
+    "object_id": "472082",
+    "family": "content",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/472082/content/checkpoint.pt",
+    "sha256": "7e1f63046e109e37a4e2f7d1a4af1628fceae51a6caa6f6dd9885fdb379e820d",
+    "geometry_out": "runs/method-comparison-step7/472082/content",
+    "mesh_sha256": "9d5836777b7e229bb337edea5e4898830f758756d82a2616d8ff333e6e43b45c"
+  },
+  {
+    "object_id": "472082",
+    "family": "learned",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/472082/learned/checkpoint.pt",
+    "sha256": "46cd2fab37066c444665f2343dd3292ebbe44b80a7510170d8e7c932fc5a904f",
+    "geometry_out": "runs/method-comparison-step7/472082/learned",
+    "mesh_sha256": "6a5a8d470d4810ffb2c6d0cca636a60ba08eb14bfdcc802ecbfdf35630062b06"
+  },
+  {
+    "object_id": "472082",
+    "family": "kernel",
+    "seed": 0,
+    "checkpoint": "runs/method-comparison-step7/472082/kernel/checkpoint.pt",
+    "sha256": "230df83c31801a9c571e9383fbb4136ea2fb2b22bce4829c6bfdbd087b47bbcc",
+    "geometry_out": "runs/method-comparison-step7/472082/kernel",
+    "mesh_sha256": "ed606e4408372844a88bc68db8aecb9e48f33dd658a38657cf2180a74d89402c"
+  },
+  {
+    "object_id": "472082",
+    "family": "mlp",
+    "seed": 1,
+    "checkpoint": "runs/topology-stability-step6/472082/mlp-s1/checkpoint.pt",
+    "sha256": "4473001b8f1689566fa3e2ce4f5b9a26de6aaf52dfab6d56989da5d03971e152",
+    "geometry_out": "runs/topology-stability-step6/472082/mlp-s1",
+    "mesh_sha256": "97544c6ef7a6ce8a0345cc56ca87009dc19ae44c8922f94674c290fdebe78916"
+  },
+  {
+    "object_id": "472082",
+    "family": "distance",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/472082/distance/checkpoint.pt",
+    "sha256": "0cc85f2aed0f32b0bf54441999e7c71995f4daac217e2f5e8de9d0f9271f73e0",
+    "geometry_out": "runs/multiseed-step8/s1/472082/distance",
+    "mesh_sha256": "34d9a074249e7df8eccfba8d8874b15d4c730d92259afd147060e78b966f493e"
+  },
+  {
+    "object_id": "472082",
+    "family": "content",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/472082/content/checkpoint.pt",
+    "sha256": "4ba5d00f27fbc99dc80932c12c37508acf2d6514ec782626592d32eea94ada60",
+    "geometry_out": "runs/multiseed-step8/s1/472082/content",
+    "mesh_sha256": "3a955c57435497feea185fbb7579d9d9bf783471db1c95047cf0c222213d1f31"
+  },
+  {
+    "object_id": "472082",
+    "family": "learned",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/472082/learned/checkpoint.pt",
+    "sha256": "af8d05eee6c88c52564146f4dcb61ad2a563d9e9d752a05188150981226b5a4b",
+    "geometry_out": "runs/multiseed-step8/s1/472082/learned",
+    "mesh_sha256": "627bf88bb35547c0c121fe78658a483617779fb8c6f0009b1e9ffb64362828a4"
+  },
+  {
+    "object_id": "472082",
+    "family": "kernel",
+    "seed": 1,
+    "checkpoint": "runs/multiseed-step8/s1/472082/kernel/checkpoint.pt",
+    "sha256": "43252da6b1ae89adcb090ccf724550433e3765e045dc108112efe1d314baba48",
+    "geometry_out": "runs/multiseed-step8/s1/472082/kernel",
+    "mesh_sha256": "b0358f14079ad8f9d50895e93df0251c6c21e2b3a970f4ac7e6ad23e397d4462"
+  },
+  {
+    "object_id": "472082",
+    "family": "mlp",
+    "seed": 2,
+    "checkpoint": "runs/topology-stability-step6/472082/mlp-s2/checkpoint.pt",
+    "sha256": "57083ed04b31daf16281771f3d66422dbf0a867db610e8884ba3d8c1a6265b99",
+    "geometry_out": "runs/topology-stability-step6/472082/mlp-s2",
+    "mesh_sha256": "4ff7cb6af3320ebea34e986529291d1dd344c8f968cca05c2cba1c1886f6d0ab"
+  },
+  {
+    "object_id": "472082",
+    "family": "distance",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/472082/distance/checkpoint.pt",
+    "sha256": "5ecd6791d917c93dd58f4f42ffeb6d4eb97a13feb997fff0687ec1ff80164553",
+    "geometry_out": "runs/multiseed-step8/s2/472082/distance",
+    "mesh_sha256": "4cb5150ff84fae1fa7dda9857c62a818a81bdda8247a5fce9e675dc5fcff1339"
+  },
+  {
+    "object_id": "472082",
+    "family": "content",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/472082/content/checkpoint.pt",
+    "sha256": "d42c0e9161f2680c1de4146398be23a1ba2511e0f7981bea43ee7835377b451f",
+    "geometry_out": "runs/multiseed-step8/s2/472082/content",
+    "mesh_sha256": "0db319c23d2f33ee025bf4ee1ba8c54725e6937616abb531fa60a06a981439f9"
+  },
+  {
+    "object_id": "472082",
+    "family": "learned",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/472082/learned/checkpoint.pt",
+    "sha256": "e1e5a2809e414f41c6f7ad0b10a68bdcd453bbafafa853fe88e83b23e92b2034",
+    "geometry_out": "runs/multiseed-step8/s2/472082/learned",
+    "mesh_sha256": "eccfbc33fd36aac6bac73966623ceaa18b95b4d87bf04ac9ad155bcdd5127771"
+  },
+  {
+    "object_id": "472082",
+    "family": "kernel",
+    "seed": 2,
+    "checkpoint": "runs/multiseed-step8/s2/472082/kernel/checkpoint.pt",
+    "sha256": "e7112507f8653106f92372163a92766d88f7908cd3ca068c74ef9d9c970f065b",
+    "geometry_out": "runs/multiseed-step8/s2/472082/kernel",
+    "mesh_sha256": "83cc3bba75a70c88e15a605ee3e2b4abd49f0cea2460e341412ea737d98b9f9d"
+  }
+]

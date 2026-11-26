@@ -1,0 +1,57 @@
+{
+  "plan_sha256": "668fcb73c77d052c284d5e20a988203f01b771fb8dfbb69d19d3c2607aba6045",
+  "measurements_sha256": "1811f3066fc318160631028a6b8bb26c30f9f016c4ba488369a0b7bfeea7cb95",
+  "selected_sha256": "53e4c01d87ead5e7c15d51d3e8e59a54f3c04beb42385fc278d1dc82176e9b7b",
+  "replayed_weights": 72,
+  "reloaded_meshes": 72,
+  "distance_labels_checked": 768,
+  "exhaustive_test_distances": 49152,
+  "magnitude_sensitivity_sha256": "138816a2a804c902d1800d65ab4fc542430b6b9b66ef2d9dce06687bec67287c",
+  "disjoint_training_validation_and_test_coordinates": true,
+  "max_abs_grid_replay_error": 2.3613662591959184e-07,
+  "independent_interpolation": "Neural distances at unique query-cell corners, weighted explicitly in float64.",
+  "objects": {
+    "48224": {
+      "mesh_sha256": "3b4ed06b7220a02e200dcee0d4626e8aac533ffe2c007edbe00ef06ffb16e637",
+      "sample_sha256": "b15da3998984c22e527532104620d4f81b8bccf5054995133ebb290d7574cde1",
+      "queries_sha256": "648dfdde06276dd7d8153c3b146766fcaab4c090f0b3776be130453b10d48844",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 26775
+    },
+    "40171": {
+      "mesh_sha256": "593b582f36ac5a015fcb25b12fc5b6014b00313ec2a3d2520bff00e687f1ce45",
+      "sample_sha256": "a7f67fb27252f35ff5b874302d58f2d31eac7d656b71fbbc0d594de8915cb796",
+      "queries_sha256": "c9af0e1d7b59c464d0ccb8d3dfd5f2ba08c9b4055e7d424b2b270b41d983ba86",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 26158
+    },
+    "70831": {
+      "mesh_sha256": "c744c19a5e679a99083175951d49abf0e64b1b7832548efd2f15a858f961d622",
+      "sample_sha256": "f3ced12834da95455c7b93574eb56dc9c8d42ef516fb8ab0ce8dfc485d701a5a",
+      "queries_sha256": "8c04b6efc977da348973a8bf098fa1e3f8d26691909adee2c3cb382a801151b1",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 23800
+    },
+    "ae5c7d8a453d3ef736b0f2a1430e993a": {
+      "mesh_sha256": "92726dd520ce0189274d3146810432bcb7004cc657fae03ebe4b4eec93f148aa",
+      "sample_sha256": "2f18f58d46175ba22923b6c2c1e299c89592a1861f3715848c95a272740e1c2f",
+      "queries_sha256": "7a2428a1e94085245aec09b4d7610b859b3d9deaf466baf2aed9e906565e6797",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 26216
+    },
+    "dcec634f18e12427c2c72e575af174cd": {
+      "mesh_sha256": "1d4db9cf3d521ec0826fcd9a791eedcac1b538d25009ba39a7394ccd3d6163f2",
+      "sample_sha256": "c2d2998edd8cb5f59478a11b626e0c8eeeb176611eda733ff7601343e15ca2f3",
+      "queries_sha256": "f44dd249bc130784c1d5a1cdd124e3dffeb89fcec154696fd9b6cf637289c2d9",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 27750
+    },
+    "97a2ac7e8ada9d981f003e83c2518be8": {
+      "mesh_sha256": "4c41aca8a8b09a855756024d87c5156aba3baa659b3540050e26de74305aebc9",
+      "sample_sha256": "be6bdaba571cdee89391adaa09392b9025053061e9f6e77f0b3be859d53ca900",
+      "queries_sha256": "16a6a4fb472bc407812cdc7014cd88277a4e1d9932e2f7705e979da062a68ddc",
+      "probe_count": 128,
+      "common_grid_vertices_checked": 25945
+    }
+  }
+}

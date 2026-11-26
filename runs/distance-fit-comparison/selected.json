@@ -1,0 +1,650 @@
+[
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-1/mlp-mse-s0/checkpoint.pt",
+    "sha256": "88003382c79ffb8f3e58db1b5f36b47ce9b2e7253c02f45f617176884cf0a5b2",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-1/learned-mse-s0/checkpoint.pt",
+    "sha256": "c9a3d54665f2fc7c28faeaf610358b09b166b2e851f1ec80700749e144c24334",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-1/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "e68f5da9d444b2413f901677e2f4bc0e2deed927ef591df805a82b9812febee8",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-1/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "82f3e71bf2e158cb1ed40c470e64cd7c0fe61c26a5caaa844fa8411151d5a75f",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-1/mlp-mse-s1/checkpoint.pt",
+    "sha256": "2f99681adf1748c88c27d81a42049635b628fb9676b2da41618e5972f614e327",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-1/learned-mse-s1/checkpoint.pt",
+    "sha256": "df6b5061e25ac027958d54154af91fb35f4aa60f3bd4ec0f09ed2ed6d5deae43",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-1/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "248a50a3cb33886d08bb3e57bb16f1a428ab231a3bed8b09f3e756b0dfd62a24",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-1/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "5a7303ada70447608986bac99420dc233b08a0bb634c2cbcdc094df12baff675",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-1/mlp-mse-s2/checkpoint.pt",
+    "sha256": "877fef2a37e5a1b0368900e29315f49e5af23d55482dabb2734e35edcc810c35",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-1/learned-mse-s2/checkpoint.pt",
+    "sha256": "bd07fbf96455023f0df47fbd2e2c73737abbafa863fd7b6679da4c38d12d99cb",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-1/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "93aaef08665149ce392748b2eae7d9868b054d03345f2a122fe4c45797fbc2db",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #48224",
+    "model_id": "48224",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-1/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "8bba5be6a311a30da5c5ec4e936179a83e92b239993f4213f021df584a662078",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-2/mlp-mse-s0/checkpoint.pt",
+    "sha256": "a825e535be7d35680fde56e77d7fd72c01f62dcc4ab44c3407f6fee085d7140d",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-2/learned-mse-s0/checkpoint.pt",
+    "sha256": "cf31291e1ac753a1392aa37408469b9f417903bba9e29df1e9172508eb04c25d",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-2/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "04f3d91a345cee1c4b2db5fdc81456b2923a466583130a22bc11c775dfbdfc8d",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-2/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "8f560953b2d7e722ba2581a7149450b5ea1dc2c354a37aabe531277425f7d8d0",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-2/mlp-mse-s1/checkpoint.pt",
+    "sha256": "2255ee78620ad8d5e098cdb3ccac2ac8a8297a982e5bd28c3458c16cca34c469",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-2/learned-mse-s1/checkpoint.pt",
+    "sha256": "2bcfae712ec0d545aa7ecfec1475d216817de6900f3ed570e6d7fd01f194ca97",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-2/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "1b3282eb9eeaad8cf46a207a81de850517f6faaf6571ff8b36be740ab63dcf4e",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-2/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "eddae3f28e9334dd053b8670b98157cec0a2cd5a5381749de0495204bb08da60",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-2/mlp-mse-s2/checkpoint.pt",
+    "sha256": "3ffad41dbdca2a69ec1df6c29bef74abefd4eb2127724ea9a21ae61874d73735",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-2/learned-mse-s2/checkpoint.pt",
+    "sha256": "4d7234162a4f5802ee6fca5689b2dd2921fc162d9fd0697e314ed8064b6c1165",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-2/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "bdc90b257b43d1d6f368633dad8e6b854cb1e6c12f64f9b96d07437f38466569",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #40171",
+    "model_id": "40171",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-2/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "26698997bc0b8898f4d7f2e5cae52870a65466c47284b7d8ce46e8a704816d78",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-3/mlp-mse-s0/checkpoint.pt",
+    "sha256": "faa2f205a872130a6946cdb00e6cdf37e10b4ae51f1298faa0225ad2115dcab8",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-3/learned-mse-s0/checkpoint.pt",
+    "sha256": "92b3f2b153bb00c767871606f97a3ff745d2846cf4f93fa54401b417682b0dfb",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-3/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "607cb99a5d2faad997e5e32bd60253072e8baa93457293a38efa4657bdbf78c1",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-3/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "8d823ec5aef100816db1ec9dfbe399e4ef559160df420a679cd238c04bfd8c35",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-3/mlp-mse-s1/checkpoint.pt",
+    "sha256": "ff7e3825877e11a75747eeea1a41320c21d82a7fb60eebd5d25435900983d3ff",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-3/learned-mse-s1/checkpoint.pt",
+    "sha256": "33d80cb5d0e3460c235d30a97bdba93c4fe8cdd9c7d289c94a711225bc21c741",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-3/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "896ee1dffbc9ccc8236f4d03ee6855d9436e043cae3149533ca7ff4956e7a693",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-3/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "54a669c89a755afcaae7af5b664041b6db4aebf87c14bfa7b9a2406d12be1562",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-3/mlp-mse-s2/checkpoint.pt",
+    "sha256": "e98585cb99f1bdbd01bc747478358fdce9e507b95b2d9ba895a8efabf1622c38",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-3/learned-mse-s2/checkpoint.pt",
+    "sha256": "8e3f5c88cd418383e73a9906b73e96ade2a15195c559830ba66ae0e7d8b5147b",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-3/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "89f9f872ceee9596cea78d06fdd50ddaefed11f779b9c78bc30066be8d1354bf",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "Thingi10K #70831",
+    "model_id": "70831",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-3/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "7519800f62139d5e8f3808250fd55fbabbe95312e789e221ed63b398dd3463a6",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-4/mlp-mse-s0/checkpoint.pt",
+    "sha256": "80062abf55db6372a4597a2fb0a034c45c98230222f304b1c6003e37e76b2a38",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-4/learned-mse-s0/checkpoint.pt",
+    "sha256": "07f947e4d52ff8c155a65c3e7cca41ec0e8c3021568904e8ee21c8a5562ba4a2",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-4/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "84cc0428a4d19904206cff023ed39aba2f1e1ab90ff924427eca9c0a263bb5db",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-4/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "7ddb6db13cc16ccfb20cb7449afbf47dbd5be72f9d24366bce2b7a23a4ae7fe0",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-4/mlp-mse-s1/checkpoint.pt",
+    "sha256": "083118ae7d7bbebaf1862d5fe3bfc25a3a3d5708c5bac92eca805ca1328e9697",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-4/learned-mse-s1/checkpoint.pt",
+    "sha256": "47272c309b2ebdcbcb02794a66078dfd52887544e65034e56588549fd0c802fc",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-4/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "ec3f128ceed72dc6d508b5f7003fee6f6889e6b23f001eb9f6fbe84d2e28dc2d",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-4/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "2a1485942673df723968f4e56e5021ecb78c3eaad54fc4f5f3c1fe3c3251811b",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-4/mlp-mse-s2/checkpoint.pt",
+    "sha256": "f57432d83d2a10be3663bc33f170adf3a7bbbe31550b07ca6a81e6c71119a4c4",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-4/learned-mse-s2/checkpoint.pt",
+    "sha256": "eb646a1914d64b54c7db3d0dac9e522d6a65090125d50ca8d00d671e956b687a",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-4/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "5d55790d54efdd16de21a954629f6b0cbe89f9fd578391395ee81817c95f20d9",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bowl",
+    "model_id": "ae5c7d8a453d3ef736b0f2a1430e993a",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-4/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "09a8ab13dc6ceb180a77d0af0cb86ce25142be2d3e40736e7f4d5b9faee9d68e",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-5/mlp-mse-s0/checkpoint.pt",
+    "sha256": "071c5fe14799f586d659b18504b083bb96f113fa2294428a45954ba10d51946b",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-5/learned-mse-s0/checkpoint.pt",
+    "sha256": "a067fae515c1ab8314a5709871dfa92e5d066c27ef037002e1bd1c38dc3f6992",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-5/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "d92997da0939bbd85443a39de4d32b339314fb7c4685c9ae559c72069904bdc1",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-5/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "09d17c2e75dd5be178d4e69ed798cc5266fcd45bee7a9b30e87922c2cf4115c4",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-5/mlp-mse-s1/checkpoint.pt",
+    "sha256": "db6d38079dbcb7c9ae81948fe33504019cee2ae7c2fa8ee463d838c22f1ece10",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-5/learned-mse-s1/checkpoint.pt",
+    "sha256": "c85b3d5205fe2041e3a288541427458bd8b600ac6441c262b5d97ea2d1e06109",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-5/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "7146bf058b6d0d3b24add84c9973ab37a1c9de6654e1f21181e920d8fb6390d0",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-5/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "51e34249ad6d3727722cece3fb5eb08c9a8a0667674e31239f222269237851f9",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-5/mlp-mse-s2/checkpoint.pt",
+    "sha256": "00d6f76c91162d5a11981dfd2f29ea6354c47a6ac10da8e58034f48fbd13392c",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-5/learned-mse-s2/checkpoint.pt",
+    "sha256": "0456331db5815ef13aeda66021f87818bc74e623fb47075163a728f5497f61b0",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-5/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "eb990fecf8399063599f748d53277fb88a7dc05eb1b0db1e184fb5964b285233",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "mug",
+    "model_id": "dcec634f18e12427c2c72e575af174cd",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-5/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "125754a23ce0035db0daab5f8810bb30eb8d2e662f53c62f8e8be54c3aceac9b",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-6/mlp-mse-s0/checkpoint.pt",
+    "sha256": "7707c808b30e9a719742e2efb31203ea058d357b15f2d673c370567a96175cad",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-6/learned-mse-s0/checkpoint.pt",
+    "sha256": "f59c61582e7d30e4617e4e6b41cb89fcd9ee66ae47aaa9a32a6c10614f88aa35",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-6/mlp-scaled-huber-s0/checkpoint.pt",
+    "sha256": "54aadcd47ccb641c1e2d573cdbc3522b1493a7efcb118360ca48313c387a7bc2",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-6/learned-scaled-huber-s0/checkpoint.pt",
+    "sha256": "130e5b81d50138870c8d5adf66eddaf7b09c6ff68ab79a6aaf6a2f7efa583854",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-6/mlp-mse-s1/checkpoint.pt",
+    "sha256": "a489748a0e3caa20617e6063fb3c3eff16a78cf57d3106b52845e1aec6e3b08d",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-6/learned-mse-s1/checkpoint.pt",
+    "sha256": "27ee85e55d43defd7a968b1fe6c4a4becd6a262758db557329912d602c2c0bee",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-6/mlp-scaled-huber-s1/checkpoint.pt",
+    "sha256": "39f474bd6d6029f8d1362145c80e6115fab54cfa222d35dead0dd7c0d2b5e033",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-6/learned-scaled-huber-s1/checkpoint.pt",
+    "sha256": "808112b284a19f16c26061d5ff5c3967b9f47baf8579b5ca6e4b20ebaf92c52c",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-6/mlp-mse-s2/checkpoint.pt",
+    "sha256": "bb4ca72a9e726a85f2691c06021b133f44c71d5077a5ef2af3d9655c7844290e",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-6/learned-mse-s2/checkpoint.pt",
+    "sha256": "127225c10ff9e57d36561899ab9ec8d1d70deae7908419e996d84b88fdbb20fa",
+    "distance_loss": "mse"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-6/mlp-scaled-huber-s2/checkpoint.pt",
+    "sha256": "ff1fca4028db181602a50e6fe2ff0190f4b221c1ae315777c62875d3091a7fee",
+    "distance_loss": "scaled-huber"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "97a2ac7e8ada9d981f003e83c2518be8",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-6/learned-scaled-huber-s2/checkpoint.pt",
+    "sha256": "39e75f5713743c7a0c7ec79556d86b8a877c6e85ac2ee863978ac17b2099e025",
+    "distance_loss": "scaled-huber"
+  }
+]

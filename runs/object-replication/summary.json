@@ -1,0 +1,994 @@
+{
+  "dataset": "Thingi10K and ShapeNetCore v2 replication",
+  "planned": 36,
+  "completed": 36,
+  "geometry_failures": [],
+  "results": [
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-1/mlp-s0/checkpoint.pt",
+      "sha256": "bf0ee0abc961d8ab6ab28cb15a3abfba6d5f61e74c9521de7f96671990f84548",
+      "mae": 0.0043342821300029755,
+      "broad_near_mae": 0.0042267306707799435,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 34960,
+        "reconstruction_faces": 69920,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.182360399980098
+    },
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-1/learned-s0/checkpoint.pt",
+      "sha256": "abeef77bb68ac71f664fb938cfeb1c3e4a6454ec006b4cdc207179e2811319a4",
+      "mae": 0.0036316849291324615,
+      "broad_near_mae": 0.0038085412234067917,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 34698,
+        "reconstruction_faces": 69396,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 4.445322905667126
+    },
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-1/mlp-s1/checkpoint.pt",
+      "sha256": "b56bfb009cd3816473a418c75b8de874f0be3cb8c572fbb7e33ab0e2e502fb99",
+      "mae": 0.0037011015228927135,
+      "broad_near_mae": 0.0036634814459830523,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 34984,
+        "reconstruction_faces": 69968,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.0003000032156706
+    },
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-1/learned-s1/checkpoint.pt",
+      "sha256": "0a70862f0e0f26dc82071134f76bb5f2078e484355ef3a8e01a1cee900f675fe",
+      "mae": 0.0034417363349348307,
+      "broad_near_mae": 0.003610484767705202,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 34766,
+        "reconstruction_faces": 69532,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.8712896057404578
+    },
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-1/mlp-s2/checkpoint.pt",
+      "sha256": "87caf4f8dbbac163b07ed3be3dcaed531ee2499c994e3b51a3213eeb9ddd8178",
+      "mae": 0.003785819048061967,
+      "broad_near_mae": 0.0036737220361828804,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 34836,
+        "reconstruction_faces": 69672,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8886458468623459
+    },
+    {
+      "category": "Thingi10K #129916",
+      "model_id": "129916",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-1/learned-s2/checkpoint.pt",
+      "sha256": "b8c3b15cc4606282dd9fd3880ea8e771ace1938ad219e69bd365c21e7cfb5322",
+      "mae": 0.0037790206260979176,
+      "broad_near_mae": 0.0036307047121226788,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 35052,
+        "reconstruction_faces": 70104,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.6722542019560933
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-2/mlp-s0/checkpoint.pt",
+      "sha256": "b7d7c063ff5295b6da14fee4986ed80f38f77683b7aeeb932b4153fcd96e14e9",
+      "mae": 0.004989377222955227,
+      "broad_near_mae": 0.006180645432323217,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 11021,
+        "reconstruction_faces": 22022,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 7,
+        "reconstruction_euler_number": 10
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.9685645578429103
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-2/learned-s0/checkpoint.pt",
+      "sha256": "393da54378d9e533fdb44f6a53ee856ecba1a64c255c64fd1ca9c1a2abb696c3",
+      "mae": 0.005050503648817539,
+      "broad_near_mae": 0.006370796822011471,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 11205,
+        "reconstruction_faces": 22406,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 6,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 4.487441654782742
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-2/mlp-s1/checkpoint.pt",
+      "sha256": "50a3f72bafbd2312ca4df947cc243e2f913eb5389a1543ebee1a4e97435ab681",
+      "mae": 0.004611479118466377,
+      "broad_near_mae": 0.005515470635145903,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 11258,
+        "reconstruction_faces": 22508,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 4,
+        "reconstruction_euler_number": 4
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.0913541540503502
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-2/learned-s1/checkpoint.pt",
+      "sha256": "09d9447a7e98e5cc85385070f1bf6943852d0a99a36927ba7175001ce71e0d63",
+      "mae": 0.005372276529669762,
+      "broad_near_mae": 0.006518193520605564,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 11375,
+        "reconstruction_faces": 22770,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": -10
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 4.145174997393042
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-2/mlp-s2/checkpoint.pt",
+      "sha256": "918a8f58608190fa25d45e4d6a7a34f23a65388cf27c912587bcb5dd712f0f14",
+      "mae": 0.00408250093460083,
+      "broad_near_mae": 0.004736463539302349,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 12967,
+        "reconstruction_faces": 25938,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8552666404284537
+    },
+    {
+      "category": "Thingi10K #95497",
+      "model_id": "95497",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-2/learned-s2/checkpoint.pt",
+      "sha256": "a6f3e02bd34cb149d334c183165cc79dea3f06c376de0de57e147265d4aecd4b",
+      "mae": 0.004536821506917477,
+      "broad_near_mae": 0.006215081550180912,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 12786,
+        "reconstruction_faces": 25608,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -18
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.4188458463177085
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-3/mlp-s0/checkpoint.pt",
+      "sha256": "e5af48fe521b9eea2a32643ca1e3e00455ac4275b671a4a9dbceb8cb6f9aab1d",
+      "mae": 0.016115829348564148,
+      "broad_near_mae": 0.020154211670160294,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 82617,
+        "reconstruction_faces": 165282,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 3,
+        "reconstruction_euler_number": -24
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.2132354429922998
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-3/learned-s0/checkpoint.pt",
+      "sha256": "707db4b99fc851264b2a7278e5a9e90301ca93c24dfba778783a92f578b4fbef",
+      "mae": 0.01534592267125845,
+      "broad_near_mae": 0.018093280494213104,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 78624,
+        "reconstruction_faces": 157304,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -28
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 4.963229154236615
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-3/mlp-s1/checkpoint.pt",
+      "sha256": "3bc85653527e72f5934f0c4889c7b70272a85fc9d9fe76f7aa917b02370f3ddc",
+      "mae": 0.015622679144144058,
+      "broad_near_mae": 0.02351842075586319,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 79728,
+        "reconstruction_faces": 159468,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -6
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.9183896007016301
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-3/learned-s1/checkpoint.pt",
+      "sha256": "98b4f513a785d6dc5e5a19fbaca893efd28d78233054ec5e5f0d3d15ab16ba57",
+      "mae": 0.014687439426779747,
+      "broad_near_mae": 0.016575582325458527,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 67123,
+        "reconstruction_faces": 134266,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 8,
+        "reconstruction_euler_number": -10
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.3958832966163754
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-3/mlp-s2/checkpoint.pt",
+      "sha256": "bb160a5917e02f4b2eaee8224c9d28ca4e305b14f2f9baefffe1e359cc059c74",
+      "mae": 0.01554601825773716,
+      "broad_near_mae": 0.020994098857045174,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 74164,
+        "reconstruction_faces": 148372,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -22
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.856945791747421
+    },
+    {
+      "category": "Thingi10K #276935",
+      "model_id": "276935",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-3/learned-s2/checkpoint.pt",
+      "sha256": "0822fb07ad50d2a4d6ec478224d26088abedb06552b6cbc1c3ffb3deb219456c",
+      "mae": 0.01593782939016819,
+      "broad_near_mae": 0.020154550671577454,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76188,
+        "reconstruction_faces": 152436,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": -30
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.4215521067380905
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-4/mlp-s0/checkpoint.pt",
+      "sha256": "ee306c4a37b575fceddcca51d77240e01c2b5ff8b8ed4da8008fc1b74223da45",
+      "mae": 0.011352067813277245,
+      "broad_near_mae": 0.00830853171646595,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 43405,
+        "reconstruction_faces": 86806,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.0885957977734506
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-4/learned-s0/checkpoint.pt",
+      "sha256": "351717c0a91b8a007959fa5c1abe46d38fd0a0752682c37bc8cc6324b3716406",
+      "mae": 0.012707100249826908,
+      "broad_near_mae": 0.009189563803374767,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0020039876302083335,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 44833,
+        "reconstruction_faces": 89614,
+        "reconstruction_watertight": false,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -7
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 4.444962507113814
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-4/mlp-s1/checkpoint.pt",
+      "sha256": "79e321ec32736f7e2a3991f7a26901ccf6004f29c772c73890d8d22955327be3",
+      "mae": 0.011041482910513878,
+      "broad_near_mae": 0.007930035702884197,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 43279,
+        "reconstruction_faces": 86554,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.2380979023873806
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-4/learned-s1/checkpoint.pt",
+      "sha256": "58932a946e08ebb0b6bc7396bd72fcdf78c9db9008238b2d32e4c008e7637fa5",
+      "mae": 0.012344534508883953,
+      "broad_near_mae": 0.00916828028857708,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.002777099609375,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 44092,
+        "reconstruction_faces": 88108,
+        "reconstruction_watertight": false,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -3
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.278187499381602
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-4/mlp-s2/checkpoint.pt",
+      "sha256": "39db1920f39fea9c4b6d8de24a12e8b833ca6806d68d6d81d28bbb27f8ff3314",
+      "mae": 0.011062351986765862,
+      "broad_near_mae": 0.007636018563061953,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 43393,
+        "reconstruction_faces": 86794,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": -4
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8596083498559892
+    },
+    {
+      "category": "mug",
+      "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-4/learned-s2/checkpoint.pt",
+      "sha256": "4956e7bcc9572779f236a8948ab93140f4746e93c334ba08c0c06a45eeb1f6b6",
+      "mae": 0.01108858548104763,
+      "broad_near_mae": 0.008447925560176373,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0023396809895833335,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 42205,
+        "reconstruction_faces": 84334,
+        "reconstruction_watertight": false,
+        "reconstruction_components": 3,
+        "reconstruction_euler_number": 3
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2909166417084634
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-5/mlp-s0/checkpoint.pt",
+      "sha256": "18ff31c4a2aefbf33ab024e35244d12f11adc5e005960a3a837d67138774d206",
+      "mae": 0.003265620209276676,
+      "broad_near_mae": 0.0031188996508717537,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25220,
+        "reconstruction_faces": 50436,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8491437532939017
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-5/learned-s0/checkpoint.pt",
+      "sha256": "1c2a9ffda9798bb483e1a5b3177a2b78d52f6d6871665eee1bdf92bedbeb2634",
+      "mae": 0.0023181485012173653,
+      "broad_near_mae": 0.0022577806375920773,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25148,
+        "reconstruction_faces": 50292,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2959000091068447
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-5/mlp-s1/checkpoint.pt",
+      "sha256": "a4ee76248873c3cfb40429af57424073eebfa48168742a7eb3668581493b623d",
+      "mae": 0.0030703789088875055,
+      "broad_near_mae": 0.002905054483562708,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25584,
+        "reconstruction_faces": 51164,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8326999959535897
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-5/learned-s1/checkpoint.pt",
+      "sha256": "5156a47ae44b0a5c1be23ca928cf2076af6a3db957d95e553356a7a13e8b8604",
+      "mae": 0.0023305504582822323,
+      "broad_near_mae": 0.0022167088463902473,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25076,
+        "reconstruction_faces": 50148,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.263320808764547
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-5/mlp-s2/checkpoint.pt",
+      "sha256": "98747d7e8bc51d10e28b857d3b28f8d0c11586197f3e513d504416b2fb5f686d",
+      "mae": 0.003288101404905319,
+      "broad_near_mae": 0.0031784006860107183,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25546,
+        "reconstruction_faces": 51088,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 1.08591039897874
+    },
+    {
+      "category": "can",
+      "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-5/learned-s2/checkpoint.pt",
+      "sha256": "a4bd36f97f277c6333350f3bd008ebdaebe55885bff80b1a07ab26251bb50461",
+      "mae": 0.0023197452537715435,
+      "broad_near_mae": 0.0022491663694381714,
+      "topology_match": true,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 25222,
+        "reconstruction_faces": 50440,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.8697958458215
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "mlp",
+      "seed": 0,
+      "checkpoint": "object-6/mlp-s0/checkpoint.pt",
+      "sha256": "3047fd29976e8e43c71d460e137a57b51984e5007bb8d5f69d639b398bc32443",
+      "mae": 0.005123218521475792,
+      "broad_near_mae": 0.007721603848040104,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 14297,
+        "reconstruction_faces": 28342,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 100,
+        "reconstruction_euler_number": 126
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.9042166988365352
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "learned",
+      "seed": 0,
+      "checkpoint": "object-6/learned-s0/checkpoint.pt",
+      "sha256": "81d2478dd0e49e4ba3f4b1ae024e94371838227c1fafc34988be90b4ea14527d",
+      "mae": 0.0059549869038164616,
+      "broad_near_mae": 0.010344117879867554,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 10925,
+        "reconstruction_faces": 21842,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 16,
+        "reconstruction_euler_number": 4
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.2881875056773424
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "mlp",
+      "seed": 1,
+      "checkpoint": "object-6/mlp-s1/checkpoint.pt",
+      "sha256": "0e9ebd4e4012682fa5ed930e0bcabb132de68f551477b470627b1d1ddbff350a",
+      "mae": 0.007018678821623325,
+      "broad_near_mae": 0.011484280228614807,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16894,
+        "reconstruction_faces": 33836,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 4,
+        "reconstruction_euler_number": -24
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8220250019803643
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "learned",
+      "seed": 1,
+      "checkpoint": "object-6/learned-s1/checkpoint.pt",
+      "sha256": "6ae305349ab02c38f7a6902a8fbf5a223bd66b9f27a6d72b1d0fdc6a4b52ff82",
+      "mae": 0.00575327780097723,
+      "broad_near_mae": 0.00917220301926136,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 10847,
+        "reconstruction_faces": 21466,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 63,
+        "reconstruction_euler_number": 114
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.4212499973364174
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "mlp",
+      "seed": 2,
+      "checkpoint": "object-6/mlp-s2/checkpoint.pt",
+      "sha256": "2eaad28038817f725e06e5b486bf14c2beed846db94be955567f0f59b0f99e19",
+      "mae": 0.004114595707505941,
+      "broad_near_mae": 0.0059738801792263985,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 9529,
+        "reconstruction_faces": 18254,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 214,
+        "reconstruction_euler_number": 402
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 0.8068770985119045
+    },
+    {
+      "category": "bathtub",
+      "model_id": "d917f63efd341a0f54d7082b34825ef0",
+      "method": "learned",
+      "seed": 2,
+      "checkpoint": "object-6/learned-s2/checkpoint.pt",
+      "sha256": "bccd33e35206a63c8f939f01829d6fe3c94456149ea096971681ef92f245c994",
+      "mae": 0.005511952098459005,
+      "broad_near_mae": 0.009661469608545303,
+      "topology_match": false,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 11502,
+        "reconstruction_faces": 22928,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 31,
+        "reconstruction_euler_number": 38
+      },
+      "timing_queries": 1024,
+      "median_cpu_ms": 3.3130978932604194
+    }
+  ],
+  "macro": {
+    "mlp": {
+      "mae": 0.007340310167314278,
+      "broad_near_mae": 0.008384441672306921,
+      "median_cpu_ms": 0.9701243019662797,
+      "topology_match": 0.3333333333333333
+    },
+    "learned": {
+      "mae": 0.007339562017781039,
+      "broad_near_mae": 0.008204690672250258,
+      "median_cpu_ms": 3.7381451376455113,
+      "topology_match": 0.3333333333333333
+    }
+  }
+}

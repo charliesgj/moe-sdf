@@ -1,0 +1,290 @@
+[
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-1/mlp-s0/checkpoint.pt",
+    "sha256": "bf0ee0abc961d8ab6ab28cb15a3abfba6d5f61e74c9521de7f96671990f84548"
+  },
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-1/learned-s0/checkpoint.pt",
+    "sha256": "abeef77bb68ac71f664fb938cfeb1c3e4a6454ec006b4cdc207179e2811319a4"
+  },
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-1/mlp-s1/checkpoint.pt",
+    "sha256": "b56bfb009cd3816473a418c75b8de874f0be3cb8c572fbb7e33ab0e2e502fb99"
+  },
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-1/learned-s1/checkpoint.pt",
+    "sha256": "0a70862f0e0f26dc82071134f76bb5f2078e484355ef3a8e01a1cee900f675fe"
+  },
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-1/mlp-s2/checkpoint.pt",
+    "sha256": "87caf4f8dbbac163b07ed3be3dcaed531ee2499c994e3b51a3213eeb9ddd8178"
+  },
+  {
+    "category": "Thingi10K #129916",
+    "model_id": "129916",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-1/learned-s2/checkpoint.pt",
+    "sha256": "b8c3b15cc4606282dd9fd3880ea8e771ace1938ad219e69bd365c21e7cfb5322"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-2/mlp-s0/checkpoint.pt",
+    "sha256": "b7d7c063ff5295b6da14fee4986ed80f38f77683b7aeeb932b4153fcd96e14e9"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-2/learned-s0/checkpoint.pt",
+    "sha256": "393da54378d9e533fdb44f6a53ee856ecba1a64c255c64fd1ca9c1a2abb696c3"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-2/mlp-s1/checkpoint.pt",
+    "sha256": "50a3f72bafbd2312ca4df947cc243e2f913eb5389a1543ebee1a4e97435ab681"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-2/learned-s1/checkpoint.pt",
+    "sha256": "09d9447a7e98e5cc85385070f1bf6943852d0a99a36927ba7175001ce71e0d63"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-2/mlp-s2/checkpoint.pt",
+    "sha256": "918a8f58608190fa25d45e4d6a7a34f23a65388cf27c912587bcb5dd712f0f14"
+  },
+  {
+    "category": "Thingi10K #95497",
+    "model_id": "95497",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-2/learned-s2/checkpoint.pt",
+    "sha256": "a6f3e02bd34cb149d334c183165cc79dea3f06c376de0de57e147265d4aecd4b"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-3/mlp-s0/checkpoint.pt",
+    "sha256": "e5af48fe521b9eea2a32643ca1e3e00455ac4275b671a4a9dbceb8cb6f9aab1d"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-3/learned-s0/checkpoint.pt",
+    "sha256": "707db4b99fc851264b2a7278e5a9e90301ca93c24dfba778783a92f578b4fbef"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-3/mlp-s1/checkpoint.pt",
+    "sha256": "3bc85653527e72f5934f0c4889c7b70272a85fc9d9fe76f7aa917b02370f3ddc"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-3/learned-s1/checkpoint.pt",
+    "sha256": "98b4f513a785d6dc5e5a19fbaca893efd28d78233054ec5e5f0d3d15ab16ba57"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-3/mlp-s2/checkpoint.pt",
+    "sha256": "bb160a5917e02f4b2eaee8224c9d28ca4e305b14f2f9baefffe1e359cc059c74"
+  },
+  {
+    "category": "Thingi10K #276935",
+    "model_id": "276935",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-3/learned-s2/checkpoint.pt",
+    "sha256": "0822fb07ad50d2a4d6ec478224d26088abedb06552b6cbc1c3ffb3deb219456c"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-4/mlp-s0/checkpoint.pt",
+    "sha256": "ee306c4a37b575fceddcca51d77240e01c2b5ff8b8ed4da8008fc1b74223da45"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-4/learned-s0/checkpoint.pt",
+    "sha256": "351717c0a91b8a007959fa5c1abe46d38fd0a0752682c37bc8cc6324b3716406"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-4/mlp-s1/checkpoint.pt",
+    "sha256": "79e321ec32736f7e2a3991f7a26901ccf6004f29c772c73890d8d22955327be3"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-4/learned-s1/checkpoint.pt",
+    "sha256": "58932a946e08ebb0b6bc7396bd72fcdf78c9db9008238b2d32e4c008e7637fa5"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-4/mlp-s2/checkpoint.pt",
+    "sha256": "39db1920f39fea9c4b6d8de24a12e8b833ca6806d68d6d81d28bbb27f8ff3314"
+  },
+  {
+    "category": "mug",
+    "model_id": "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-4/learned-s2/checkpoint.pt",
+    "sha256": "4956e7bcc9572779f236a8948ab93140f4746e93c334ba08c0c06a45eeb1f6b6"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-5/mlp-s0/checkpoint.pt",
+    "sha256": "18ff31c4a2aefbf33ab024e35244d12f11adc5e005960a3a837d67138774d206"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-5/learned-s0/checkpoint.pt",
+    "sha256": "1c2a9ffda9798bb483e1a5b3177a2b78d52f6d6871665eee1bdf92bedbeb2634"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-5/mlp-s1/checkpoint.pt",
+    "sha256": "a4ee76248873c3cfb40429af57424073eebfa48168742a7eb3668581493b623d"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-5/learned-s1/checkpoint.pt",
+    "sha256": "5156a47ae44b0a5c1be23ca928cf2076af6a3db957d95e553356a7a13e8b8604"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-5/mlp-s2/checkpoint.pt",
+    "sha256": "98747d7e8bc51d10e28b857d3b28f8d0c11586197f3e513d504416b2fb5f686d"
+  },
+  {
+    "category": "can",
+    "model_id": "129880fda38f3f2ba1ab68e159bfb347",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-5/learned-s2/checkpoint.pt",
+    "sha256": "a4bd36f97f277c6333350f3bd008ebdaebe55885bff80b1a07ab26251bb50461"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "mlp",
+    "seed": 0,
+    "checkpoint": "object-6/mlp-s0/checkpoint.pt",
+    "sha256": "3047fd29976e8e43c71d460e137a57b51984e5007bb8d5f69d639b398bc32443"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "learned",
+    "seed": 0,
+    "checkpoint": "object-6/learned-s0/checkpoint.pt",
+    "sha256": "81d2478dd0e49e4ba3f4b1ae024e94371838227c1fafc34988be90b4ea14527d"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "mlp",
+    "seed": 1,
+    "checkpoint": "object-6/mlp-s1/checkpoint.pt",
+    "sha256": "0e9ebd4e4012682fa5ed930e0bcabb132de68f551477b470627b1d1ddbff350a"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "learned",
+    "seed": 1,
+    "checkpoint": "object-6/learned-s1/checkpoint.pt",
+    "sha256": "6ae305349ab02c38f7a6902a8fbf5a223bd66b9f27a6d72b1d0fdc6a4b52ff82"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "mlp",
+    "seed": 2,
+    "checkpoint": "object-6/mlp-s2/checkpoint.pt",
+    "sha256": "2eaad28038817f725e06e5b486bf14c2beed846db94be955567f0f59b0f99e19"
+  },
+  {
+    "category": "bathtub",
+    "model_id": "d917f63efd341a0f54d7082b34825ef0",
+    "method": "learned",
+    "seed": 2,
+    "checkpoint": "object-6/learned-s2/checkpoint.pt",
+    "sha256": "bccd33e35206a63c8f939f01829d6fe3c94456149ea096971681ef92f245c994"
+  }
+]

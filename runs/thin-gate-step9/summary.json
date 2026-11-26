@@ -1,0 +1,123 @@
+{
+  "plane": {
+    "isotropic": {
+      "planned": 15,
+      "boundaries_recovered": 0,
+      "max_relative_thickness_error": 69.0023810414663,
+      "offset_sign_accuracy": 0.5
+    },
+    "anisotropic": {
+      "planned": 15,
+      "boundaries_recovered": 3,
+      "max_relative_thickness_error": 9.016697255905552,
+      "offset_sign_accuracy": 0.6
+    },
+    "thickness-anisotropic": {
+      "planned": 15,
+      "boundaries_recovered": 15,
+      "max_relative_thickness_error": 0.0006675744199888603,
+      "offset_sign_accuracy": 1.0
+    },
+    "thickness-isotropic": {
+      "planned": 15,
+      "boundaries_recovered": 15,
+      "max_relative_thickness_error": 0.0006675744199888603,
+      "offset_sign_accuracy": 1.0
+    }
+  },
+  "shell": {
+    "tangent-plane": {
+      "isotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.5081597222222223,
+        "mean_wrong_sheet_mass": 0.49141518391827,
+        "query_mae_over_t": 0.48031401715746436
+      },
+      "anisotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.5278971354166667,
+        "mean_wrong_sheet_mass": 0.4084542275610251,
+        "query_mae_over_t": 0.41246845170648655
+      },
+      "thickness-anisotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.5176432291666667,
+        "mean_wrong_sheet_mass": 0.32107690688261564,
+        "query_mae_over_t": 0.6636469136790196
+      },
+      "thickness-isotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 3,
+        "rays_recovered": 163,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.6867730034722223,
+        "mean_wrong_sheet_mass": 0.14829583630969842,
+        "query_mae_over_t": 0.5447021801679937
+      }
+    },
+    "exact-sheet": {
+      "isotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.5,
+        "mean_wrong_sheet_mass": 0.49141518391827,
+        "query_mae_over_t": 0.7340905783275182
+      },
+      "anisotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.5627387152777777,
+        "mean_wrong_sheet_mass": 0.4084542275610251,
+        "query_mae_over_t": 0.5545702158741556
+      },
+      "thickness-anisotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 0,
+        "rays_recovered": 0,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.7704969618055556,
+        "mean_wrong_sheet_mass": 0.32107690688261564,
+        "query_mae_over_t": 0.38908883072275635
+      },
+      "thickness-isotropic": {
+        "planned_cases": 45,
+        "all16_rays_recovered_cases": 17,
+        "rays_recovered": 459,
+        "planned_rays": 720,
+        "offset_sign_accuracy": 0.9222222222222223,
+        "mean_wrong_sheet_mass": 0.14829583630969842,
+        "query_mae_over_t": 0.15407676799116635
+      }
+    }
+  },
+  "counterexample": {
+    "outer_radius": 0.6,
+    "thickness": 0.04,
+    "inner_anchor": [
+      0.5226666666666666,
+      0.20104615279968827,
+      0.0
+    ],
+    "query": [
+      0.6,
+      0.0,
+      0.0
+    ],
+    "tangent_normal_offset": 6.938893903907228e-17,
+    "true_inner_sheet_sdf": -0.04,
+    "tangent_distance": 0.21540659228538028
+  }
+}

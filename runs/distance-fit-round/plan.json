@@ -1,0 +1,99 @@
+{
+  "question": "Can a distance loss aligned with common-query MAE improve the fit of the same learned-distance MoE, outperform an equally treated MLP on fresh objects from both datasets, and retain its gains with 128-cubed lookup?",
+  "date_local": "2026-11-26",
+  "dataset": "ShapeNet/ShapeNetCore",
+  "revision": "73b692a98ee796df2f64511e0cbd4a8af2c20b27",
+  "categories": [
+    {
+      "name": "bowl",
+      "synset": "02880940"
+    },
+    {
+      "name": "mug",
+      "synset": "03797390"
+    },
+    {
+      "name": "bathtub",
+      "synset": "02808440"
+    }
+  ],
+  "order_salt": "moe-sdf-distance-fit-20261126",
+  "shapenet_selection": "One previously unfitted object from each of three previously studied categories, bowl, mug and bathtub. Sort all model IDs in each official category by SHA-256 of order_salt/synset/model_id. Use the first qualifying mesh after the existing OBJ, geometry and normal-offset checks. Skip previous model IDs and raw/geometry hashes. Selection uses no learned outcome.",
+  "excluded_shape_ids": [
+    "ea473a79fd2c98e5789eafad9d8a9394",
+    "10f709cecfbb8d59c2536abb1e8e5eab",
+    "b03efb93acd16a49699abba79f165934",
+    "d0a3fdd33c7e1eb040bc4e38b9ba163e",
+    "129880fda38f3f2ba1ab68e159bfb347",
+    "d917f63efd341a0f54d7082b34825ef0"
+  ],
+  "excluded_shape_hashes": [
+    "4e8dda253f98f868579d1cbcd49e412497a0c233389d724915cf1e03f7c18ede",
+    "5c96adaefb4a7882d844dfd65b5972a72fb2ac387d6d2a8451c66e0166246f23",
+    "80e157f1d1b4b9c720e197df80e49918b90aaac39f1daba82b992a34407b7eff",
+    "818c25da81e0639adabba2e2a4bf6903970caf3a12700759ea5e2152b57b58f7",
+    "9637a00bb738a9011cfed69cac8b4385a75a4e430689f2e3ed28ad0e9b632ee0",
+    "96a334793617dbfa4ae4a66c0494274ef45bf4f159584d0bcc4c67c1ec0c8a9a",
+    "9949406a9396ebbcfe0447bb7236722b49aa07319b9b711a049e53a9d596756b",
+    "bf4814f92cb784f25c505eb95058636cbda763858193ca2f954cbaa183dcae40",
+    "ce8ff86ed9e61558bc150fb873402646c29d8c573362c558e6d0e91519cb2224",
+    "d33347494132b3083dc0fb11e43b11a9dddb6700a4e754637f3b1f3101f6e530",
+    "e8923ec372fb1b00a6115ed3cd322a247871252175cdae93bd4e8aa890d19907",
+    "fce25e7d77eb84fbc58c9e089d4d171d8e78a98aaf4422fae17023b5cd79a323"
+  ],
+  "thingi": {
+    "dataset": "Thingi10K/Thingi10K",
+    "revision": "2d5d3b2f3cd3711028ad75b12788c13b25559ec6",
+    "candidate_order_sha256": "80ea69d1647eda4146fdf58eb0ef1aead0e4bbe3cd3a0bdb25d8e280d9e01dd1",
+    "excluded_thing_ids": [
+      26519,
+      12476,
+      950452,
+      259005,
+      48377,
+      33096,
+      135718
+    ],
+    "selection": "Continue the published November candidate ordering in the 200-499, 500-1499 and 1500-3000 face strata. Use the first geometry- and sign-eligible mesh in each from a distinct Thing, excluding previously studied Things and duplicate source hashes. Retain original metadata, IDs, authors and licenses.",
+    "excluded_raw_sha256": [
+      "b65642d108687c9b8601769fdf345b7323fc3a3f983251838fc5237ec8bd17f7",
+      "906a0a8dc61fa1a7479f335368dc8f7fcd43a4caa586b11c145f3f7e38a597f0",
+      "8e9b370f4c686a0c44106c26b1d86778f2bc384a56a9ad5b6429b6a195420d6a"
+    ]
+  },
+  "fits": {
+    "methods": [
+      "mlp",
+      "learned"
+    ],
+    "distance_losses": [
+      "mse",
+      "scaled-huber"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 12000,
+    "grid_resolution": 128,
+    "expected_cells": 72
+  },
+  "data_seed_base": 202611260,
+  "object_order": "Three Thingi10K face strata in ascending order, then bowl, mug and bathtub. Object i (zero-based) uses data_seed_base+100*i, with offsets 0/1/2/3/4 for train, validation, surface, common test, broad test.",
+  "data_counts": {
+    "train": 32768,
+    "validation": 4096,
+    "train_surface": 8192,
+    "each_test_profile": 4096
+  },
+  "intervention": "Change only the pointwise signed-distance data loss. Control is mean e^2. Candidate is 0.1 times mean SmoothL1(e,beta=0.003), using the existing fine normal offset for beta. Its slope for |e|>=0.003 is 0.1, matching the MSE slope magnitude at |e|=0.05 (the original broad-near scale). This increases the relative gradient for small distance errors and caps it for large ones. The same change is applied to BOTH architectures, with no trainable parameters or extra samples.",
+  "fixed_protocol": "Original fine four-quarter mixture and surface/normal samples. MLP width99 depth3 (20296 parameters), or 16 FPS learned-distance experts width32 depth2 (20385 parameters). Adam lr0.001, query batch256, gradient batch64, Eikonal/surface/normal weights 0.05/0.1/0.01. Use identical sample files and training seeds across losses and methods. Minimum validation SDF MSE every 100 steps selects each checkpoint. Freeze all 72 before generating fresh test queries. No outcome-based retries, hyperparameter selection or object replacement.",
+  "analysis": "Average seeds within each object, then objects equally within each dataset. Report all four arms. The distance intervention helps MoE on a dataset if candidate MoE common MAE is below control MoE. For a stable MoE advantage require it also beat matched candidate MLP in cohort mean and at least two of the three object means in each dataset. Report comparison with control MLP as context. Show per-seed paired wins, broad-near MAE and topology. Topology is a diagnostic. A failure on either dataset is not a two-dataset replication.",
+  "deployment": "Evaluate each frozen model directly and by the same float32 trilinear 128^3 lookup in [-1,1]^3 on the common points. Report separate grid build time, 8 MiB storage, warm single-CPU latency per 1024 queries, and MAE for both paths. Compare candidate MoE lookup with candidate MLP lookup on each dataset. Use the same prespecified geometry labels and separately check signs against rays and solid-angle winding where the standard audit detects disagreement.",
+  "provenance": {
+    "candidate_order_sha256": "80ea69d1647eda4146fdf58eb0ef1aead0e4bbe3cd3a0bdb25d8e280d9e01dd1",
+    "original_shapenet_manifest_sha256": "d994e9c897104dd22a37d8c8231f09191be05080e9256a10a841da4006c83310",
+    "previous_replication_manifest_sha256": "0f7f3193b8f43500b35eda5504b963f1d1353ffee53062645efb7948ca03c09c"
+  }
+}

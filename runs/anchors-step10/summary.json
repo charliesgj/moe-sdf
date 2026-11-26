@@ -1,0 +1,159 @@
+{
+  "development_sha256": {
+    "40311": "2d16f763cdda664ef96ba55760e6563f056ba42793eab673b1c6a1971ebab64e",
+    "1536353": "50520c6d8a82f66ad189aef54a2c09675ca76a6b0cbee67559ad77f020c3dffc",
+    "472082": "b111a293ce9f221be8e4b8ae469e987747114d09a8bf3e89a5e2710512356eea"
+  },
+  "cells": 18,
+  "by_object": {
+    "40311": {
+      "fps": {
+        "mae": 0.004065176472067833,
+        "coverage_p95": 0.4719347258408864,
+        "coverage_mean": 0.2824226717154185,
+        "paired_sign": 0.7591145833333334,
+        "topology_match": 0.0
+      },
+      "random": {
+        "mae": 0.004347846222420533,
+        "coverage_p95": 0.6657354633013407,
+        "coverage_mean": 0.33830614884694415,
+        "paired_sign": 0.7408854166666666,
+        "topology_match": 0.0
+      }
+    },
+    "1536353": {
+      "fps": {
+        "mae": 0.004126101732254028,
+        "coverage_p95": 0.23941169679164886,
+        "coverage_mean": 0.15418040255705515,
+        "paired_sign": 0.7496744791666666,
+        "topology_match": 1.0
+      },
+      "random": {
+        "mae": 0.004419934935867786,
+        "coverage_p95": 0.3274444838364919,
+        "coverage_mean": 0.1826325605312983,
+        "paired_sign": 0.7239583333333334,
+        "topology_match": 1.0
+      }
+    },
+    "472082": {
+      "fps": {
+        "mae": 0.0043472591787576675,
+        "coverage_p95": 0.2740306258201599,
+        "coverage_mean": 0.1757273922363917,
+        "paired_sign": 0.7327473958333334,
+        "topology_match": 1.0
+      },
+      "random": {
+        "mae": 0.00438890481988589,
+        "coverage_p95": 0.3549867868423462,
+        "coverage_mean": 0.19754691918691,
+        "paired_sign": 0.7438151041666666,
+        "topology_match": 1.0
+      }
+    }
+  },
+  "macro": {
+    "fps": {
+      "mae": 0.004179512461026509,
+      "coverage_p95": 0.3284590161508984,
+      "coverage_mean": 0.2041101555029551,
+      "paired_sign": 0.7471788194444444,
+      "topology_match": 0.6666666666666666
+    },
+    "random": {
+      "mae": 0.004385561992724736,
+      "coverage_p95": 0.44938891132672626,
+      "coverage_mean": 0.2394952095217175,
+      "paired_sign": 0.7362196180555556,
+      "topology_match": 0.6666666666666666
+    }
+  },
+  "paired_fps_minus_random": [
+    {
+      "object": "40311",
+      "seed": 0,
+      "mae": 0.0003556320443749428,
+      "coverage_p95": -0.19209954142570496,
+      "coverage_mean": -0.046312570571899414,
+      "paired_sign": -0.009765625,
+      "topology_match": 0
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "mae": -0.00018786638975143433,
+      "coverage_p95": -0.15080910921096802,
+      "coverage_mean": -0.05156654119491577,
+      "paired_sign": 0.0078125,
+      "topology_match": 0
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "mae": -0.00101577490568161,
+      "coverage_p95": -0.23849356174468994,
+      "coverage_mean": -0.06977131962776184,
+      "paired_sign": 0.056640625,
+      "topology_match": 0
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "mae": -0.0003288649022579193,
+      "coverage_p95": -0.0407915860414505,
+      "coverage_mean": -0.011321574449539185,
+      "paired_sign": 0.0283203125,
+      "topology_match": 0
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "mae": -0.00033590663224458694,
+      "coverage_p95": -0.1536807268857956,
+      "coverage_mean": -0.05383187532424927,
+      "paired_sign": 0.044921875,
+      "topology_match": 0
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "mae": -0.000216728076338768,
+      "coverage_p95": -0.06962604820728302,
+      "coverage_mean": -0.02020302414894104,
+      "paired_sign": 0.00390625,
+      "topology_match": 0
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "mae": -0.0002639167942106724,
+      "coverage_p95": -0.07559454441070557,
+      "coverage_mean": -0.022036001086235046,
+      "paired_sign": -0.013671875,
+      "topology_match": 0
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "mae": -0.00030005862936377525,
+      "coverage_p95": -0.06498149037361145,
+      "coverage_mean": -0.015389934182167053,
+      "paired_sign": 0.01953125,
+      "topology_match": 0
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "mae": 0.0004390385001897812,
+      "coverage_p95": -0.10229244828224182,
+      "coverage_mean": -0.02803264558315277,
+      "paired_sign": -0.0390625,
+      "topology_match": 0
+    }
+  ],
+  "fps_lower_mae": 7,
+  "fps_lower_coverage_p95": 9
+}
