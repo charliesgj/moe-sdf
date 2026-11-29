@@ -1,0 +1,564 @@
+{
+  "schema_version": 2,
+  "started_utc": "2026-11-29T15:21:18.932642+00:00",
+  "status": "passed",
+  "stage": "complete",
+  "archive": "course handoff.zip",
+  "environment": {
+    "python": "3.13.9",
+    "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "numpy": "2.5.4",
+      "torch": "2.15.0",
+      "trimesh": "5.2.0",
+      "rtree": "1.4.1",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "checks_run_here": {
+    "archive_sha256": "469f5dc37aa5556123c7e4b47d0b983ef62ee4d7f9dedbba43cd900ba976c7df",
+    "archive_files": 398,
+    "manifest_files_verified": 397,
+    "shipped_checkpoint_files": 117,
+    "portable_markdown_links": 105,
+    "frozen_method_checkpoints": 45,
+    "pdf_build_inputs_verified": 11,
+    "original_fields": {
+      "weights_replayed": 45,
+      "prediction_queries": 552960,
+      "max_absolute_difference": {
+        "primary_mae": 5.122274160385132e-09,
+        "fine_near_mae": 6.984919309616089e-09,
+        "uniform_mae": 6.51925802230835e-09,
+        "broad_near_mae": 6.51925802230835e-09,
+        "paired_sign_accuracy": 0.0
+      },
+      "inputs": {
+        "40311": {
+          "profiles": {
+            "common": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 1,
+                "max_absolute_change": 1.2572909573209043e-06,
+                "mean_absolute_change": 1.8013915300393073e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 1,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "uniform": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 0,
+                "max_absolute_change": 2.969394352625443e-08,
+                "mean_absolute_change": 5.526090232641002e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "near_0.05": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 1,
+                "max_absolute_change": 2.4316983875758563e-06,
+                "mean_absolute_change": 1.398645980646914e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            }
+          },
+          "common_group_counts": [
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "paired_negative": 512,
+          "paired_positive": 512
+        },
+        "1536353": {
+          "profiles": {
+            "common": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 10,
+                "max_absolute_change": 3.90757094670402e-06,
+                "mean_absolute_change": 7.721313977090979e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "uniform": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 0,
+                "max_absolute_change": 9.012468357787965e-07,
+                "mean_absolute_change": 1.1541636087608315e-08,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "near_0.05": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 2,
+                "max_absolute_change": 3.37520640432366e-06,
+                "mean_absolute_change": 3.3516106230327788e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            }
+          },
+          "common_group_counts": [
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "paired_negative": 512,
+          "paired_positive": 512
+        },
+        "472082": {
+          "profiles": {
+            "common": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 7,
+                "max_absolute_change": 2.936827915391531e-06,
+                "mean_absolute_change": 6.881371144131975e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "uniform": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 0,
+                "max_absolute_change": 5.9541451546962776e-08,
+                "mean_absolute_change": 1.0058020007363088e-08,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            },
+            "near_0.05": {
+              "queries": 4096,
+              "exhaustive_magnitudes": {
+                "queries": 4096,
+                "outside_original_tolerance": 1,
+                "max_absolute_change": 1.349104388162492e-05,
+                "mean_absolute_change": 4.8665230210555566e-09,
+                "outside_library_tie_rule": 0
+              },
+              "sign_probes": 64,
+              "ray_vs_primary_sign_disagreements": 0,
+              "winding_vs_primary_sign_disagreements": 0
+            }
+          },
+          "common_group_counts": [
+            1024,
+            1024,
+            1024,
+            1024
+          ],
+          "paired_negative": 512,
+          "paired_positive": 512
+        }
+      },
+      "family_means": {
+        "mlp": {
+          "equal_object_primary_mae": 0.004448728532426887,
+          "published_primary_mae": 0.004448728221986029,
+          "object_primary_mae": {
+            "40311": 0.0042308309736351175,
+            "1536353": 0.0044024609960615635,
+            "472082": 0.0047128936275839806
+          }
+        },
+        "distance": {
+          "equal_object_primary_mae": 0.004387200706534916,
+          "published_primary_mae": 0.0043872009134954875,
+          "object_primary_mae": {
+            "40311": 0.004442994793256124,
+            "1536353": 0.004413335273663203,
+            "472082": 0.00430527205268542
+          }
+        },
+        "content": {
+          "equal_object_primary_mae": 0.004923585647096236,
+          "published_primary_mae": 0.004923586009277238,
+          "object_primary_mae": {
+            "40311": 0.0050245895981788635,
+            "1536353": 0.004889827687293291,
+            "472082": 0.004856339655816555
+          }
+        },
+        "learned": {
+          "equal_object_primary_mae": 0.004206853453069925,
+          "published_primary_mae": 0.004206853660030497,
+          "object_primary_mae": {
+            "40311": 0.004088658684243758,
+            "1536353": 0.004168188354621331,
+            "472082": 0.0043637133203446865
+          }
+        },
+        "kernel": {
+          "equal_object_primary_mae": 0.005694494634452794,
+          "published_primary_mae": 0.005694494168791506,
+          "object_primary_mae": {
+            "40311": 0.00513935803125302,
+            "1536353": 0.006094434919456641,
+            "472082": 0.005849690952648719
+          }
+        }
+      }
+    },
+    "shapenet_measurement_rows_checked": 18,
+    "replication_rows_checked": 36,
+    "original_and_new_object_summaries_recomputed": 12,
+    "kernel_formula_verified_checkpoints": 9,
+    "distance_fit_recorded_cells_checked": 72,
+    "distance_fit_object_summaries_recomputed": 6,
+    "distance_fit_report_reproduced": true,
+    "shapenet_kernel_recorded_fits_checked": 27,
+    "shapenet_kernel_object_summaries_recomputed": 3,
+    "shapenet_kernel_report_reproduced": true,
+    "leave_one_object_out": {
+      "source": "Historical per-fit measurement tables",
+      "recorded_fit_rows_reaggregated": 54,
+      "objects": 9
+    },
+    "example_mesh": {
+      "vertices": 14084,
+      "faces": 28172,
+      "topology": {
+        "watertight": true,
+        "components": 1,
+        "euler": -2,
+        "consistently_wound": true
+      },
+      "max_vertex_distance": 3.3974647521972656e-05,
+      "tolerance": 0.00015748031496062991,
+      "tolerance_voxels": 0.01,
+      "resolution": 128,
+      "oriented_connectivity_equal": true,
+      "reference_sha256": "5e8d016b3792ccc4c4de6e644342cb7490b4498d42ed657469e97040bf5221be",
+      "generated_sha256": "9beb99008eaa75a75caed43b9ea4000e603e69323b6ce8a29f578c1405cc26b2",
+      "exact_bytes": false
+    },
+    "unpacked_unit_tests": 90,
+    "paired_cells_re_evaluated_from_saved_weights": 18,
+    "expert_budget": {
+      "plan_sha256": "344ed832379e612b991ad8d5303a64e7eb5ad925f204f2990587aa288fad7a45",
+      "measurements_sha256": "9df7dc9d33539d5d93002661f725c8aaaa2438805d9f18fbcdfeb074dd84c3ac",
+      "selection_registry_sha256": "20f735845d9645cc8d7641e8692cebbe0b1469d228d07142350727fcd85b26c1",
+      "cells_replayed": 63,
+      "meshes_re_extracted": 63,
+      "validation_minima_checked": 63,
+      "prediction_queries": 516096,
+      "common_and_broad_profiles": 2,
+      "surface_probes_per_object": 8192,
+      "recorded_training_and_inference_times_rebenchmarked": false,
+      "paired_results_regenerated": true,
+      "report_tables_checked": 2
+    },
+    "independent_budget_replay": {
+      "weights": 63,
+      "prediction_queries": 516096,
+      "unique_labeled_queries": 24576,
+      "maximum_replay_discrepancies": {
+        "common_mae": 6.712572197305894e-09,
+        "broad_mae": 1.2895784270300359e-08,
+        "offset_sign": 0,
+        "common_group_mae": 8.082507729073596e-09,
+        "coverage_p95": 5.551115123125783e-17
+      },
+      "fps_wins": {
+        "8": {
+          "common_mae": 7,
+          "broad_mae": 8,
+          "coverage_p95": 8,
+          "exact_common": 7,
+          "exact_broad": 8
+        },
+        "16": {
+          "common_mae": 8,
+          "broad_mae": 8,
+          "coverage_p95": 9,
+          "exact_common": 8,
+          "exact_broad": 8
+        },
+        "32": {
+          "common_mae": 6,
+          "broad_mae": 4,
+          "coverage_p95": 9,
+          "exact_common": 6,
+          "exact_broad": 4
+        }
+      }
+    },
+    "step8_image_links": 8,
+    "pdf_sha256": "fd3cf84dd6639da16a06aaad7cc3960f245197bc94432baf00acb62dda523ce6",
+    "archive_bytes": 40920126
+  },
+  "historical_audit_records": {
+    "shapenet": {
+      "source": "runs/shapenet-comparison/audit.json",
+      "reported_weight_replays": 18,
+      "reported_triangle_labels": 384
+    },
+    "mug_sensitivity": {
+      "source": "runs/object-replication/mug-sign-sensitivity.json",
+      "recorded_queries": 8192,
+      "recorded_sign_changes": 779
+    },
+    "replication": {
+      "source": "runs/object-replication/audit.json",
+      "reported_weight_replays": 36,
+      "reported_triangle_labels": 768
+    },
+    "distance_loss": {
+      "source": "runs/distance-fit-comparison/audit.json",
+      "reported_weight_replays": 72,
+      "reported_exhaustive_distances": 49152
+    },
+    "shapenet_kernel": {
+      "source": "runs/shapenet-kernel-comparison/audit.json",
+      "reported_weight_replays": 27,
+      "reported_exhaustive_distances": 24576
+    }
+  },
+  "commands": [
+    {
+      "stage": "packaged documents and original checkpoints",
+      "args": [
+        "-c",
+        "from pathlib import Path; import sdf_project; print(Path(sdf_project.__file__).resolve())"
+      ],
+      "exit_code": 0,
+      "seconds": 0.022
+    },
+    {
+      "stage": "packaged documents and original checkpoints",
+      "args": [
+        "submission/render_report.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.032
+    },
+    {
+      "stage": "original 45 field fits on frozen test queries",
+      "args": [
+        "submission/original_fields.py",
+        "--out",
+        "original-fields.json"
+      ],
+      "exit_code": 0,
+      "seconds": 13.225
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/object-extension/summarize.py",
+        "--run",
+        "runs/object-replication",
+        "--out",
+        "cohorts-replayed.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.035
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/object-extension/check_formula.py",
+        "--out",
+        "formula-replayed.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.714
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/distance-fit-round/evaluate_round.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "seconds": 1.114
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/distance-fit-round/verify_round.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "seconds": 1.05
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/distance-fit-round/summarize_round.py",
+        "--run",
+        "runs/distance-fit-comparison",
+        "--report",
+        "runs/distance-fit-round/REPORT-replay.md"
+      ],
+      "exit_code": 0,
+      "seconds": 9.646
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/shapenet-kernel-round/evaluate_study.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "seconds": 1.126
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/shapenet-kernel-round/verify_study.py",
+        "--help"
+      ],
+      "exit_code": 0,
+      "seconds": 1.063
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "runs/shapenet-kernel-round/summarize_study.py",
+        "--run",
+        "runs/shapenet-kernel-comparison",
+        "--report",
+        "runs/shapenet-kernel-round/REPORT-replay.md"
+      ],
+      "exit_code": 0,
+      "seconds": 1.729
+    },
+    {
+      "stage": "historical study records and regenerated summaries",
+      "args": [
+        "submission/cohort_sensitivity.py",
+        "--out",
+        "cohort-sensitivity.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.034
+    },
+    {
+      "stage": "numerical reconstruction",
+      "args": [
+        "-m",
+        "sdf_project.reconstruct",
+        "--checkpoint",
+        "runs/method-comparison-step7/1536353/learned/checkpoint.pt",
+        "--out",
+        "examples/fitting.ply"
+      ],
+      "exit_code": 0,
+      "seconds": 10.398
+    },
+    {
+      "stage": "unit tests in relocated archive",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 2.01
+    },
+    {
+      "stage": "18 saved anchor fits",
+      "args": [
+        "runs/anchors-step10/evaluate_pairs.py",
+        "--out",
+        "runs/anchor-replay"
+      ],
+      "exit_code": 0,
+      "seconds": 95.348
+    },
+    {
+      "stage": "expert-budget validation, predictions and topology",
+      "args": [
+        "runs/expert-budget/evaluate.py",
+        "--work",
+        "runs/expert-budget/checkpoints",
+        "--verify",
+        "runs/expert-budget/measurements.json",
+        "--geometry-workers",
+        "2",
+        "--receipt",
+        "budget-replay.json"
+      ],
+      "exit_code": 0,
+      "seconds": 338.541
+    },
+    {
+      "stage": "expert-budget paired analysis and report tables",
+      "args": [
+        "runs/expert-budget/summarize.py",
+        "--out",
+        "budget-summary.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.043
+    },
+    {
+      "stage": "expert-budget paired analysis and report tables",
+      "args": [
+        "runs/expert-budget/report_tables.py",
+        "--summary",
+        "budget-summary.json",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.035
+    },
+    {
+      "stage": "independent float64 fields and source-triangle labels",
+      "args": [
+        "runs/expert-budget/independent.py",
+        "--out",
+        "independent-replay.json"
+      ],
+      "exit_code": 0,
+      "seconds": 16.844
+    }
+  ],
+  "elapsed_seconds": 494.2070630826056,
+  "scope": "budget study and prior studies"
+}

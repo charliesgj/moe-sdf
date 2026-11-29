@@ -1,0 +1,23 @@
+{
+  "runs/expert-budget/plan.json": "344ed832379e612b991ad8d5303a64e7eb5ad925f204f2990587aa288fad7a45",
+  "runs/expert-budget/train.py": "4cdc0b798673001ba2cd03af81cdfd261294222a37f4e179374db3054327b731",
+  "sdf_project/__init__.py": "76ccaa8d00e378960c8ab5843752e8ff9e899bc2c8ed079f0fd491ead689a91c",
+  "sdf_project/anchor_metrics.py": "a991ead6859b86a9f0c81b0b3fae2a5cc2e44bf0ac45a74b7351e274877be28c",
+  "sdf_project/benchmark_kernel.py": "c56b02d530695c1581434c12c713def87cff5ef1f14b3d8d8ac748def8c1272e",
+  "sdf_project/diagnostics.py": "3612e1862aa0f8af42bd16a313d436c9c8d3ff2e57eaa10bbbee79449c5af2a1",
+  "sdf_project/evaluate.py": "75aa026ba949357ad835d9a620438622153384d826347a899711d29517386d26",
+  "sdf_project/fetch_example.py": "6866f855feefb20dc4192f9158495c765f3c1388ccd207a888f61600a26c3005",
+  "sdf_project/geometry.py": "6907ac30ef77b75c9a21eb9b9a56ba3eaf9f79ea7742975b40127b35f96f6aa2",
+  "sdf_project/journal.py": "16034fbf60b345e24499eb666380e292ab68ecb565b6563cdc52d0ecbfaa800b",
+  "sdf_project/kernel_model.py": "dcd72e4ae0ae0ec93a54c77db48db28ecd5ce2c9584f4c800c24ef9b4d8e8c61",
+  "sdf_project/linear_attention.py": "267ac90b451adb06242b4aba0be7659eb18be2b4b9d570f867636e2f9102d73c",
+  "sdf_project/mesh_data.py": "5337a51bdb7c696aa0e8b7b80cbcd8b3db0ea1f9cc96ad63e0c9e938773940b8",
+  "sdf_project/mesh_evaluation.py": "972871d018e482c55c9f0727130b19936880b3f6fee4a5f94224125655bcf7d1",
+  "sdf_project/models.py": "b6c140eb46224085abbf08c0b167e8e58403be7f0c052cdf8b594dfe2b1171fb",
+  "sdf_project/prepare_mesh.py": "082db678a41d37fa45f87884db72cbe65902bc696ff5441f83566578a82c3af6",
+  "sdf_project/reconstruct.py": "8542000079a1fadf4878f525131955b617e75a0b3966156b571e7a23e448f538",
+  "sdf_project/run_study.py": "19d602d3d4d9423b1e6cc52f2ea6cbc48c82be849eb9b115e8b8a89bd24da1fa",
+  "sdf_project/study.py": "f1bdbd44640bf28c595f0290d6c3ac35f03b7efbcdf90d86b4e7be872ae0001c",
+  "sdf_project/surface_gate.py": "bbb9e2e0eeea76bd8176960d540ea6de3d4d97e6fd0e8a66293e926926565a45",
+  "sdf_project/train.py": "4a2cc6ae5c18f1acfb2e2f22a01278f791687b7b44ed00073ff89ced3304b23f"
+}

@@ -1,0 +1,37 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.78in,top=0.78in,bottom=0.76in]{geometry}
+% Exclude build dates and location-dependent pdfTeX metadata from the PDF.
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,booktabs,longtable,array,calc,graphicx,adjustbox,fancyhdr,titlesec,etoolbox,hyperref}
+\definecolor{accent}{HTML}{155E60}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdftitle={Mixture-of-Experts Signed Distance Fields},pdfauthor={IEOR E4540 project team}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.3em}
+\setlength{\headheight}{15pt}
+\setlength{\LTpre}{3pt}
+\setlength{\LTpost}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\AtBeginEnvironment{longtable}{\small}
+\newcounter{none}
+\setcounter{secnumdepth}{0}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{accent}IEOR E4540 \quad DATA MINING}
+\fancyhead[R]{\small Mixture-of-experts signed distance fields}
+\fancyfoot[C]{\small\thepage}
+\titleformat{\section}{\LARGE\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\Large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{6pt}
+\titlespacing*{\subsection}{0pt}{0pt}{6pt}
+\newif\iffirststudysection\firststudysectiontrue
+\pretocmd{\subsection}{\iffirststudysection\global\firststudysectionfalse\else\clearpage\fi}{}{}
+\newcommand{\pandocbounded}[1]{\begin{center}\adjustbox{max size={0.99\linewidth}{0.32\textheight}}{#1}\end{center}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DeclareUnicodeCharacter{00B3}{\ensuremath{^3}}
+\DeclareUnicodeCharacter{00B2}{\ensuremath{^2}}
+\begin{document}
+$body$
+\end{document}
