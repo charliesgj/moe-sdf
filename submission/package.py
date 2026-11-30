@@ -4,13 +4,47 @@ import hashlib
 import json
 from pathlib import Path
 import tempfile
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / "outputs/moe-sdf-submission.zip"
 
 
+def write_archive(files, package):
+    """Pin ZIP metadata so identical inputs rebuild identically with the same zlib."""
+    package.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=package.parent, suffix=".zip", delete=False) as tmp:
+        temporary = Path(tmp.name)
+    try:
+        with ZipFile(temporary, "w") as archive:
+            def member(name, payload):
+                info = ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                archive.writestr(info, payload, compress_type=ZIP_DEFLATED, compresslevel=5)
+
+            manifest = {}
+            for name, source in sorted(files.items()):
+                payload = source.read_bytes()
+                if source.name in {"run_manifest.json", "pairs.json", "metadata.json"}:
+                    # Rewrite only local workspace prefixes. Read as bytes first
+                    # to leave unrelated line endings and the source files intact.
+                    payload = payload.replace((str(ROOT) + "/").encode(), b"./").replace(str(ROOT).encode(), b".")
+                key = "moe-sdf/" + name
+                member(key, payload)
+                manifest[key] = hashlib.sha256(payload).hexdigest()
+            member("moe-sdf/MANIFEST.sha256.json", (json.dumps(manifest, indent=2) + "\n").encode())
+        temporary.replace(package)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
 def main(package=PACKAGE, pdf=ROOT / "outputs/moe-sdf-report.pdf"):
+    if __package__:
+        from .render_report import check_build
+    else:
+        from render_report import check_build
+    check_build(pdf)
     files = {}
 
     def add(path, name=None):
@@ -28,6 +62,23 @@ def main(package=PACKAGE, pdf=ROOT / "outputs/moe-sdf-report.pdf"):
         add(file)
     add(pdf.resolve(), "outputs/moe-sdf-report.pdf")
     add("submission/README.md", "README.md")
+    add_contents("submission", "README.md", "verify.py", "portable.py", "original_fields.py", "cohort_sensitivity.py", "render_report.py", "package.py")
+    add_contents("submission/evidence", "cohort-sensitivity.json")
+    add_contents("submission/sources", "report.tex", "template.tex", "report-build.json")
+    budget = Path("runs/expert-budget")
+    add_contents(budget, "train.py", "freeze.py", "evaluate.py", "summarize.py", "report_tables.py", "plan.json",
+                 "measurements.json", "summary.json", "tradeoffs.png", "README.md",
+                 "independent.py", "independent-check.json")
+    snapshot = budget / "checkpoints"
+    add_contents(snapshot, "selected.json", "training-identity.json", "validation.json")
+    selected = json.loads((ROOT/snapshot/"selected.json").read_text(encoding="utf-8"))
+    if len(selected) != 63 or len({r["path"] for r in selected}) != 63:
+        raise ValueError("Incomplete expert-budget registry")
+    for row in selected:
+        checkpoint = snapshot/row["path"]
+        if hashlib.sha256((ROOT/checkpoint).read_bytes()).hexdigest() != row["sha256"]:
+            raise ValueError(f"Changed expert-budget checkpoint: {checkpoint}")
+        add(checkpoint)
     for folder in ["sdf_project", "tests"]:
         for path in (ROOT / folder).glob("*.py"):
             add(path)
@@ -87,21 +138,8 @@ def main(package=PACKAGE, pdf=ROOT / "outputs/moe-sdf-report.pdf"):
         add_contents(step10 / oid, "development.npz", f"fps-s{pair['seed']}-prediction.npy")
         add_contents(Path(pair["random"]).parent, "checkpoint.pt", "training_summary.json", "config.json",
                      "history.csv", "development_prediction.npy", "selected-r128.ply")
-    with tempfile.NamedTemporaryFile(dir=package.parent, suffix=".zip", delete=False) as tmp:
-        temporary = Path(tmp.name)
-    try:
-        with ZipFile(temporary, "w", compression=ZIP_DEFLATED, compresslevel=5) as archive:
-            for name, source in sorted(files.items()):
-                if source.name in {"run_manifest.json", "pairs.json", "metadata.json"}:
-                    # Keep provenance fields while making the historical working directory portable.
-                    data = source.read_text().replace(str(ROOT) + "/", "./").replace(str(ROOT), ".")
-                    archive.writestr("moe-sdf/" + name, data)
-                else:
-                    archive.write(source, "moe-sdf/" + name)
-        temporary.replace(package)
-    finally:
-        temporary.unlink(missing_ok=True)
-    print(f"{len(files)} files, {package.stat().st_size:,} bytes: {package.name}")
+    write_archive(files, package)
+    print(f"{len(files)+1} files, {package.stat().st_size:,} bytes: {package.name}")
 
 
 if __name__ == "__main__":

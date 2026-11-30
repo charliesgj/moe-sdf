@@ -10,3 +10,7 @@
 | November 26 | Compared the global MLP, distance-modulated MoE and finite-kernel MoE on three further ShapeNet objects. All 27 weights and meshes were independently replayed. | [Accuracy and query cost](runs/shapenet-kernel-round/REPORT.md) |
 
 The verified submission contains 305 files and an eight-page report. Its two latest studies reproduced from the unpacked measurements, the example mesh matched its recorded hash and all 62 tests passed. [Verification receipt](runs/shapenet-kernel-comparison/submission-verification.json)
+
+## 2026-11-29 - Local expert-budget study
+
+Completed 63 validation-selected CPU fits across three original Thingi10K objects and three seeds. The local study combines 54 learned-distance mixtures (8, 16 or 32 anchors, random or FPS) with nine global MLP controls. [Frozen protocol and replay instructions](runs/expert-budget/README.md) and [selected weights](runs/expert-budget/checkpoints/selected.json).

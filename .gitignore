@@ -29,3 +29,6 @@ __pycache__/
 history.csv
 events.jsonl
 run_manifest.json
+
+# The handoff includes the 63 deliberately frozen expert-budget checkpoints.
+!/runs/expert-budget/checkpoints/*/checkpoint.pt

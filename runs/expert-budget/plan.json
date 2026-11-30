@@ -1,0 +1,62 @@
+{
+  "question": "At fixed training updates and expert width, how does changing the number and selection of anchors affect accuracy, coverage and cost?",
+  "objects": {
+    "40311": {
+      "data": "data/prepared/topology-stability-step6/40311",
+      "samples_sha256": "6cde96639ec059ce7836219cc4706bdeda955a20108eb4f8ad062169197813c1",
+      "mesh_sha256": "1a194895ea0c3c77c5542347ebb06fd8a77d6d526003c3cd0016c9c75e336462"
+    },
+    "1536353": {
+      "data": "data/prepared/topology-stability-step6/1536353",
+      "samples_sha256": "e176290a3cbf0325612bf9e5d815f16b6ad2452a358ad28b7e8a158321a60abd",
+      "mesh_sha256": "415eb79f4abb65d45ce5734af108c9c52ec9f3dde22a6e0b6e285c0d9eff7b65"
+    },
+    "472082": {
+      "data": "data/prepared/topology-stability-step6/472082",
+      "samples_sha256": "ac58dd351f1f490d396695b25320cd4422b7a954e6c905e5b2792a7961708ba0",
+      "mesh_sha256": "8e4ef62fd5b85a26e6dedc463cbf28ed8d6bf45a3f5ea258aa5732865c02be14"
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "budgets": [
+    8,
+    16,
+    32
+  ],
+  "samplers": [
+    "random",
+    "fps"
+  ],
+  "steps": 12000,
+  "distance_loss": "scaled-huber",
+  "selection": "Minimum validation SDF MSE every 100 updates, shared training samples. One matched width-99 global MLP per object and seed. Expert width 32; parameter count varies with K.",
+  "evaluation": {
+    "queries_per_profile": 4096,
+    "surface_probes": 8192,
+    "seeds_by_object": {
+      "40311": [
+        610101,
+        610102,
+        610103
+      ],
+      "1536353": [
+        610111,
+        610112,
+        610113
+      ],
+      "472082": [
+        610121,
+        610122,
+        610123
+      ]
+    },
+    "grid": 128,
+    "primary": "Common-query MAE with seeds averaged within object and objects weighted equally",
+    "secondary": "Broad Gaussian std 0.05 MAE, paired offset balanced sign, Euclidean coverage p95, watertightness/component count/Euler match, parameter count, CPU training time and serial latency per 1024 queries",
+    "timing": "Warm up all methods, seven shuffled rounds of 20 calls per method with one CPU thread."
+  }
+}

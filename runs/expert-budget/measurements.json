@@ -1,0 +1,2975 @@
+{
+  "plan_sha256": "344ed832379e612b991ad8d5303a64e7eb5ad925f204f2990587aa288fad7a45",
+  "selection_registry_sha256": "20f735845d9645cc8d7641e8692cebbe0b1469d228d07142350727fcd85b26c1",
+  "environment": {
+    "python": "3.12.6",
+    "platform": "macOS-15.7.4-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "machine": "arm64",
+    "cpu_threads": 1
+  },
+  "cells": [
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "b4cbf33b9af8648f949bbfe4802ffb06b9e0a6ed11ff948d19ac0581b9bf86f5",
+      "seconds": 24.22564037516713,
+      "selected_step": 10600,
+      "parameters": 20296,
+      "common_mae": 0.003914601127883374,
+      "broad_mae": 0.00330357965330981,
+      "offset_sign": 0.75390625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005321398612974093,
+        0.003542045886044398,
+        0.0032311794405206484,
+        0.003563780571994357
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76206,
+        "reconstruction_faces": 152408,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "topology_match": false,
+      "query_ms": 1.116199977695942,
+      "query_ms_rounds": [
+        1.1268437840044498,
+        1.1105208192020655,
+        1.1075125075876713,
+        1.1062833480536938,
+        1.1167562566697598,
+        1.116199977695942,
+        1.116893719881773
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "95f4564dac1b82423951c5e60b49a5226e5f1c246e7f4ab38583f48be8d38be1",
+      "seconds": 86.59614058304578,
+      "selected_step": 9700,
+      "parameters": 10521,
+      "common_mae": 0.003438054358225015,
+      "broad_mae": 0.0035060193532516076,
+      "offset_sign": 0.8095703125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.00503649148166474,
+        0.002878465751482373,
+        0.003074436233839961,
+        0.002762823965912986
+      ],
+      "coverage_p95": 0.7253911475120752,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76636,
+        "reconstruction_faces": 153272,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 4,
+        "reconstruction_euler_number": 0
+      },
+      "topology_match": false,
+      "query_ms": 2.3822291288524866,
+      "query_ms_rounds": [
+        2.4489395786076784,
+        2.3798083886504173,
+        2.366135409101844,
+        2.393593778833747,
+        2.3416729643940926,
+        2.3822291288524866,
+        2.3868854623287916
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "c8071c24841fd80a7f1e514e6e9d8396cd69532439e01ecb4cb76b67e90ed038",
+      "seconds": 89.62918937578797,
+      "selected_step": 11800,
+      "parameters": 10521,
+      "common_mae": 0.0031963419985788083,
+      "broad_mae": 0.0034327864238701683,
+      "offset_sign": 0.791015625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.00404309579340989,
+        0.0027619601583188103,
+        0.003227222646772887,
+        0.002753089395813646
+      ],
+      "coverage_p95": 0.6163848236880052,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 74945,
+        "reconstruction_faces": 149910,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": -10
+      },
+      "topology_match": false,
+      "query_ms": 2.4012187495827675,
+      "query_ms_rounds": [
+        2.4758021347224712,
+        2.390166651457548,
+        2.382931252941489,
+        2.4516333360224962,
+        2.398335374891758,
+        2.4012187495827675,
+        2.402810426428914
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "17149f7db4bc4d528c1ec907f8e2b090aaa7c2ff80c4a60b882a22d7cf81a895",
+      "seconds": 161.99007687531412,
+      "selected_step": 12000,
+      "parameters": 20385,
+      "common_mae": 0.003491466334783297,
+      "broad_mae": 0.003591665219294729,
+      "offset_sign": 0.8251953125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005237667533894097,
+        0.0028047417770095673,
+        0.003130152401302766,
+        0.0027933036269267575
+      ],
+      "coverage_p95": 0.6853731387376979,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76123,
+        "reconstruction_faces": 152302,
+        "reconstruction_watertight": false,
+        "reconstruction_components": 7,
+        "reconstruction_euler_number": -26
+      },
+      "topology_match": false,
+      "query_ms": 4.523149970918894,
+      "query_ms_rounds": [
+        4.523149970918894,
+        4.503814596682787,
+        4.486158350482583,
+        4.4926750008016825,
+        4.597666626796126,
+        4.603120777755976,
+        4.586835438385606
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "d878deaa9677d8376ab1ba878327ffc98aec23c0dab13a92df62506ee3d5ee82",
+      "seconds": 162.22149445768446,
+      "selected_step": 11400,
+      "parameters": 20385,
+      "common_mae": 0.00298080754677639,
+      "broad_mae": 0.0033134750220047277,
+      "offset_sign": 0.8310546875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004189586547706625,
+        0.0024996532142618766,
+        0.002850112833215235,
+        0.0023838775919218236
+      ],
+      "coverage_p95": 0.465384860095278,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76112,
+        "reconstruction_faces": 152228,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": false,
+      "query_ms": 4.575881268829107,
+      "query_ms_rounds": [
+        4.68062711879611,
+        4.876314522698522,
+        4.5040791388601065,
+        4.401816613972187,
+        4.5737020671367645,
+        4.575881268829107,
+        4.6260354574769735
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "57bbf9d698cff8fb5eaa0deebcfc9b935b38d9adf4a01255d240675e0cae119b",
+      "seconds": 316.1843232912943,
+      "selected_step": 11800,
+      "parameters": 40113,
+      "common_mae": 0.0028449544649224306,
+      "broad_mae": 0.0028685561832714618,
+      "offset_sign": 0.861328125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004418650748899466,
+        0.002299553745072458,
+        0.002475775647488021,
+        0.0021858377182297772
+      ],
+      "coverage_p95": 0.41966774747167407,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76770,
+        "reconstruction_faces": 153536,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "topology_match": false,
+      "query_ms": 8.964224997907877,
+      "query_ms_rounds": [
+        9.149191668257117,
+        8.642620826140046,
+        8.670606231316924,
+        8.985943766310811,
+        8.961741672828794,
+        8.964224997907877,
+        8.97391876205802
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "31f13d11af7e688c47bd876d370093784c22a423ef1db8f616b7ba4eaa3fbe16",
+      "seconds": 317.9498826665804,
+      "selected_step": 11300,
+      "parameters": 40113,
+      "common_mae": 0.0029136612619486274,
+      "broad_mae": 0.0030673054510958614,
+      "offset_sign": 0.859375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004404050120538017,
+        0.002339430284963917,
+        0.002665678159003093,
+        0.0022454864832894827
+      ],
+      "coverage_p95": 0.3071046465989374,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76050,
+        "reconstruction_faces": 152120,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 3,
+        "reconstruction_euler_number": -10
+      },
+      "topology_match": false,
+      "query_ms": 8.920939592644572,
+      "query_ms_rounds": [
+        9.222295880317688,
+        8.643710426986217,
+        8.653289545327425,
+        8.998495852574706,
+        8.925737487152219,
+        8.920939592644572,
+        8.917233301326632
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "80fe2b1a1f3693b4e9e4db200cb8089dfbe7ea17f76ba183cf24cfd4843f59b0",
+      "seconds": 23.45693316590041,
+      "selected_step": 7400,
+      "parameters": 20296,
+      "common_mae": 0.0035904950960744947,
+      "broad_mae": 0.003470402764642319,
+      "offset_sign": 0.763671875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004070643787567718,
+        0.0034569759794444432,
+        0.003276123870246117,
+        0.0035582367470397003
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76498,
+        "reconstruction_faces": 152992,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "topology_match": false,
+      "query_ms": 1.1199021246284246,
+      "query_ms_rounds": [
+        1.1249728966504335,
+        1.1485062539577484,
+        1.1130624916404486,
+        1.1210937518626451,
+        1.1199021246284246,
+        1.1195562314242125,
+        1.1168062221258879
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "816f1f3c9e44d2605ebc8de96bc8d405f59de40664d6f9342f9b5eba5ba7e831",
+      "seconds": 85.05524224974215,
+      "selected_step": 11900,
+      "parameters": 10521,
+      "common_mae": 0.0036436743951674816,
+      "broad_mae": 0.003929667620799979,
+      "offset_sign": 0.8095703125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005671704955776846,
+        0.0029955048987459487,
+        0.0031858152040618037,
+        0.0027216725220853277
+      ],
+      "coverage_p95": 0.7920197761114421,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 75860,
+        "reconstruction_faces": 151768,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -24
+      },
+      "topology_match": false,
+      "query_ms": 2.3724771104753017,
+      "query_ms_rounds": [
+        2.358716679736972,
+        2.30591450817883,
+        2.3724771104753017,
+        2.388081233948469,
+        2.383868722245097,
+        2.3835021071135998,
+        2.3436833638697863
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "b54d520adb36216481b137af8733e12628b2782d891d5529c5d5a96a384d9ca8",
+      "seconds": 83.71714908257127,
+      "selected_step": 11900,
+      "parameters": 10521,
+      "common_mae": 0.003659710508121458,
+      "broad_mae": 0.004056971264717976,
+      "offset_sign": 0.80078125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005570359840771033,
+        0.0030352861920285856,
+        0.0032374245252366762,
+        0.0027957714744495377
+      ],
+      "coverage_p95": 0.6412923200746992,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76559,
+        "reconstruction_faces": 153138,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -10
+      },
+      "topology_match": false,
+      "query_ms": 2.3806062527000904,
+      "query_ms_rounds": [
+        2.3806062527000904,
+        2.2986541502177715,
+        2.38089170306921,
+        2.3616999853402376,
+        2.390787471085787,
+        2.3928229697048664,
+        2.34658126719296
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "d9f46a2bf4fc2aa35c9110f82769a1acb2b69967e65530903ad6c6153fe55ae5",
+      "seconds": 154.23769104201347,
+      "selected_step": 11200,
+      "parameters": 20385,
+      "common_mae": 0.003269665906786387,
+      "broad_mae": 0.003378529255550003,
+      "offset_sign": 0.8037109375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004326913162000068,
+        0.0028109325622797665,
+        0.0031344332298366417,
+        0.002806384673029072
+      ],
+      "coverage_p95": 0.6329125227804283,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76108,
+        "reconstruction_faces": 152260,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -22
+      },
+      "topology_match": false,
+      "query_ms": 4.573589563369751,
+      "query_ms_rounds": [
+        4.672039533033967,
+        4.477966669946909,
+        4.468318773433566,
+        4.568912507966161,
+        4.575056256726384,
+        4.577195830643177,
+        4.573589563369751
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "97172807fb3d6a2b81569a94075b48a1ae77e567187802aa0831f34a7ed04490",
+      "seconds": 153.40775366686285,
+      "selected_step": 11200,
+      "parameters": 20385,
+      "common_mae": 0.002778393935782539,
+      "broad_mae": 0.002791057074757866,
+      "offset_sign": 0.84375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0038238702782074085,
+        0.002371991426981246,
+        0.002565405082020966,
+        0.0023523089559205346
+      ],
+      "coverage_p95": 0.47526857889099605,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76488,
+        "reconstruction_faces": 152988,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 2,
+        "reconstruction_euler_number": -6
+      },
+      "topology_match": false,
+      "query_ms": 4.584627039730549,
+      "query_ms_rounds": [
+        4.700483335182071,
+        4.530962510034442,
+        4.494464583694935,
+        4.429950006306171,
+        4.612191673368216,
+        4.6010354068130255,
+        4.584627039730549
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "2f9dcaa4eb8d2454d60319d6da85280ae47e431173cb8f873e943a351ef38ebd",
+      "seconds": 305.7187391668558,
+      "selected_step": 11900,
+      "parameters": 40113,
+      "common_mae": 0.0030593693187669774,
+      "broad_mae": 0.0029836611716422407,
+      "offset_sign": 0.80859375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003987871326305736,
+        0.002693559232978593,
+        0.002824657974686673,
+        0.0027313887410969073
+      ],
+      "coverage_p95": 0.5044370866699223,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76681,
+        "reconstruction_faces": 153362,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "topology_match": true,
+      "query_ms": 8.916283352300525,
+      "query_ms_rounds": [
+        9.130829153582454,
+        8.73596672900021,
+        8.683989616110921,
+        8.796845842152834,
+        8.968831226229668,
+        8.9673166628927,
+        8.916283352300525
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "26d6b8e02ad70f2d7067d12fb4850d59eaebf197e6f102c3e0cee449a3323065",
+      "seconds": 304.7559712501243,
+      "selected_step": 11200,
+      "parameters": 40113,
+      "common_mae": 0.0028715686125616174,
+      "broad_mae": 0.003061811597609057,
+      "offset_sign": 0.8203125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003935861218845815,
+        0.002340532869291423,
+        0.0027915835183147664,
+        0.002418296843794465
+      ],
+      "coverage_p95": 0.31760269277336994,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76704,
+        "reconstruction_faces": 153404,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "topology_match": false,
+      "query_ms": 8.957016607746482,
+      "query_ms_rounds": [
+        9.132750006392598,
+        8.640231238678098,
+        8.63531669601798,
+        8.680618740618229,
+        8.957016607746482,
+        8.967789588496089,
+        8.972120843827724
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "f194f5efd3c7b6e1ec8d257cc76b46908d830630d3ee1a4d506c68ae89626473",
+      "seconds": 23.847215875051916,
+      "selected_step": 11800,
+      "parameters": 20296,
+      "common_mae": 0.0038297893054090454,
+      "broad_mae": 0.0035095722989169492,
+      "offset_sign": 0.75,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004599473319753855,
+        0.003719573898050832,
+        0.0033646358082695116,
+        0.003635474195561983
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76935,
+        "reconstruction_faces": 153866,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 2
+      },
+      "topology_match": false,
+      "query_ms": 1.1189833283424377,
+      "query_ms_rounds": [
+        1.1232333723455667,
+        1.1152917053550482,
+        1.1154229287058115,
+        1.1164917144924402,
+        1.1189833283424377,
+        1.1254146229475737,
+        1.1213062796741724
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "96d53982f6a17dee3b797e15344fa61449727a7aa2aceef7607ec1e123cf3246",
+      "seconds": 84.5541522493586,
+      "selected_step": 10800,
+      "parameters": 10521,
+      "common_mae": 0.003750210493204495,
+      "broad_mae": 0.00405814603277492,
+      "offset_sign": 0.7998046875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005909563266332185,
+        0.0029368903803878577,
+        0.003318047942161506,
+        0.002836340383936431
+      ],
+      "coverage_p95": 0.9820386799644492,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 75108,
+        "reconstruction_faces": 150260,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 3,
+        "reconstruction_euler_number": -22
+      },
+      "topology_match": false,
+      "query_ms": 2.3832354228943586,
+      "query_ms_rounds": [
+        2.4527208413928747,
+        2.3832354228943586,
+        2.380206249654293,
+        2.3915270809084177,
+        2.347910450771451,
+        2.3472833447158337,
+        2.3961124941706657
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "54bf394b6258b68b2da628ece7f83b857490dc18f13e54bc7307474747e7ed3b",
+      "seconds": 84.2259018337354,
+      "selected_step": 10500,
+      "parameters": 10521,
+      "common_mae": 0.003051415493218565,
+      "broad_mae": 0.003211854605090367,
+      "offset_sign": 0.853515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004377593338656283,
+        0.002665147695134429,
+        0.0027758659717829204,
+        0.002387054967300628
+      ],
+      "coverage_p95": 0.6345262792989478,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76015,
+        "reconstruction_faces": 152030,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": 0
+      },
+      "topology_match": true,
+      "query_ms": 2.3876145482063293,
+      "query_ms_rounds": [
+        2.4506999645382166,
+        2.2918417118489742,
+        2.3787645157426596,
+        2.395595842972398,
+        2.3891374934464693,
+        2.3874021135270596,
+        2.3876145482063293
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "574acfc8fdc794b39ab91ced453f3e6852ef2e8c72dcf87f381152cc496da3d6",
+      "seconds": 154.01324691716582,
+      "selected_step": 11800,
+      "parameters": 20385,
+      "common_mae": 0.003296800250050788,
+      "broad_mae": 0.0034516896244865397,
+      "offset_sign": 0.7978515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004370239432123668,
+        0.0028367259758199093,
+        0.003217967552215484,
+        0.0027622680400440913
+      ],
+      "coverage_p95": 0.7195235422481316,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76324,
+        "reconstruction_faces": 152684,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -18
+      },
+      "topology_match": false,
+      "query_ms": 4.584914585575461,
+      "query_ms_rounds": [
+        4.591170838102698,
+        4.628770845010877,
+        4.478843742981553,
+        4.410039633512497,
+        4.584914585575461,
+        4.62417914532125,
+        4.566066712141037
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "e5ad5808a07f3cd2fb427927161507afad6e7fa8acf1fd648f831bc4d8b0d27c",
+      "seconds": 160.04246495850384,
+      "selected_step": 10800,
+      "parameters": 20385,
+      "common_mae": 0.0031729002607180784,
+      "broad_mae": 0.0032892195170603628,
+      "offset_sign": 0.806640625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003934538697986767,
+        0.0029751818374587624,
+        0.003036055353441647,
+        0.0027458251539851375
+      ],
+      "coverage_p95": 0.46599634685032726,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76239,
+        "reconstruction_faces": 152546,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -34
+      },
+      "topology_match": false,
+      "query_ms": 4.580958373844624,
+      "query_ms_rounds": [
+        4.689266625791788,
+        4.460624977946281,
+        4.491272894665599,
+        4.580958373844624,
+        4.580070823431015,
+        4.599066684022546,
+        4.597595846280456
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "b8bf7e3cec3c3cdc02fbb3a45e15ce02bb2456499d84d83eda9dc08e4babeeca",
+      "seconds": 319.3446105401963,
+      "selected_step": 10500,
+      "parameters": 40113,
+      "common_mae": 0.003227575998384566,
+      "broad_mae": 0.0032085691357897766,
+      "offset_sign": 0.8251953125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004550237361993226,
+        0.002901574160291076,
+        0.002837223165519376,
+        0.002621269305734586
+      ],
+      "coverage_p95": 0.458893941960501,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76679,
+        "reconstruction_faces": 153378,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -10
+      },
+      "topology_match": false,
+      "query_ms": 8.90036248601973,
+      "query_ms_rounds": [
+        8.670989610254765,
+        8.648929139599204,
+        8.621397987008095,
+        8.92417710274458,
+        8.90568126924336,
+        8.924214588478208,
+        8.90036248601973
+      ]
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "0672ee6047a7862261406a35be24b06d47dd0938abcb8090235900197f578687",
+      "seconds": 303.17068020813167,
+      "selected_step": 11900,
+      "parameters": 40113,
+      "common_mae": 0.0031199124851640364,
+      "broad_mae": 0.0032529330642401683,
+      "offset_sign": 0.841796875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0042255894132061655,
+        0.0027232854540398255,
+        0.003031363227537831,
+        0.0024994118458723236
+      ],
+      "coverage_p95": 0.3224571820828005,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 76145,
+        "reconstruction_faces": 152310,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -10
+      },
+      "topology_match": false,
+      "query_ms": 8.930233353748918,
+      "query_ms_rounds": [
+        9.114043740555644,
+        8.62686662003398,
+        8.631010446697474,
+        8.942002104595304,
+        8.926839521154761,
+        8.930233353748918,
+        8.952141646295786
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "08c026a3dd9281e9f1089e53a99cd805c8b149818e6f8baf17bb867a97a420f0",
+      "seconds": 23.715957707725465,
+      "selected_step": 10800,
+      "parameters": 20296,
+      "common_mae": 0.003504327702979676,
+      "broad_mae": 0.004430054923696303,
+      "offset_sign": 0.77734375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005039443160882229,
+        0.0028735883279042973,
+        0.0031046268602706872,
+        0.0029996524628614907
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13684,
+        "reconstruction_faces": 27372,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 1.1220062151551247,
+      "query_ms_rounds": [
+        1.1041395366191864,
+        1.1220062151551247,
+        1.1203417088836432,
+        1.1252542026340961,
+        1.1266687419265509,
+        1.1226520873606205,
+        1.1209812480956316
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "6f58bd7dbb2e00f29175629dbb8714bd3ebebd3698cf498f6e82ab3d9877576e",
+      "seconds": 85.12337800022215,
+      "selected_step": 12000,
+      "parameters": 10521,
+      "common_mae": 0.003546787448100358,
+      "broad_mae": 0.005873202597676319,
+      "offset_sign": 0.8193359375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005513290126515358,
+        0.0028423583050334322,
+        0.0031061736360845638,
+        0.0027253277247680785
+      ],
+      "coverage_p95": 0.3762991699405897,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13848,
+        "reconstruction_faces": 27700,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.4139978922903538,
+      "query_ms_rounds": [
+        2.388097858056426,
+        2.4139978922903538,
+        2.4102562572807074,
+        2.4547624867409468,
+        2.36113746650517,
+        2.4612833745777607,
+        2.4515416473150253
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "b3ed687c6f4624aff1b829781935b61b437040159e954856e8a05fb696c37285",
+      "seconds": 84.74228574987501,
+      "selected_step": 12000,
+      "parameters": 10521,
+      "common_mae": 0.0035571214934300988,
+      "broad_mae": 0.004929085178841164,
+      "offset_sign": 0.78515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005020433988732975,
+        0.0030246084824052666,
+        0.00322273885548785,
+        0.0029607046470943033
+      ],
+      "coverage_p95": 0.38567787746869553,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13982,
+        "reconstruction_faces": 27968,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.457752078771591,
+      "query_ms_rounds": [
+        2.390216663479805,
+        2.4319604504853487,
+        2.4185791611671448,
+        2.469714591279626,
+        2.4711250327527523,
+        2.470316644757986,
+        2.457752078771591
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "93849743c6bbfe71ffe203090bccee71970317c807aaa51cdf6459695c166025",
+      "seconds": 162.35541133303195,
+      "selected_step": 11100,
+      "parameters": 20385,
+      "common_mae": 0.0032459435291940786,
+      "broad_mae": 0.004845344407839236,
+      "offset_sign": 0.802734375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004574737952026453,
+        0.0027843848730664256,
+        0.002913046042977485,
+        0.0027116052487059505
+      ],
+      "coverage_p95": 0.2790765228103361,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13940,
+        "reconstruction_faces": 27884,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.679566668346524,
+      "query_ms_rounds": [
+        4.55203540623188,
+        4.6955895610153675,
+        4.605649970471859,
+        4.613920813426375,
+        4.699233360588551,
+        4.679566668346524,
+        4.68649584800005
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "eb618113dcdc9ffc51a05b61e20ac8179490d124b26b04ccfbd802b6095cef81",
+      "seconds": 154.80689654219896,
+      "selected_step": 11800,
+      "parameters": 20385,
+      "common_mae": 0.0030816262062590416,
+      "broad_mae": 0.004983274146460714,
+      "offset_sign": 0.8125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004437110259033261,
+        0.0025505000847618753,
+        0.002840723091182329,
+        0.002498171390058701
+      ],
+      "coverage_p95": 0.23895039856718464,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13846,
+        "reconstruction_faces": 27696,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.676072904840112,
+      "query_ms_rounds": [
+        4.553127055987716,
+        4.5483270194381475,
+        4.622349981218576,
+        4.676072904840112,
+        4.755949974060059,
+        4.70493333414197,
+        4.701777081936598
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "f5e84c9990efb4d98bc49d8a8e35cf0f97e4e4c4b9e69f21b6d4621379cb5d73",
+      "seconds": 301.84025216661394,
+      "selected_step": 11700,
+      "parameters": 40113,
+      "common_mae": 0.0026139050932226515,
+      "broad_mae": 0.003964492705173739,
+      "offset_sign": 0.8583984375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0038942027820780822,
+        0.002120680097614791,
+        0.002398776263049629,
+        0.002041961230148104
+      ],
+      "coverage_p95": 0.2008446279972132,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13658,
+        "reconstruction_faces": 27320,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 9.155185427516699,
+      "query_ms_rounds": [
+        8.896085387095809,
+        8.908310392871499,
+        8.982647862285376,
+        9.155185427516699,
+        9.164272900670767,
+        9.165272954851389,
+        9.1689458116889
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "988f1f8cbb8aeb951b28a3158627cb77904ddd704dcec94b5988c5032a691f66",
+      "seconds": 302.2737847082317,
+      "selected_step": 10200,
+      "parameters": 40113,
+      "common_mae": 0.0026403658926575646,
+      "broad_mae": 0.004277619881316697,
+      "offset_sign": 0.8603515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0036801606223946237,
+        0.002268938100636664,
+        0.0025547478796247303,
+        0.0020576169679742407
+      ],
+      "coverage_p95": 0.1739295921301587,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13892,
+        "reconstruction_faces": 27788,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 9.14782709442079,
+      "query_ms_rounds": [
+        8.906172960996628,
+        8.906410448253155,
+        9.022870846092701,
+        9.178827097639441,
+        9.14782709442079,
+        9.148191660642624,
+        9.160566655918956
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "30992fc18fcd01d5dd3adbfe533985e7213f07deabf7c1dd63bf6ede6321c78f",
+      "seconds": 23.234975792467594,
+      "selected_step": 11500,
+      "parameters": 20296,
+      "common_mae": 0.003009991280338825,
+      "broad_mae": 0.0037577310397042263,
+      "offset_sign": 0.79296875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0032437879853262075,
+        0.0030462651521667716,
+        0.0028154033112953725,
+        0.002934508672566949
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13924,
+        "reconstruction_faces": 27852,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 1.1225645896047354,
+      "query_ms_rounds": [
+        1.1107353959232569,
+        1.1131645645946264,
+        1.1145208030939102,
+        1.1238458566367626,
+        1.1225645896047354,
+        1.1240854393690825,
+        1.127918716520071
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "5776871e8b0366427784ec041e30f1e569631a2b87e90e3697d9696f5f6d353e",
+      "seconds": 84.19556258432567,
+      "selected_step": 11800,
+      "parameters": 10521,
+      "common_mae": 0.003687237668370563,
+      "broad_mae": 0.005258072017366389,
+      "offset_sign": 0.78515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005299427661924483,
+        0.0031929197804489995,
+        0.003192826119275183,
+        0.0030637771118335877
+      ],
+      "coverage_p95": 0.44882698241541485,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13964,
+        "reconstruction_faces": 27932,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.414810424670577,
+      "query_ms_rounds": [
+        2.380306227132678,
+        2.3845874704420567,
+        2.414810424670577,
+        2.4625479243695736,
+        2.459885459393263,
+        2.499687485396862,
+        2.3629479110240936
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "dbf0debc7cd8d4430646b59492d01d1a9cebdd03b5b11e2fde6cc354526b593e",
+      "seconds": 84.04369408264756,
+      "selected_step": 12000,
+      "parameters": 10521,
+      "common_mae": 0.003101258383069433,
+      "broad_mae": 0.00464699885287112,
+      "offset_sign": 0.80859375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004408682893966898,
+        0.002660723858012748,
+        0.0028299847650080645,
+        0.0025056420152900216
+      ],
+      "coverage_p95": 0.36750533569659677,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 14064,
+        "reconstruction_faces": 28132,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.3903770837932825,
+      "query_ms_rounds": [
+        2.3856666404753923,
+        2.3903770837932825,
+        2.359031280502677,
+        2.456872910261154,
+        2.475583367049694,
+        2.4653541389852762,
+        2.3724896367639303
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "8ce99b81ca4514a43e70f07653bbf93de4fbf2532cc0ce55d7ea5411e03273fe",
+      "seconds": 153.66500883270055,
+      "selected_step": 11100,
+      "parameters": 20385,
+      "common_mae": 0.0030090307775319236,
+      "broad_mae": 0.004565661048446246,
+      "offset_sign": 0.818359375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004408013522237297,
+        0.002559337205886525,
+        0.002708697724884801,
+        0.002360074657119071
+      ],
+      "coverage_p95": 0.39531995876612536,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13866,
+        "reconstruction_faces": 27736,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.681118717417121,
+      "query_ms_rounds": [
+        4.544183285906911,
+        4.547364544123411,
+        4.614989599213004,
+        4.697158373892307,
+        4.709558328613639,
+        4.6923375222831964,
+        4.681118717417121
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "84d452a70612a01f7fb875ceca45ae4d553071d1591defeefe53eed1c41a271d",
+      "seconds": 154.23853779118508,
+      "selected_step": 11700,
+      "parameters": 20385,
+      "common_mae": 0.0030284460443331385,
+      "broad_mae": 0.0044787306293384566,
+      "offset_sign": 0.8291015625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.00445210082617109,
+        0.0024968480746019317,
+        0.002740707298286682,
+        0.0024241279782728498
+      ],
+      "coverage_p95": 0.23860923366911285,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13828,
+        "reconstruction_faces": 27660,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.690047958865762,
+      "query_ms_rounds": [
+        4.545652121305466,
+        4.549337504431605,
+        4.612960480153561,
+        4.755283333361149,
+        4.723062505945563,
+        4.690627101808786,
+        4.690047958865762
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "161fb0a2f2bbe286357e3266cbbcd053f8f5319bdec806c66a3ca3d300d86cb8",
+      "seconds": 304.7609467925504,
+      "selected_step": 11100,
+      "parameters": 40113,
+      "common_mae": 0.0028970100298270907,
+      "broad_mae": 0.004156663571676433,
+      "offset_sign": 0.8193359375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003775658152704864,
+        0.0026442638670354235,
+        0.002700295651940521,
+        0.0024678224476275545
+      ],
+      "coverage_p95": 0.33495971715257866,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13742,
+        "reconstruction_faces": 27488,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 8.986283326521516,
+      "query_ms_rounds": [
+        8.924393774941564,
+        8.905218727886677,
+        8.981585409492254,
+        8.986283326521516,
+        9.156066691502929,
+        9.149281214922667,
+        9.119531232863665
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "3ea80ff543b2535818bc6032768cfc489a56fb6799d5fe3525961d05225456b9",
+      "seconds": 305.41608362458646,
+      "selected_step": 11600,
+      "parameters": 40113,
+      "common_mae": 0.002728780939765224,
+      "broad_mae": 0.004291422919857069,
+      "offset_sign": 0.865234375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003939778796421933,
+        0.0022648707322887596,
+        0.002569367530348532,
+        0.0021411067000016715
+      ],
+      "coverage_p95": 0.1749822364377583,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13756,
+        "reconstruction_faces": 27516,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 9.025881253182888,
+      "query_ms_rounds": [
+        8.907422935590148,
+        9.025881253182888,
+        9.006281243637204,
+        9.010768728330731,
+        9.137200005352497,
+        9.140454232692719,
+        9.147656243294477
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "bb8eb281709579efeb851ab64974ca43abc4477505128842a4577704793de60e",
+      "seconds": 23.23563679214567,
+      "selected_step": 11100,
+      "parameters": 20296,
+      "common_mae": 0.0035543515986294627,
+      "broad_mae": 0.004441084950378538,
+      "offset_sign": 0.7861328125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0050569467967704895,
+        0.0031929076433878656,
+        0.002989288799856271,
+        0.0029782631545032245
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13850,
+        "reconstruction_faces": 27708,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": false,
+      "query_ms": 1.1229020543396473,
+      "query_ms_rounds": [
+        1.102624973282218,
+        1.1112249922007322,
+        1.1243791785091162,
+        1.1229020543396473,
+        1.127364533022046,
+        1.120639592409134,
+        1.1234687641263008
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "36327da2c8c8807b64d001bb5550740b1498e957b80df749bf4fdf8e1e6d0eb6",
+      "seconds": 87.81139000039548,
+      "selected_step": 11400,
+      "parameters": 10521,
+      "common_mae": 0.0037092995540355667,
+      "broad_mae": 0.005922490257446511,
+      "offset_sign": 0.7919921875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005746733804841142,
+        0.002980463858083038,
+        0.003239203193711959,
+        0.0028707973595061276
+      ],
+      "coverage_p95": 0.5935409226839216,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 14092,
+        "reconstruction_faces": 28188,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.424908382818103,
+      "query_ms_rounds": [
+        2.3716249968856573,
+        2.424908382818103,
+        2.4733999744057655,
+        2.4578750133514404,
+        2.363347914069891,
+        2.365422947332263,
+        2.451529214158654
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "8f32a52cfd9083b61b8648aa1b7bf9657b89b0c04848ea31676986de35991130",
+      "seconds": 87.47995745763183,
+      "selected_step": 12000,
+      "parameters": 10521,
+      "common_mae": 0.0032790843740516384,
+      "broad_mae": 0.004627453760998157,
+      "offset_sign": 0.7978515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004688427872082457,
+        0.0027761306671005848,
+        0.002917225875535112,
+        0.0027345530814884
+      ],
+      "coverage_p95": 0.37006151305744955,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13994,
+        "reconstruction_faces": 27992,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 2.461693761870265,
+      "query_ms_rounds": [
+        2.3879332933574915,
+        2.390352077782154,
+        2.421891689300537,
+        2.4695395957678556,
+        2.4632041808217764,
+        2.4902937468141317,
+        2.461693761870265
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "f145e12c9f45a49002692d08781b24c8203fc664a09fcc75ca35788f517107d2",
+      "seconds": 152.8087362498045,
+      "selected_step": 11000,
+      "parameters": 20385,
+      "common_mae": 0.0034132015995109455,
+      "broad_mae": 0.004795141142240111,
+      "offset_sign": 0.7880859375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.00490246860945831,
+        0.002844604040506571,
+        0.003150315935371295,
+        0.0027554178127076057
+      ],
+      "coverage_p95": 0.31092176420807793,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13934,
+        "reconstruction_faces": 27872,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.6805791556835175,
+      "query_ms_rounds": [
+        4.555864632129669,
+        4.552777111530304,
+        4.623272875323892,
+        4.751706263050437,
+        4.701183317229152,
+        4.699235409498215,
+        4.6805791556835175
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "da918b655820b9f8dfc88ba0ad1893cd2be7490ae1bbbe8ff73b8485a0dd53c5",
+      "seconds": 153.94396587461233,
+      "selected_step": 11200,
+      "parameters": 20385,
+      "common_mae": 0.0028865163770064595,
+      "broad_mae": 0.004266739079322179,
+      "offset_sign": 0.8251953125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003951340134875636,
+        0.002463990561951679,
+        0.00267469388914654,
+        0.002456040922051983
+      ],
+      "coverage_p95": 0.2401703366037693,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13956,
+        "reconstruction_faces": 27916,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 4.686664557084441,
+      "query_ms_rounds": [
+        4.5621042139828205,
+        4.549918789416552,
+        4.623860400170088,
+        4.686664557084441,
+        4.70552914775908,
+        4.69436040148139,
+        4.687812505289912
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "368c744868b76356ed2eaa1ffd17bc21de37f8df8f1e2ca3d8cd99b14f7c428b",
+      "seconds": 305.02113608270884,
+      "selected_step": 11100,
+      "parameters": 40113,
+      "common_mae": 0.002667300608706208,
+      "broad_mae": 0.004377734567524327,
+      "offset_sign": 0.8603515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003909790639596622,
+        0.002241420470655786,
+        0.002380038642069482,
+        0.0021379526825029416
+      ],
+      "coverage_p95": 0.22887478758311305,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13852,
+        "reconstruction_faces": 27708,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 9.133566729724407,
+      "query_ms_rounds": [
+        8.920816658064723,
+        8.987141633406281,
+        8.985808352008462,
+        9.163210401311517,
+        9.148027142509818,
+        9.144537476822734,
+        9.133566729724407
+      ]
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "d73f6746f57cb99560893b8bdf7e6bd7ce839f1a21d97ebc3a33a38a9365d8ed",
+      "seconds": 304.50516204256564,
+      "selected_step": 11200,
+      "parameters": 40113,
+      "common_mae": 0.0027410119432062785,
+      "broad_mae": 0.0043503644491978966,
+      "offset_sign": 0.8583984375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003729669181979034,
+        0.002446790560844736,
+        0.0025681835347514115,
+        0.0022194044952499326
+      ],
+      "coverage_p95": 0.17807681124137148,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 13780,
+        "reconstruction_faces": 27564,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": true,
+      "query_ms": 9.143806248903275,
+      "query_ms_rounds": [
+        8.893829165026546,
+        8.994156215339899,
+        8.9875103905797,
+        9.16541456244886,
+        9.14872083812952,
+        9.143806248903275,
+        9.154935413971543
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "f88f8699ec13d6bd0f5f27a9d6f40616810c0b9d3bb714c3c621b831820269f0",
+      "seconds": 23.795123333111405,
+      "selected_step": 11000,
+      "parameters": 20296,
+      "common_mae": 0.0033620096962287613,
+      "broad_mae": 0.003967801923821845,
+      "offset_sign": 0.7724609375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004427254822616078,
+        0.002972830906730367,
+        0.003005916977099732,
+        0.0030420360784688683
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16892,
+        "reconstruction_faces": 33792,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 1.1728104203939438,
+      "query_ms_rounds": [
+        1.1512937489897013,
+        1.126002101227641,
+        1.1728104203939438,
+        1.1735999956727028,
+        1.1901937890797853,
+        1.186508359387517,
+        1.1405937373638153
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "2e9f5ba197c6f16853c5f46adce0650b0ffa7318cc51d063a96c09bf2845b737",
+      "seconds": 83.79843545891345,
+      "selected_step": 11900,
+      "parameters": 10521,
+      "common_mae": 0.003841119174163375,
+      "broad_mae": 0.006368455457105959,
+      "offset_sign": 0.748046875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004497592901401504,
+        0.003540464489122458,
+        0.0037782782010300497,
+        0.0035481411050994893
+      ],
+      "coverage_p95": 0.4577541036695833,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17182,
+        "reconstruction_faces": 34372,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 2.543087489902973,
+      "query_ms_rounds": [
+        2.649041684344411,
+        2.4687541648745537,
+        2.465906273573637,
+        2.7305833529680967,
+        2.45860000140965,
+        2.745456248521805,
+        2.543087489902973
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "b4c9dc021759a202d039c4d83d810754d38c11d86f8fe17932f6f4a0c882c689",
+      "seconds": 83.3206810420379,
+      "selected_step": 11500,
+      "parameters": 10521,
+      "common_mae": 0.003446977159309271,
+      "broad_mae": 0.0050632838855309,
+      "offset_sign": 0.8212890625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.005113520564435703,
+        0.0028789260067499656,
+        0.002899230960811794,
+        0.0028962311052396217
+      ],
+      "coverage_p95": 0.38875909636737693,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17306,
+        "reconstruction_faces": 34620,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 2.5942062493413687,
+      "query_ms_rounds": [
+        2.5942062493413687,
+        2.4736187420785427,
+        2.4716437328606844,
+        2.7354666497558355,
+        2.7502292301505804,
+        2.7444417122751474,
+        2.5387270376086235
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "57e3f2b7dac7bc444d997c9b43435abb8d40d45b5fc41468378d84d0d28f5f11",
+      "seconds": 154.01039258390665,
+      "selected_step": 11900,
+      "parameters": 20385,
+      "common_mae": 0.0030376439492625015,
+      "broad_mae": 0.004794402026806033,
+      "offset_sign": 0.798828125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004047564541252768,
+        0.002776747827151732,
+        0.002556172819413449,
+        0.0027700906092320565
+      ],
+      "coverage_p95": 0.35733089069309076,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17432,
+        "reconstruction_faces": 34872,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 4.884545877575874,
+      "query_ms_rounds": [
+        4.956247936934233,
+        4.713643714785576,
+        4.7140187583863735,
+        5.231735436245799,
+        5.252166651189327,
+        4.884545877575874,
+        4.833227070048451
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "003ab88acb1408a25c019a9531a5822b239f6b76353d14f4f3fbc82f88ae7777",
+      "seconds": 155.9079524995759,
+      "selected_step": 12000,
+      "parameters": 20385,
+      "common_mae": 0.0026316451641444152,
+      "broad_mae": 0.003945236507346905,
+      "offset_sign": 0.8583984375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003749526092207134,
+        0.0022654492949060467,
+        0.002296750961428229,
+        0.0022148543080362515
+      ],
+      "coverage_p95": 0.2791641348439947,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17208,
+        "reconstruction_faces": 34424,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 4.952437477186322,
+      "query_ms_rounds": [
+        4.952437477186322,
+        4.7094750218093395,
+        4.711912479251623,
+        5.150343757122755,
+        5.277645820751786,
+        5.242708325386047,
+        4.8741749953478575
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "d358ac2cea180fec82585878d103bd4ba3e7b80ffe0c3522679a32d60e63a808",
+      "seconds": 305.36490516737103,
+      "selected_step": 11700,
+      "parameters": 40113,
+      "common_mae": 0.002459113929235958,
+      "broad_mae": 0.004371820568265683,
+      "offset_sign": 0.875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003404273280096959,
+        0.0020776591373307396,
+        0.0022627349550436993,
+        0.002091788344472434
+      ],
+      "coverage_p95": 0.26424244823662635,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16488,
+        "reconstruction_faces": 32984,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 9.648535447195172,
+      "query_ms_rounds": [
+        9.648535447195172,
+        9.207420842722058,
+        9.18367081321776,
+        10.19075415097177,
+        10.210974980145693,
+        10.198458330705762,
+        9.44008962251246
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "bfddc8b46758b762468f6369c1f591aa2e8256630752a7fda666a68c30dc2722",
+      "seconds": 317.2945177499205,
+      "selected_step": 12000,
+      "parameters": 40113,
+      "common_mae": 0.0024090540720557926,
+      "broad_mae": 0.0040984868210296455,
+      "offset_sign": 0.888671875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0033117482244904295,
+        0.002116941283855839,
+        0.0021551908600490055,
+        0.0020523359198278968
+      ],
+      "coverage_p95": 0.20025425099692318,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16886,
+        "reconstruction_faces": 33780,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 9.873564541339874,
+      "query_ms_rounds": [
+        9.590800013393164,
+        9.201172925531864,
+        9.873564541339874,
+        10.192672908306122,
+        10.194720793515444,
+        10.131831280887127,
+        9.419593727216125
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "0cb6a81f583409637d23a05da91a7e4b5cc3652806309b1affaf4d4665241847",
+      "seconds": 24.038619082421064,
+      "selected_step": 11900,
+      "parameters": 20296,
+      "common_mae": 0.00273221886637761,
+      "broad_mae": 0.003237511457718334,
+      "offset_sign": 0.84375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0037612607858079627,
+        0.002343890113965935,
+        0.0023482529617357972,
+        0.002475471604000745
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16968,
+        "reconstruction_faces": 33944,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 1.1482791975140572,
+      "query_ms_rounds": [
+        1.1482791975140572,
+        1.1253083124756813,
+        1.1267937254160643,
+        1.1814645491540432,
+        1.1850896291434765,
+        1.1791812255978584,
+        1.1384604033082724
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "d294ef3faae7d9410175a6fccdae0a84b58c975e5894bd7bcb91371c110e5ead",
+      "seconds": 92.03242537472397,
+      "selected_step": 11300,
+      "parameters": 10521,
+      "common_mae": 0.0037809500623595324,
+      "broad_mae": 0.005877660256632389,
+      "offset_sign": 0.7763671875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004743540644767563,
+        0.0035101569070118133,
+        0.0034401494693139245,
+        0.0034299532283448286
+      ],
+      "coverage_p95": 0.6377873806259173,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17092,
+        "reconstruction_faces": 34188,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -2
+      },
+      "topology_match": false,
+      "query_ms": 2.472941717132926,
+      "query_ms_rounds": [
+        2.409347891807556,
+        2.472941717132926,
+        2.47248956002295,
+        2.7490978594869375,
+        2.7491312474012375,
+        2.746389526873827,
+        2.3863541427999735
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "2c11d714506ce7d679f77b382c8dfa699f2282c40d37697c8ea7dde797301efe",
+      "seconds": 90.61411641631275,
+      "selected_step": 11800,
+      "parameters": 10521,
+      "common_mae": 0.003236410454304374,
+      "broad_mae": 0.004692518232446652,
+      "offset_sign": 0.8017578125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004022189044320612,
+        0.002948903757536675,
+        0.002994808246935987,
+        0.0029797407684242216
+      ],
+      "coverage_p95": 0.3946814822044815,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17004,
+        "reconstruction_faces": 34016,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 2.5489812716841698,
+      "query_ms_rounds": [
+        2.5904625188559294,
+        2.4717354215681553,
+        2.447068737819791,
+        2.728637494146824,
+        2.745997905731201,
+        2.5489812716841698,
+        2.3855687584728003
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "dd53c825a46c4166adb021fa7c58c2619208e1906e4bdab0ee6621252b1c0abd",
+      "seconds": 161.12941324990243,
+      "selected_step": 12000,
+      "parameters": 20385,
+      "common_mae": 0.002964018805908318,
+      "broad_mae": 0.004735386339327796,
+      "offset_sign": 0.841796875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004078889027567811,
+        0.002603435017090122,
+        0.0026188414714483077,
+        0.002554909707527031
+      ],
+      "coverage_p95": 0.3310926182800823,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17204,
+        "reconstruction_faces": 34416,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 4.954027058556676,
+      "query_ms_rounds": [
+        4.954027058556676,
+        4.914264613762498,
+        4.708652012050152,
+        5.2235666662454605,
+        5.2520104218274355,
+        5.240989616140723,
+        4.8428603913635015
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "f5afec2418382de2aed6305e5178ee5ad612e223c003e26f3eb9ee6a4938a549",
+      "seconds": 160.92298766691238,
+      "selected_step": 11400,
+      "parameters": 20385,
+      "common_mae": 0.0026757037273061127,
+      "broad_mae": 0.004149981951054649,
+      "offset_sign": 0.85546875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0035642176499948164,
+        0.0024675463163713884,
+        0.0023199332698145003,
+        0.0023511176730437455
+      ],
+      "coverage_p95": 0.27191229518435983,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16966,
+        "reconstruction_faces": 33940,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 4.957577120512724,
+      "query_ms_rounds": [
+        4.957577120512724,
+        4.73948335275054,
+        4.710756242275238,
+        5.2223521284759045,
+        5.254954192787409,
+        5.244802124798298,
+        4.8538437113165855
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "d90f152c8961b9270327b44bbd9351666dfb0a2e215b03e91b027217f11febd8",
+      "seconds": 303.8433597916737,
+      "selected_step": 10400,
+      "parameters": 40113,
+      "common_mae": 0.0025208435446621644,
+      "broad_mae": 0.004404905622396704,
+      "offset_sign": 0.8623046875,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003577237596203986,
+        0.002164736356479041,
+        0.002203011586471293,
+        0.0021383886394943374
+      ],
+      "coverage_p95": 0.2691812330905595,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16856,
+        "reconstruction_faces": 33720,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 9.456972870975733,
+      "query_ms_rounds": [
+        9.661318734288216,
+        9.378627128899097,
+        9.242110466584563,
+        10.077364603057504,
+        10.189997870475054,
+        9.456972870975733,
+        9.369025006890297
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "745a447a99acc704227e2e4837d01b602f1548baa1b55650e282507d4a06d81e",
+      "seconds": 304.84245216753334,
+      "selected_step": 11900,
+      "parameters": 40113,
+      "common_mae": 0.0024056055563227083,
+      "broad_mae": 0.004066073174345597,
+      "offset_sign": 0.8828125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003435141063306446,
+        0.002059794323134939,
+        0.002099187823982218,
+        0.0020282990148672297
+      ],
+      "coverage_p95": 0.20123215496365668,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17016,
+        "reconstruction_faces": 34040,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 9.620091645047069,
+      "query_ms_rounds": [
+        9.620091645047069,
+        9.191177086904645,
+        9.202310489490628,
+        10.057014599442482,
+        10.125397890806198,
+        10.125368740409613,
+        9.438564581796527
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "sha256": "2b5313064e60fa586804757a3869259946231c78390068265b4d628dcb503ce9",
+      "seconds": 23.165327874943614,
+      "selected_step": 10800,
+      "parameters": 20296,
+      "common_mae": 0.0028231523623745494,
+      "broad_mae": 0.003650513759311913,
+      "offset_sign": 0.8134765625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0034679386991172123,
+        0.0025263661866196385,
+        0.0026384351648640614,
+        0.0026598693988972855
+      ],
+      "coverage_p95": null,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16396,
+        "reconstruction_faces": 32800,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 1.1789604555815458,
+      "query_ms_rounds": [
+        1.1526166461408138,
+        1.1552666313946247,
+        1.1789604555815458,
+        1.189156249165535,
+        1.188377058133483,
+        1.1897333431988955,
+        1.1440937407314777
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "sha256": "fe159443524097f4b2b7e1345ae52b09e7dffbf824f2f274395842e340755095",
+      "seconds": 83.88706770911813,
+      "selected_step": 10800,
+      "parameters": 10521,
+      "common_mae": 0.003210584697468634,
+      "broad_mae": 0.004765766189419374,
+      "offset_sign": 0.814453125,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0044005989728646,
+        0.00284250803257749,
+        0.0028397078333053383,
+        0.0027595239511271075
+      ],
+      "coverage_p95": 0.541164755274881,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17326,
+        "reconstruction_faces": 34660,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 2.5580833666026592,
+      "query_ms_rounds": [
+        2.5934437289834023,
+        2.462956216186285,
+        2.7223520446568727,
+        2.7461854275316,
+        2.446170849725604,
+        2.444404223933816,
+        2.5580833666026592
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "sha256": "531430e8b0e20acc2e35caa8354648265239582f3bcfc61569d7bd9f2146044f",
+      "seconds": 83.68315295875072,
+      "selected_step": 12000,
+      "parameters": 10521,
+      "common_mae": 0.0030215567633299703,
+      "broad_mae": 0.004616908554930355,
+      "offset_sign": 0.8505859375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004411869460994922,
+        0.00250827927347555,
+        0.002656597098321223,
+        0.002509481220528187
+      ],
+      "coverage_p95": 0.394464799118517,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 17016,
+        "reconstruction_faces": 34040,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 2.726347930729389,
+      "query_ms_rounds": [
+        2.5952895637601614,
+        2.469193749129772,
+        2.726347930729389,
+        2.7428812347352505,
+        2.747477125376463,
+        2.782556228339672,
+        2.533731237053871
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "sha256": "8cd561ee4c88030a73e58da114b53cf0a8025e295bf3bf3da01d587781a0958b",
+      "seconds": 153.49514679145068,
+      "selected_step": 10500,
+      "parameters": 20385,
+      "common_mae": 0.002818638413565923,
+      "broad_mae": 0.004934499564755335,
+      "offset_sign": 0.8359375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0037698110382677896,
+        0.002474358839933549,
+        0.0026203335276904216,
+        0.002410050248371931
+      ],
+      "coverage_p95": 0.38028234707051906,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16680,
+        "reconstruction_faces": 33368,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 4.949587490409613,
+      "query_ms_rounds": [
+        4.949587490409613,
+        4.711502091959119,
+        4.708560416474938,
+        5.217185476794839,
+        5.247999960556626,
+        5.238522961735725,
+        4.81892297975719
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "sha256": "99c034dc3d2dfc3403ffeacb5cc46610a4c0532c4dcbf243b36bc17dff56e974",
+      "seconds": 152.61650449968874,
+      "selected_step": 11100,
+      "parameters": 20385,
+      "common_mae": 0.002674863430618589,
+      "broad_mae": 0.004484566729147765,
+      "offset_sign": 0.8525390625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.0035047690988392333,
+        0.002402449635357934,
+        0.0025085097398165335,
+        0.002283725248460655
+      ],
+      "coverage_p95": 0.27369273847142545,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16958,
+        "reconstruction_faces": 33924,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 5.165022984147072,
+      "query_ms_rounds": [
+        4.978981241583824,
+        4.721412481740117,
+        5.2495521027594805,
+        5.165022984147072,
+        5.24613126181066,
+        5.231766635552049,
+        4.875412490218878
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "sha256": "dded7fd7460118dcc061a950adf03cb0824f4f522a3ff0a1613f035e45f43561",
+      "seconds": 291.0008958755061,
+      "selected_step": 10500,
+      "parameters": 40113,
+      "common_mae": 0.002675188910023975,
+      "broad_mae": 0.004538434209307773,
+      "offset_sign": 0.8603515625,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.004117976278322999,
+        0.0021335754369257443,
+        0.0022653869536501947,
+        0.0021838169711969613
+      ],
+      "coverage_p95": 0.28282837762648316,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16702,
+        "reconstruction_faces": 33412,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 9.594718739390373,
+      "query_ms_rounds": [
+        9.594718739390373,
+        9.161112504079938,
+        9.157177014276385,
+        10.278916638344526,
+        10.188499977812171,
+        10.01620413735509,
+        9.44855622947216
+      ]
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "sha256": "286fe1b03db2a0f915af857bd2028e514403919e29ecb565a7d9c049f7963a05",
+      "seconds": 278.0669299159199,
+      "selected_step": 12000,
+      "parameters": 40113,
+      "common_mae": 0.0025771522473790123,
+      "broad_mae": 0.00435620423796923,
+      "offset_sign": 0.8662109375,
+      "offset_inside": 512,
+      "offset_outside": 512,
+      "common_group_mae": [
+        0.003531802000765083,
+        0.0021838675526670015,
+        0.0023877080065559664,
+        0.0022052314295279984
+      ],
+      "coverage_p95": 0.20047669990809636,
+      "geometry": {
+        "grid_resolution": 128,
+        "grid_domain": [
+          -1,
+          1
+        ],
+        "negative_grid_boundary_fraction": 0.0,
+        "reconstruction_status": "extracted",
+        "reconstruction_vertices": 16688,
+        "reconstruction_faces": 33384,
+        "reconstruction_watertight": true,
+        "reconstruction_components": 1,
+        "reconstruction_euler_number": -4
+      },
+      "topology_match": true,
+      "query_ms": 10.064512491226196,
+      "query_ms_rounds": [
+        9.787920862436295,
+        9.183797892183065,
+        10.064512491226196,
+        10.130320861935616,
+        10.190641647204757,
+        10.180833330377936,
+        9.443260449916124
+      ]
+    }
+  ]
+}

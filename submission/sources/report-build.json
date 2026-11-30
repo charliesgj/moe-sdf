@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "SUBMISSION_REPORT.md": "39d0caf56ce525af3299d8a41015a4306ed436f7283b9b0775063bb10ab9d593",
+    "submission/render_report.py": "37a595b72e06724fe6f8908d17a3ccbf14541353c574ac97f8bcc40af35311bb",
+    "submission/sources/template.tex": "9c10dc52fbd7dcd7c7615a4b7ecc8883c0baf7cfaaf3f59ef576ff2ec671d171",
+    "submission/sources/report.tex": "6e13b6fa1d7286fdfab86761919d940d8cd3bc0ac3f7552827e7fdae56503595",
+    "runs/anchors-step10/reconstruction-pair.png": "660ac43a1b3dbedf429ddee25b566c8808e34782259a66157d37b4d61393b4f4",
+    "runs/anchors-step10/anchor-pairs.png": "a536753266094480069083277d8b272f67cd6a9d74bd89c1d64cb16c18d5154d",
+    "runs/shapenet-comparison/paired-errors.png": "7f7cd1d871219a758eebfe911335c5cf9a4947ccfa482af6ad511900850491ef",
+    "runs/object-replication/cohort-gains.png": "3d0b751bdece83e7737c4acbd1808cd4411f4582ef07a68d5daf6905d5fad46f",
+    "runs/distance-fit-comparison/paired-errors.png": "320ce8a2e1ec50b3d0349fbc2f33ba7d13a8b0abb5e88b47e8d1fcc01b8d467c",
+    "runs/shapenet-kernel-comparison/quality-by-object.png": "9c41f6d2f89d96169ee68183a65df0210aa97c4124ebd4fc88d81b28259ccc7d",
+    "runs/expert-budget/tradeoffs.png": "de901e82d40cc57d9dba440eb9a6ee7db2e2553ae16df611543de27f5ff3c8a5"
+  },
+  "pdf_sha256": "fd3cf84dd6639da16a06aaad7cc3960f245197bc94432baf00acb62dda523ce6"
+}

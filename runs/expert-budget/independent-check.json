@@ -1,0 +1,1461 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "digests": {
+    "plan": "344ed832379e612b991ad8d5303a64e7eb5ad925f204f2990587aa288fad7a45",
+    "selection": "20f735845d9645cc8d7641e8692cebbe0b1469d228d07142350727fcd85b26c1",
+    "measurements": "9df7dc9d33539d5d93002661f725c8aaaa2438805d9f18fbcdfeb074dd84c3ac",
+    "summary": "e53e243e91d0bace6a89cb8269bd7f2b7e9e807ac79558bdb999422efab2fca5"
+  },
+  "weights": 63,
+  "unique_labeled_queries": 24576,
+  "prediction_queries": 516096,
+  "scope": "Float64 NumPy fields, independently sampled queries and surface probes, exhaustive triangle magnitudes, solid-angle signs, equal-object means and matched FPS comparisons. Timing medians and topology indicators are recomputed from the stored rounds and reconstruction diagnostics.",
+  "environment": {
+    "python": "3.12.6",
+    "platform": "macOS-15.7.4-arm64-arm-64bit",
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "trimesh": "5.2.0"
+  },
+  "maximum_replay_discrepancies": {
+    "common_mae": 6.712572197305894e-09,
+    "broad_mae": 1.2895784270300359e-08,
+    "offset_sign": 0,
+    "common_group_mae": 8.082507729073596e-09,
+    "coverage_p95": 5.551115123125783e-17
+  },
+  "objects": {
+    "40311": {
+      "common": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 1,
+          "max_absolute_change": 1.3933977411444143e-06,
+          "mean_absolute_change": 1.8109561677072332e-09,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 1.8109561677072332e-09
+      },
+      "broad": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 0,
+          "max_absolute_change": 4.658047260712103e-08,
+          "mean_absolute_change": 6.797217834480544e-10,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 6.797217834480544e-10
+      }
+    },
+    "1536353": {
+      "common": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 8,
+          "max_absolute_change": 1.3691361975598504e-05,
+          "mean_absolute_change": 1.2072143800025878e-08,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 1.2072143800025878e-08
+      },
+      "broad": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 2,
+          "max_absolute_change": 2.5855957932579806e-06,
+          "mean_absolute_change": 3.0967717593636423e-09,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 3.0967717593636423e-09
+      }
+    },
+    "472082": {
+      "common": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 5,
+          "max_absolute_change": 8.918209582105724e-06,
+          "mean_absolute_change": 8.664504289044378e-09,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 8.664504289044378e-09
+      },
+      "broad": {
+        "count": 4096,
+        "exhaustive": {
+          "queries": 4096,
+          "outside_original_tolerance": 0,
+          "max_absolute_change": 8.115080747856697e-07,
+          "mean_absolute_change": 1.6247556740116606e-09,
+          "outside_library_tie_rule": 0
+        },
+        "winding_threshold": 0.5,
+        "winding_sign_changes": 0,
+        "zero_primary_labels": 0,
+        "mean_absolute_signed_label_change": 1.6247556740116606e-09
+      }
+    }
+  },
+  "arms": {
+    "MLP": {
+      "common_mae": 0.003368992253912371,
+      "broad_mae": 0.0037520279828862062,
+      "offset_sign": 0.7837456597222223,
+      "query_ms": 1.1358453736950953,
+      "exact_common": 0.003368992361615157,
+      "exact_broad": 0.003752027854435666
+    },
+    "Random K=8": {
+      "common_mae": 0.0036231027784321555,
+      "broad_mae": 0.005062166128224515,
+      "offset_sign": 0.794921875,
+      "query_ms": 2.440641215071082,
+      "exact_common": 0.0036231043562508004,
+      "exact_broad": 0.005062165732361267,
+      "coverage_p95": 0.617202546466475
+    },
+    "Random K=16": {
+      "common_mae": 0.0031718226305357863,
+      "broad_mae": 0.004343591464321855,
+      "offset_sign": 0.8125,
+      "query_ms": 4.723453231983714,
+      "exact_common": 0.00317182376611482,
+      "exact_broad": 0.004343591566418046,
+      "coverage_p95": 0.4546481450660544
+    },
+    "Random K=32": {
+      "common_mae": 0.0027739182642438683,
+      "broad_mae": 0.0038749820033605145,
+      "offset_sign": 0.8478732638888888,
+      "query_ms": 9.195125930839117,
+      "exact_common": 0.002773920111965871,
+      "exact_broad": 0.003874981892322277,
+      "coverage_p95": 0.329325551976519
+    },
+    "FPS K=8": {
+      "common_mae": 0.003283320101859674,
+      "broad_mae": 0.004364208159048114,
+      "offset_sign": 0.8122829861111112,
+      "query_ms": 2.483199769631028,
+      "exact_common": 0.003283320093352648,
+      "exact_broad": 0.004364207886665882,
+      "coverage_p95": 0.4659281696638633
+    },
+    "FPS K=16": {
+      "common_mae": 0.0028789893636010397,
+      "broad_mae": 0.0039669206878894005,
+      "offset_sign": 0.8349609375,
+      "query_ms": 4.763254409448969,
+      "exact_common": 0.0028789905731039464,
+      "exact_broad": 0.003966920259141866,
+      "coverage_p95": 0.327683213686272
+    },
+    "FPS K=32": {
+      "common_mae": 0.0027119005405032283,
+      "broad_mae": 0.003869136106704358,
+      "offset_sign": 0.8603515625,
+      "query_ms": 9.298208092028895,
+      "exact_common": 0.00271190025301226,
+      "exact_broad": 0.0038691357187417203,
+      "coverage_p95": 0.23067958523700804
+    }
+  },
+  "fps_wins": {
+    "8": {
+      "common_mae": 7,
+      "broad_mae": 8,
+      "coverage_p95": 8,
+      "exact_common": 7,
+      "exact_broad": 8
+    },
+    "16": {
+      "common_mae": 8,
+      "broad_mae": 8,
+      "coverage_p95": 9,
+      "exact_common": 8,
+      "exact_broad": 8
+    },
+    "32": {
+      "common_mae": 6,
+      "broad_mae": 4,
+      "coverage_p95": 9,
+      "exact_common": 6,
+      "exact_broad": 4
+    }
+  },
+  "cells": [
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.003914600971493651,
+      "broad_mae": 0.0033035791059975008,
+      "offset_sign": 0.75390625,
+      "common_group_mae": [
+        0.005321399930846675,
+        0.003542044994808145,
+        0.0032311792076143674,
+        0.0035637797527054175
+      ],
+      "exact_common": 0.003914601320575329,
+      "exact_broad": 0.003303579121173933,
+      "query_ms": 1.116199977695942,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.003438053679007601,
+      "broad_mae": 0.003506019021117009,
+      "offset_sign": 0.8095703125,
+      "common_group_mae": [
+        0.005036489922183513,
+        0.0028784648563594073,
+        0.0030744355118343812,
+        0.002762824425653104
+      ],
+      "coverage_p95": 0.7253911475120752,
+      "exact_common": 0.0034380534112323446,
+      "exact_broad": 0.003506019017252311,
+      "query_ms": 2.3822291288524866,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0034914672614730097,
+      "broad_mae": 0.003591665213997987,
+      "offset_sign": 0.8251953125,
+      "common_group_mae": [
+        0.005237670911799094,
+        0.0028047421488650425,
+        0.0031301526109748156,
+        0.0027933033742530864
+      ],
+      "coverage_p95": 0.6853731387376979,
+      "exact_common": 0.0034914676664811956,
+      "exact_broad": 0.0035916652374810088,
+      "query_ms": 4.523149970918894,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.002844955059463338,
+      "broad_mae": 0.002868557461233119,
+      "offset_sign": 0.861328125,
+      "common_group_mae": [
+        0.004418651685533066,
+        0.0022995543483663268,
+        0.0024757763822449495,
+        0.0021858378217090102
+      ],
+      "coverage_p95": 0.41966774747167407,
+      "exact_common": 0.002844955330199308,
+      "exact_broad": 0.0028685574723074482,
+      "query_ms": 8.964224997907877,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0031963419781643318,
+      "broad_mae": 0.0034327874217288164,
+      "offset_sign": 0.791015625,
+      "common_group_mae": [
+        0.00404309376915288,
+        0.0027619598800329116,
+        0.0032272231710208064,
+        0.0027530910924507285
+      ],
+      "coverage_p95": 0.6163848236880052,
+      "exact_common": 0.003196341851588061,
+      "exact_broad": 0.0034327873897437434,
+      "query_ms": 2.4012187495827675,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.0029808072220044403,
+      "broad_mae": 0.003313474851094838,
+      "offset_sign": 0.8310546875,
+      "common_group_mae": [
+        0.004189584876430022,
+        0.002499652905222995,
+        0.002850113248784661,
+        0.0023838778575800837
+      ],
+      "coverage_p95": 0.465384860095278,
+      "exact_common": 0.0029808074984613636,
+      "exact_broad": 0.0033134748431985273,
+      "query_ms": 4.575881268829107,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.002913661835786908,
+      "broad_mae": 0.0030673063620553715,
+      "offset_sign": 0.859375,
+      "common_group_mae": [
+        0.004404052198326158,
+        0.0023394307753227942,
+        0.002665678884485441,
+        0.00224548548501324
+      ],
+      "coverage_p95": 0.3071046465989374,
+      "exact_common": 0.0029136615081037744,
+      "exact_broad": 0.003067306363444329,
+      "query_ms": 8.920939592644572,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.003590493948212283,
+      "broad_mae": 0.0034704030674628478,
+      "offset_sign": 0.763671875,
+      "common_group_mae": [
+        0.0040706388809413525,
+        0.003456975709351712,
+        0.0032761239330022516,
+        0.0035582372695538173
+      ],
+      "exact_common": 0.0035904943140933265,
+      "exact_broad": 0.0034704030861817587,
+      "query_ms": 1.1199021246284246,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0036436726488531983,
+      "broad_mae": 0.003929665243963211,
+      "offset_sign": 0.8095703125,
+      "common_group_mae": [
+        0.005671703524205948,
+        0.0029955043835212638,
+        0.0031858123242496372,
+        0.0027216703634359435
+      ],
+      "coverage_p95": 0.7920197761114421,
+      "exact_common": 0.003643672982913106,
+      "exact_broad": 0.003929665265800603,
+      "query_ms": 2.3724771104753017,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0032696657468470353,
+      "broad_mae": 0.003378529674157478,
+      "offset_sign": 0.8037109375,
+      "common_group_mae": [
+        0.004326913349908696,
+        0.002810933158208133,
+        0.003134433178311437,
+        0.0028063833009598763
+      ],
+      "coverage_p95": 0.6329125227804283,
+      "exact_common": 0.003269665407902446,
+      "exact_broad": 0.0033785296770541687,
+      "query_ms": 4.573589563369751,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.003059368115573843,
+      "broad_mae": 0.0029836612125454845,
+      "offset_sign": 0.80859375,
+      "common_group_mae": [
+        0.003987868275741671,
+        0.0026935584555868148,
+        0.0028246582895620747,
+        0.0027313874414048095
+      ],
+      "coverage_p95": 0.5044370866699223,
+      "exact_common": 0.003059368380460283,
+      "exact_broad": 0.002983661245761592,
+      "query_ms": 8.916283352300525,
+      "topology_match": true
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.003659711079337768,
+      "broad_mae": 0.004056973034680427,
+      "offset_sign": 0.80078125,
+      "common_group_mae": [
+        0.005570360586425738,
+        0.003035286928246421,
+        0.0032374267910970133,
+        0.0027957700115819007
+      ],
+      "coverage_p95": 0.6412923200746992,
+      "exact_common": 0.0036597107601371607,
+      "exact_broad": 0.004056973038041841,
+      "query_ms": 2.3806062527000904,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.0027783933295431155,
+      "broad_mae": 0.0027910559255287285,
+      "offset_sign": 0.84375,
+      "common_group_mae": [
+        0.003823868743248577,
+        0.0023719905634305314,
+        0.0025654046492784048,
+        0.0023523093622149494
+      ],
+      "coverage_p95": 0.47526857889099605,
+      "exact_common": 0.002778393495009347,
+      "exact_broad": 0.0027910559312979213,
+      "query_ms": 4.584627039730549,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.0028715677216666945,
+      "broad_mae": 0.003061811650252398,
+      "offset_sign": 0.8203125,
+      "common_group_mae": [
+        0.0039358582964571665,
+        0.002340532379982229,
+        0.002791583154091882,
+        0.0024182970561354997
+      ],
+      "coverage_p95": 0.31760269277336994,
+      "exact_common": 0.0028715679831999626,
+      "exact_broad": 0.003061811669821693,
+      "query_ms": 8.957016607746482,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.0038297865001616525,
+      "broad_mae": 0.003509571539791827,
+      "offset_sign": 0.75,
+      "common_group_mae": [
+        0.004599465237246126,
+        0.0037195728761054217,
+        0.003364635145205302,
+        0.00363547274208976
+      ],
+      "exact_common": 0.003829786869251467,
+      "exact_broad": 0.0035095715504445163,
+      "query_ms": 1.1189833283424377,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0037502107047838306,
+      "broad_mae": 0.004058147054243878,
+      "offset_sign": 0.7998046875,
+      "common_group_mae": [
+        0.005909564847564435,
+        0.0029368906507002417,
+        0.0033180470596927674,
+        0.0028363402611778785
+      ],
+      "coverage_p95": 0.9820386799644492,
+      "exact_common": 0.003750211018866027,
+      "exact_broad": 0.004058147079668796,
+      "query_ms": 2.3832354228943586,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.003296799613113505,
+      "broad_mae": 0.0034516897531570766,
+      "offset_sign": 0.7978515625,
+      "common_group_mae": [
+        0.004370238063971126,
+        0.0028367264914486,
+        0.0032179669919245022,
+        0.0027622669051097916
+      ],
+      "coverage_p95": 0.7195235422481316,
+      "exact_common": 0.0032967999284179384,
+      "exact_broad": 0.0034516897286106683,
+      "query_ms": 4.584914585575461,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.0032275769604480364,
+      "broad_mae": 0.0032085695221219096,
+      "offset_sign": 0.8251953125,
+      "common_group_mae": [
+        0.004550238509962539,
+        0.002901575139899612,
+        0.0028372241284597478,
+        0.0026212700634702466
+      ],
+      "coverage_p95": 0.458893941960501,
+      "exact_common": 0.003227577332552523,
+      "exact_broad": 0.003208569503328657,
+      "query_ms": 8.90036248601973,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0030514152436017334,
+      "broad_mae": 0.0032118550947598155,
+      "offset_sign": 0.853515625,
+      "common_group_mae": [
+        0.004377593394709968,
+        0.0026651467656962427,
+        0.002775865839097358,
+        0.002387054974903365
+      ],
+      "coverage_p95": 0.6345262792989478,
+      "exact_common": 0.003051414839955766,
+      "exact_broad": 0.003211855102139686,
+      "query_ms": 2.3876145482063293,
+      "topology_match": true
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.003172899952372804,
+      "broad_mae": 0.0032892200556496514,
+      "offset_sign": 0.806640625,
+      "common_group_mae": [
+        0.003934539128457766,
+        0.0029751810649019613,
+        0.003036055607178861,
+        0.0027458240089526286
+      ],
+      "coverage_p95": 0.46599634685032726,
+      "exact_common": 0.0031729002647278982,
+      "exact_broad": 0.0032892200842524156,
+      "query_ms": 4.580958373844624,
+      "topology_match": false
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.003119911544793314,
+      "broad_mae": 0.003252933094465469,
+      "offset_sign": 0.841796875,
+      "common_group_mae": [
+        0.004225585584105896,
+        0.002723285736004228,
+        0.003031363385815058,
+        0.0024994114732480744
+      ],
+      "coverage_p95": 0.3224571820828005,
+      "exact_common": 0.00311991109962873,
+      "exact_broad": 0.003252933086668276,
+      "query_ms": 8.930233353748918,
+      "topology_match": false
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.003504326899314211,
+      "broad_mae": 0.004430055043805449,
+      "offset_sign": 0.77734375,
+      "common_group_mae": [
+        0.005039442538865178,
+        0.0028735876296619163,
+        0.0031046267309904185,
+        0.0029996506977393303
+      ],
+      "exact_common": 0.0035043215255956064,
+      "exact_broad": 0.00443005448270597,
+      "query_ms": 1.1220062151551247,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.003546790501823805,
+      "broad_mae": 0.005873207303638739,
+      "offset_sign": 0.8193359375,
+      "common_group_mae": [
+        0.005513289480737791,
+        0.0028423621174062004,
+        0.00310617639588378,
+        0.002725334013267449
+      ],
+      "coverage_p95": 0.3762991699405897,
+      "exact_common": 0.003546786518582501,
+      "exact_broad": 0.0058732072650210555,
+      "query_ms": 2.4139978922903538,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0032459412632620407,
+      "broad_mae": 0.0048453459977009904,
+      "offset_sign": 0.802734375,
+      "common_group_mae": [
+        0.0045747366519509275,
+        0.0027843837873410137,
+        0.0029130440597134035,
+        0.0027116005540428175
+      ],
+      "coverage_p95": 0.2790765228103361,
+      "exact_common": 0.0032459467419286452,
+      "exact_broad": 0.004845345713122517,
+      "query_ms": 4.679566668346524,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.002613905918684692,
+      "broad_mae": 0.003964492470381236,
+      "offset_sign": 0.8583984375,
+      "common_group_mae": [
+        0.003894204101574004,
+        0.002120680779617216,
+        0.0023987758594412136,
+        0.0020419629341063327
+      ],
+      "coverage_p95": 0.2008446279972132,
+      "exact_common": 0.002613903919557636,
+      "exact_broad": 0.003964493171189888,
+      "query_ms": 9.155185427516699,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0035571226515772,
+      "broad_mae": 0.004929087605556139,
+      "offset_sign": 0.78515625,
+      "common_group_mae": [
+        0.005020431229877229,
+        0.003024610897657118,
+        0.0032227418140858034,
+        0.0029607066646886505
+      ],
+      "coverage_p95": 0.38567787746869553,
+      "exact_common": 0.0035571239144893767,
+      "exact_broad": 0.00492908820684265,
+      "query_ms": 2.457752078771591,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.003081627020570172,
+      "broad_mae": 0.004983275511106796,
+      "offset_sign": 0.8125,
+      "common_group_mae": [
+        0.00443710623427608,
+        0.00255050126740224,
+        0.0028407250575306375,
+        0.002498175523071729
+      ],
+      "coverage_p95": 0.23895039856718464,
+      "exact_common": 0.003081629743892857,
+      "exact_broad": 0.004983274744322941,
+      "query_ms": 4.676072904840112,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.002640366767498489,
+      "broad_mae": 0.004277621559722501,
+      "offset_sign": 0.8603515625,
+      "common_group_mae": [
+        0.0036801619061355498,
+        0.0022689387470592763,
+        0.0025547487969872626,
+        0.002057617619811868
+      ],
+      "coverage_p95": 0.1739295921301587,
+      "exact_common": 0.0026403636943465687,
+      "exact_broad": 0.004277620809805947,
+      "query_ms": 9.14782709442079,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.003009991219986673,
+      "broad_mae": 0.003757731874098512,
+      "offset_sign": 0.79296875,
+      "common_group_mae": [
+        0.0032437882870641633,
+        0.0030462662734027906,
+        0.0028154022881442062,
+        0.002934508031335531
+      ],
+      "exact_common": 0.0030099882218044,
+      "exact_broad": 0.0037577331622799656,
+      "query_ms": 1.1225645896047354,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0036872373035744363,
+      "broad_mae": 0.005258072548378116,
+      "offset_sign": 0.78515625,
+      "common_group_mae": [
+        0.005299422824255126,
+        0.003192920839339076,
+        0.003192827188712985,
+        0.003063778361990559
+      ],
+      "coverage_p95": 0.44882698241541485,
+      "exact_common": 0.0036872426412958154,
+      "exact_broad": 0.005258071897933533,
+      "query_ms": 2.414810424670577,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0030090303622917402,
+      "broad_mae": 0.0045656609009784785,
+      "offset_sign": 0.818359375,
+      "common_group_mae": [
+        0.0044080127959890796,
+        0.002559337662926291,
+        0.00270869753056474,
+        0.0023600734596868505
+      ],
+      "coverage_p95": 0.39531995876612536,
+      "exact_common": 0.0030090287300137296,
+      "exact_broad": 0.004565661634240032,
+      "query_ms": 4.681118717417121,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.002897008184733623,
+      "broad_mae": 0.004156663529556045,
+      "offset_sign": 0.8193359375,
+      "common_group_mae": [
+        0.003775656931638562,
+        0.0026442609327721796,
+        0.002700294737262517,
+        0.0024678201372612327
+      ],
+      "coverage_p95": 0.33495971715257866,
+      "exact_common": 0.00289701470439118,
+      "exact_broad": 0.004156663864453524,
+      "query_ms": 8.986283326521516,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0031012616318321974,
+      "broad_mae": 0.004647003316650298,
+      "offset_sign": 0.80859375,
+      "common_group_mae": [
+        0.00440868646689763,
+        0.0026607274651748616,
+        0.0028299879466613465,
+        0.002505644648594951
+      ],
+      "coverage_p95": 0.36750533569659677,
+      "exact_common": 0.0031012562110793664,
+      "exact_broad": 0.004647002654819146,
+      "query_ms": 2.3903770837932825,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.0030284439214179407,
+      "broad_mae": 0.004478732251234891,
+      "offset_sign": 0.8291015625,
+      "common_group_mae": [
+        0.0044520985075083685,
+        0.0024968463222586933,
+        0.0027407057653787937,
+        0.0024241250905259067
+      ],
+      "coverage_p95": 0.23860923366911285,
+      "exact_common": 0.003028442427486229,
+      "exact_broad": 0.004478730210653148,
+      "query_ms": 4.690047958865762,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.002728779803487405,
+      "broad_mae": 0.004291423829215988,
+      "offset_sign": 0.865234375,
+      "common_group_mae": [
+        0.003939776027292144,
+        0.0022648705152943293,
+        0.00256936713512309,
+        0.002141105536240056
+      ],
+      "coverage_p95": 0.1749822364377583,
+      "exact_common": 0.002728782932872259,
+      "exact_broad": 0.004291423291501334,
+      "query_ms": 9.025881253182888,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.0035543524191536395,
+      "broad_mae": 0.004441084908894853,
+      "offset_sign": 0.7861328125,
+      "common_group_mae": [
+        0.005056948398144283,
+        0.0031929077563845314,
+        0.0029892885275168996,
+        0.0029782649945688457
+      ],
+      "exact_common": 0.0035543548723697173,
+      "exact_broad": 0.00444108417532327,
+      "query_ms": 1.1229020543396473,
+      "topology_match": false
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0037092985102505274,
+      "broad_mae": 0.005922490373878191,
+      "offset_sign": 0.7919921875,
+      "common_group_mae": [
+        0.005746729664743723,
+        0.002980461967322952,
+        0.0032392031596347494,
+        0.002870799249300685
+      ],
+      "coverage_p95": 0.5935409226839216,
+      "exact_common": 0.0037093017833966166,
+      "exact_broad": 0.0059224886966921485,
+      "query_ms": 2.424908382818103,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.003413200166313771,
+      "broad_mae": 0.004795141036256525,
+      "offset_sign": 0.7880859375,
+      "common_group_mae": [
+        0.004902467807518851,
+        0.0028446027440494686,
+        0.0031503145856819834,
+        0.002755415528004779
+      ],
+      "coverage_p95": 0.31092176420807793,
+      "exact_common": 0.0034131992270099495,
+      "exact_broad": 0.004795141625332715,
+      "query_ms": 4.6805791556835175,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.0026673001159575565,
+      "broad_mae": 0.004377734680094015,
+      "offset_sign": 0.8603515625,
+      "common_group_mae": [
+        0.00390979186956358,
+        0.0022414186703586655,
+        0.002380037528197314,
+        0.0021379523957106667
+      ],
+      "coverage_p95": 0.22887478758311305,
+      "exact_common": 0.0026673043349911213,
+      "exact_broad": 0.004377734068849034,
+      "query_ms": 9.133566729724407,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0032790835049641507,
+      "broad_mae": 0.0046274536371330565,
+      "offset_sign": 0.7978515625,
+      "common_group_mae": [
+        0.004688425326562162,
+        0.002776129540476839,
+        0.0029172251697835707,
+        0.0027345539830340316
+      ],
+      "coverage_p95": 0.37006151305744955,
+      "exact_common": 0.0032790785375790736,
+      "exact_broad": 0.0046274526672672785,
+      "query_ms": 2.461693761870265,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.002886517791312639,
+      "broad_mae": 0.00426673939579956,
+      "offset_sign": 0.8251953125,
+      "common_group_mae": [
+        0.003951344734704208,
+        0.0024639919119114253,
+        0.0026746938891435267,
+        0.0024560406294913966
+      ],
+      "coverage_p95": 0.2401703366037693,
+      "exact_common": 0.0028865240369444194,
+      "exact_broad": 0.00426673972108391,
+      "query_ms": 4.686664557084441,
+      "topology_match": true
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.0027410086843403353,
+      "broad_mae": 0.0043503641116552135,
+      "offset_sign": 0.8583984375,
+      "common_group_mae": [
+        0.0037296690147514146,
+        0.0024467864537078172,
+        0.002568179301435238,
+        0.002219399967466871
+      ],
+      "coverage_p95": 0.17807681124137148,
+      "exact_common": 0.002741006360335752,
+      "exact_broad": 0.0043503627622659335,
+      "query_ms": 9.143806248903275,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.003362009386209827,
+      "broad_mae": 0.003967801217123163,
+      "offset_sign": 0.7724609375,
+      "common_group_mae": [
+        0.004427253175330035,
+        0.002972830564329094,
+        0.003005916417379206,
+        0.003042037387800973
+      ],
+      "exact_common": 0.0033620107374120085,
+      "exact_broad": 0.003967800952815494,
+      "query_ms": 1.1728104203939438,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0038411258867355725,
+      "broad_mae": 0.00636846835289023,
+      "offset_sign": 0.748046875,
+      "common_group_mae": [
+        0.004497599519536825,
+        0.003540471084995761,
+        0.0037782845399839866,
+        0.003548148402425718
+      ],
+      "coverage_p95": 0.45775410366958325,
+      "exact_common": 0.0038411293147341437,
+      "exact_broad": 0.00636846768967904,
+      "query_ms": 2.543087489902973,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0030376440369582628,
+      "broad_mae": 0.004794402936739068,
+      "offset_sign": 0.798828125,
+      "common_group_mae": [
+        0.004047565262611271,
+        0.0027767464937783087,
+        0.0025561730868056288,
+        0.0027700913046378437
+      ],
+      "coverage_p95": 0.35733089069309076,
+      "exact_common": 0.0030376478391568257,
+      "exact_broad": 0.004794402910473626,
+      "query_ms": 4.884545877575874,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.002459114698489733,
+      "broad_mae": 0.004371820636049259,
+      "offset_sign": 0.875,
+      "common_group_mae": [
+        0.0034042756165546606,
+        0.0020776588959282184,
+        0.002262735380582929,
+        0.0020917889008931247
+      ],
+      "coverage_p95": 0.26424244823662635,
+      "exact_common": 0.002459113761184545,
+      "exact_broad": 0.004371819834257754,
+      "query_ms": 9.648535447195172,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0034469752640609963,
+      "broad_mae": 0.00506328385706859,
+      "offset_sign": 0.8212890625,
+      "common_group_mae": [
+        0.0051135209750547694,
+        0.0028789216522314316,
+        0.002899229475799316,
+        0.0028962289531584686
+      ],
+      "coverage_p95": 0.38875909636737693,
+      "exact_common": 0.003446980400778929,
+      "exact_broad": 0.0050632833653094355,
+      "query_ms": 2.5942062493413687,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.002631645406390786,
+      "broad_mae": 0.003945236966479772,
+      "offset_sign": 0.8583984375,
+      "common_group_mae": [
+        0.0037495260431574693,
+        0.0022654501719425006,
+        0.0022967508677785168,
+        0.002214854542684658
+      ],
+      "coverage_p95": 0.2791641348439947,
+      "exact_common": 0.0026316443026609994,
+      "exact_broad": 0.003945236336627764,
+      "query_ms": 4.952437477186322,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.0024090525408618554,
+      "broad_mae": 0.004098486107888499,
+      "offset_sign": 0.888671875,
+      "common_group_mae": [
+        0.0033117458012990805,
+        0.002116940172756628,
+        0.0021551885418335482,
+        0.002052335647558164
+      ],
+      "coverage_p95": 0.20025425099692318,
+      "exact_common": 0.002409052833568773,
+      "exact_broad": 0.004098485904801378,
+      "query_ms": 9.873564541339874,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.0027322183628657702,
+      "broad_mae": 0.0032375117985778247,
+      "offset_sign": 0.84375,
+      "common_group_mae": [
+        0.00376125843651948,
+        0.002343889547936316,
+        0.002348254747420896,
+        0.0024754707195863883
+      ],
+      "exact_common": 0.0027322229631105304,
+      "exact_broad": 0.0032375113301101976,
+      "query_ms": 1.1482791975140572,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.0037809495947904222,
+      "broad_mae": 0.005877659619397035,
+      "offset_sign": 0.7763671875,
+      "common_group_mae": [
+        0.004743540286980132,
+        0.003510156900367627,
+        0.00344014875342701,
+        0.0034299524383869196
+      ],
+      "coverage_p95": 0.6377873806259173,
+      "exact_common": 0.003780952787745111,
+      "exact_broad": 0.005877659392947799,
+      "query_ms": 2.472941717132926,
+      "topology_match": false
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.0029640177730391043,
+      "broad_mae": 0.004735387094748104,
+      "offset_sign": 0.841796875,
+      "common_group_mae": [
+        0.004078887918387659,
+        0.002603434384094016,
+        0.002618841766420881,
+        0.002554907023253861
+      ],
+      "coverage_p95": 0.3310926182800823,
+      "exact_common": 0.002964020676750336,
+      "exact_broad": 0.004735387021489266,
+      "query_ms": 4.954027058556676,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.0025208459068798922,
+      "broad_mae": 0.004404904117408552,
+      "offset_sign": 0.8623046875,
+      "common_group_mae": [
+        0.003577244828040593,
+        0.0021647359227377648,
+        0.002203012314569243,
+        0.002138390562171969
+      ],
+      "coverage_p95": 0.2691812330905595,
+      "exact_common": 0.0025208493190785513,
+      "exact_broad": 0.004404903898830243,
+      "query_ms": 9.456972870975733,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0032364117908776145,
+      "broad_mae": 0.00469251952952527,
+      "offset_sign": 0.8017578125,
+      "common_group_mae": [
+        0.004022189037209123,
+        0.002948905255764941,
+        0.002994809353303318,
+        0.002979743517233076
+      ],
+      "coverage_p95": 0.39468148220448157,
+      "exact_common": 0.0032364135568423444,
+      "exact_broad": 0.004692519055423612,
+      "query_ms": 2.5489812716841698,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.00267570403202201,
+      "broad_mae": 0.004149981595590305,
+      "offset_sign": 0.85546875,
+      "common_group_mae": [
+        0.0035642203793631727,
+        0.002467545791500543,
+        0.0023199324963841614,
+        0.0023511174608401636
+      ],
+      "coverage_p95": 0.27191229518435983,
+      "exact_common": 0.002675707578787173,
+      "exact_broad": 0.004149981553235305,
+      "query_ms": 4.957577120512724,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.0024056040879404748,
+      "broad_mae": 0.004066073529112741,
+      "offset_sign": 0.8828125,
+      "common_group_mae": [
+        0.0034351380133799863,
+        0.0020597933179066033,
+        0.0020991873969010647,
+        0.0020282976235742435
+      ],
+      "coverage_p95": 0.20123215496365668,
+      "exact_common": 0.002405607952538834,
+      "exact_broad": 0.0040660733425513605,
+      "query_ms": 9.620091645047069,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "mlp",
+      "k": 0,
+      "common_mae": 0.00282315057781363,
+      "broad_mae": 0.0036505132902238764,
+      "offset_sign": 0.8134765625,
+      "common_group_mae": [
+        0.0034679367946163888,
+        0.002526364846649137,
+        0.0026384334301223864,
+        0.0026598672398666073
+      ],
+      "exact_common": 0.002823150430324026,
+      "exact_broad": 0.0036505128288858903,
+      "query_ms": 1.1789604555815458,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 8,
+      "common_mae": 0.003210586176070008,
+      "broad_mae": 0.004765765636514224,
+      "offset_sign": 0.814453125,
+      "common_group_mae": [
+        0.004400600417359535,
+        0.0028425101876237897,
+        0.0028397089164195685,
+        0.0027595251828771393
+      ],
+      "coverage_p95": 0.541164755274881,
+      "exact_common": 0.0032105887474915417,
+      "exact_broad": 0.004765765286256118,
+      "query_ms": 2.5580833666026592,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 16,
+      "common_mae": 0.002818637451523606,
+      "broad_mae": 0.004934500571160986,
+      "offset_sign": 0.8359375,
+      "common_group_mae": [
+        0.003769807429178142,
+        0.0024743591917835094,
+        0.0026203332412305827,
+        0.002410049943902191
+      ],
+      "coverage_p95": 0.38028234707051906,
+      "exact_common": 0.00281863767737231,
+      "exact_broad": 0.0049345005499584135,
+      "query_ms": 4.949587490409613,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "random",
+      "k": 32,
+      "common_mae": 0.0026751894179641014,
+      "broad_mae": 0.004538434400855015,
+      "offset_sign": 0.8603515625,
+      "common_group_mae": [
+        0.004117975518546357,
+        0.0021335751828919845,
+        0.00226538900385748,
+        0.0021838179665605853
+      ],
+      "coverage_p95": 0.28282837762648316,
+      "exact_common": 0.002675193925277689,
+      "exact_broad": 0.004538433971922357,
+      "query_ms": 9.594718739390373,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 8,
+      "common_mae": 0.0030215577723210728,
+      "broad_mae": 0.004616909934330605,
+      "offset_sign": 0.8505859375,
+      "common_group_mae": [
+        0.00441186804971757,
+        0.0025082807387134675,
+        0.002656598946488147,
+        0.0025094833543651066
+      ],
+      "coverage_p95": 0.394464799118517,
+      "exact_common": 0.003021560767723756,
+      "exact_broad": 0.004616909500405556,
+      "query_ms": 2.726347930729389,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 16,
+      "common_mae": 0.002674865596775449,
+      "broad_mae": 0.0044845696385200605,
+      "offset_sign": 0.8525390625,
+      "common_group_mae": [
+        0.003504771059505113,
+        0.002402451164754611,
+        0.0025085125473477657,
+        0.0022837276154943076
+      ],
+      "coverage_p95": 0.27369273847142545,
+      "exact_common": 0.0026748658099652323,
+      "exact_broad": 0.004484568907604854,
+      "query_ms": 5.165022984147072,
+      "topology_match": true
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "sampler": "fps",
+      "k": 32,
+      "common_mae": 0.0025771518781535717,
+      "broad_mae": 0.004356204715971039,
+      "offset_sign": 0.8662109375,
+      "common_group_mae": [
+        0.0035317971936512076,
+        0.0021838676839295384,
+        0.002387709630123507,
+        0.0022052330049100333
+      ],
+      "coverage_p95": 0.20047669990809636,
+      "exact_common": 0.002577147912515685,
+      "exact_broad": 0.004356204237815232,
+      "query_ms": 10.064512491226196,
+      "topology_match": true
+    }
+  ],
+  "completed_utc": "2026-11-29T15:18:36.307658+00:00"
+}

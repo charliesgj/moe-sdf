@@ -1,0 +1,739 @@
+{
+  "validation_selection": {
+    "at_final_validation": 10,
+    "in_last_tenth_inclusive": 54,
+    "selected_step_range": [
+      7400,
+      12000
+    ]
+  },
+  "cells": 63,
+  "independent_objects": 3,
+  "seeds_per_object": 3,
+  "arms": {
+    "MLP": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.003778295176455638,
+          "broad_mae": 0.0034278515722896926,
+          "offset_sign": 0.755859375,
+          "query_ms": 1.118361810222268,
+          "seconds": 23.843263138706487,
+          "common_seed_sd": 0.00016807710715986045,
+          "common_seed_range": [
+            0.0035904950960744947,
+            0.003914601127883374
+          ],
+          "topology_matches": 0
+        },
+        "1536353": {
+          "common_mae": 0.003356223527315988,
+          "broad_mae": 0.004209623637926356,
+          "offset_sign": 0.7854817708333334,
+          "query_ms": 1.122490953033169,
+          "seconds": 23.395523430779576,
+          "common_seed_sd": 0.00030088731141265576,
+          "common_seed_range": [
+            0.003009991280338825,
+            0.0035543515986294627
+          ],
+          "topology_matches": 2
+        },
+        "472082": {
+          "common_mae": 0.0029724603083269734,
+          "broad_mae": 0.0036186090469506973,
+          "offset_sign": 0.8098958333333334,
+          "query_ms": 1.166683357829849,
+          "seconds": 23.66635676349203,
+          "common_seed_sd": 0.00034040970812323996,
+          "common_seed_range": [
+            0.00273221886637761,
+            0.0033620096962287613
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.0033689930040328663,
+        "broad_mae": 0.0037520280857222484,
+        "offset_sign": 0.7837456597222222,
+        "query_ms": 1.1358453736950953,
+        "seconds": 23.635047777659363
+      },
+      "common_object_sd": 0.00040306916692387017,
+      "topology_matches": 5,
+      "parameters": 20296
+    },
+    "Random K=8": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.0036106464155323307,
+          "broad_mae": 0.0038312776689421687,
+          "offset_sign": 0.8063151041666666,
+          "coverage_p95": 0.8331498678626555,
+          "query_ms": 2.3793138874073825,
+          "seconds": 85.40184502738218,
+          "common_seed_sd": 0.00015867734157849,
+          "common_seed_range": [
+            0.003438054358225015,
+            0.003750210493204495
+          ],
+          "topology_matches": 0
+        },
+        "1536353": {
+          "common_mae": 0.003647774890168829,
+          "broad_mae": 0.00568458829082974,
+          "offset_sign": 0.798828125,
+          "coverage_p95": 0.4728890250133087,
+          "query_ms": 2.4179055665930114,
+          "seconds": 85.7101101949811,
+          "common_seed_sd": 8.815060573486463e-05,
+          "common_seed_range": [
+            0.003546787448100358,
+            0.0037092995540355667
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.003610884644663847,
+          "broad_mae": 0.005670627301052574,
+          "offset_sign": 0.7796223958333334,
+          "coverage_p95": 0.5455687465234605,
+          "query_ms": 2.524704191212853,
+          "seconds": 86.57264284758519,
+          "common_seed_sd": 0.00034797286718533634,
+          "common_seed_range": [
+            0.003210584697468634,
+            0.003841119174163375
+          ],
+          "topology_matches": 2
+        }
+      },
+      "macro": {
+        "common_mae": 0.0036231019834550024,
+        "broad_mae": 0.005062164420274827,
+        "offset_sign": 0.794921875,
+        "coverage_p95": 0.617202546466475,
+        "query_ms": 2.440641215071082,
+        "seconds": 85.89486602331615
+      },
+      "common_object_sd": 2.1367696004990303e-05,
+      "topology_matches": 5,
+      "parameters": 10521,
+      "common_change_vs_mlp_pct": 7.542579611116862,
+      "broad_change_vs_mlp_pct": 34.91808442314428
+    },
+    "FPS K=8": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.003302489333306277,
+          "broad_mae": 0.003567204097892837,
+          "offset_sign": 0.8151041666666666,
+          "coverage_p95": 0.6307344743538841,
+          "query_ms": 2.3898131834963956,
+          "seconds": 85.85741343069822,
+          "common_seed_sd": 0.00031773597339809784,
+          "common_seed_range": [
+            0.003051415493218565,
+            0.003659710508121458
+          ],
+          "topology_matches": 1
+        },
+        "1536353": {
+          "common_mae": 0.0033124880835170567,
+          "broad_mae": 0.004734512597570147,
+          "offset_sign": 0.7972005208333334,
+          "coverage_p95": 0.37441490874091393,
+          "query_ms": 2.4366076414783797,
+          "seconds": 85.42197909671813,
+          "common_seed_sd": 0.0002297599828113301,
+          "common_seed_range": [
+            0.003101258383069433,
+            0.0035571214934300988
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.003234981458981205,
+          "broad_mae": 0.004790903557635969,
+          "offset_sign": 0.8245442708333334,
+          "coverage_p95": 0.39263512589679184,
+          "query_ms": 2.623178483918309,
+          "seconds": 85.8726501390338,
+          "common_seed_sd": 0.00021271379797634538,
+          "common_seed_range": [
+            0.0030215567633299703,
+            0.003446977159309271
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.0032833196252681795,
+        "broad_mae": 0.004364206751032984,
+        "offset_sign": 0.8122829861111112,
+        "coverage_p95": 0.4659281696638633,
+        "query_ms": 2.483199769631028,
+        "seconds": 85.71734755548339
+      },
+      "common_object_sd": 4.2159548045902884e-05,
+      "topology_matches": 7,
+      "parameters": 10521,
+      "common_change_vs_mlp_pct": -2.5429966361500633,
+      "broad_change_vs_mlp_pct": 16.315940374761183
+    },
+    "Random K=16": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.003352644163873491,
+          "broad_mae": 0.003473961366443757,
+          "offset_sign": 0.8089192708333334,
+          "coverage_p95": 0.6792697345887526,
+          "query_ms": 4.560551373288035,
+          "seconds": 156.74700494483113,
+          "common_seed_sd": 0.00012098662941904439,
+          "common_seed_range": [
+            0.003269665906786387,
+            0.003491466334783297
+          ],
+          "topology_matches": 0
+        },
+        "1536353": {
+          "common_mae": 0.0032227253020789826,
+          "broad_mae": 0.004735382199508531,
+          "offset_sign": 0.8030598958333334,
+          "coverage_p95": 0.32843941526151316,
+          "query_ms": 4.680421513815721,
+          "seconds": 156.27638547184566,
+          "common_seed_sd": 0.00020308330282811456,
+          "common_seed_range": [
+            0.0030090307775319236,
+            0.0034132015995109455
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.002940100389578914,
+          "broad_mae": 0.004821429310296388,
+          "offset_sign": 0.8255208333333334,
+          "coverage_p95": 0.3562352853478974,
+          "query_ms": 4.929386808847387,
+          "seconds": 156.21165087508658,
+          "common_seed_sd": 0.00011144471340631807,
+          "common_seed_range": [
+            0.002818638413565923,
+            0.0030376439492625015
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.003171823285177129,
+        "broad_mae": 0.0043435909587495585,
+        "offset_sign": 0.8125,
+        "coverage_p95": 0.4546481450660544,
+        "query_ms": 4.723453231983714,
+        "seconds": 156.41168043058778
+      },
+      "common_object_sd": 0.00021092973455824363,
+      "topology_matches": 6,
+      "parameters": 20385,
+      "common_change_vs_mlp_pct": -5.852482288319216,
+      "broad_change_vs_mlp_pct": 15.766483072938865
+    },
+    "FPS K=16": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.0029773672477590024,
+          "broad_mae": 0.0031312505379409855,
+          "offset_sign": 0.8271484375,
+          "coverage_p95": 0.46888326194553376,
+          "query_ms": 4.58048889413476,
+          "seconds": 158.5572376943504,
+          "common_seed_sd": 0.00019727566207348836,
+          "common_seed_range": [
+            0.002778393935782539,
+            0.0031729002607180784
+          ],
+          "topology_matches": 0
+        },
+        "1536353": {
+          "common_mae": 0.002998862875866213,
+          "broad_mae": 0.004576247951707117,
+          "offset_sign": 0.822265625,
+          "coverage_p95": 0.23924332294668893,
+          "query_ms": 4.684261806930105,
+          "seconds": 154.32980006933212,
+          "common_seed_sd": 0.00010086294790531259,
+          "common_seed_range": [
+            0.0028865163770064595,
+            0.0030816262062590416
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.0026607374406897055,
+          "broad_mae": 0.0041932617291831065,
+          "offset_sign": 0.85546875,
+          "coverage_p95": 0.27492305616659335,
+          "query_ms": 5.02501252728204,
+          "seconds": 156.48248155539235,
+          "common_seed_sd": 2.5198153515119025e-05,
+          "common_seed_range": [
+            0.0026316451641444152,
+            0.0026757037273061127
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.0028789891881049736,
+        "broad_mae": 0.003966920072943737,
+        "offset_sign": 0.8349609375,
+        "coverage_p95": 0.327683213686272,
+        "query_ms": 4.763254409448968,
+        "seconds": 156.45650643969162
+      },
+      "common_object_sd": 0.00018931688895683444,
+      "topology_matches": 6,
+      "parameters": 20385,
+      "common_change_vs_mlp_pct": -14.544518654129934,
+      "broad_change_vs_mlp_pct": 5.727355507791265
+    },
+    "Random K=32": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.003043966594024658,
+          "broad_mae": 0.0030202621635678265,
+          "offset_sign": 0.8317057291666666,
+          "coverage_p95": 0.46099959203403246,
+          "query_ms": 8.926956945409378,
+          "seconds": 313.74922433278215,
+          "common_seed_sd": 0.00019177523931505002,
+          "common_seed_range": [
+            0.0028449544649224306,
+            0.003227575998384566
+          ],
+          "topology_matches": 1
+        },
+        "1536353": {
+          "common_mae": 0.002726071910585317,
+          "broad_mae": 0.004166296948124833,
+          "offset_sign": 0.8460286458333334,
+          "coverage_p95": 0.25489304424430165,
+          "query_ms": 9.09167849458754,
+          "seconds": 303.87411168062437,
+          "common_seed_sd": 0.00015042490061779957,
+          "common_seed_range": [
+            0.0026139050932226515,
+            0.0028970100298270907
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.0025517154613073655,
+          "broad_mae": 0.004438386799990053,
+          "offset_sign": 0.8658854166666666,
+          "coverage_p95": 0.27208401965122303,
+          "query_ms": 9.566742352520427,
+          "seconds": 300.06972027818364,
+          "common_seed_sd": 0.00011129647684741266,
+          "common_seed_range": [
+            0.002459113929235958,
+            0.002675188910023975
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.0027739179886391136,
+        "broad_mae": 0.003874981970560904,
+        "offset_sign": 0.8478732638888888,
+        "coverage_p95": 0.329325551976519,
+        "query_ms": 9.195125930839115,
+        "seconds": 305.89768543053003
+      },
+      "common_object_sd": 0.0002495891219669076,
+      "topology_matches": 7,
+      "parameters": 40113,
+      "common_change_vs_mlp_pct": -17.66329032685482,
+      "broad_change_vs_mlp_pct": 3.276997986943053
+    },
+    "FPS K=32": {
+      "by_object": {
+        "40311": {
+          "common_mae": 0.002968380786558094,
+          "broad_mae": 0.0031273500376483624,
+          "offset_sign": 0.8404947916666666,
+          "coverage_p95": 0.3157215071517026,
+          "query_ms": 8.936063184713325,
+          "seconds": 308.62551137494546,
+          "common_seed_sd": 0.00013290725918815014,
+          "common_seed_range": [
+            0.0028715686125616174,
+            0.0031199124851640364
+          ],
+          "topology_matches": 0
+        },
+        "1536353": {
+          "common_mae": 0.0027033862585430224,
+          "broad_mae": 0.004306469083457221,
+          "offset_sign": 0.861328125,
+          "coverage_p95": 0.17566287993642948,
+          "query_ms": 9.10583819883565,
+          "seconds": 304.0650101251279,
+          "common_seed_sd": 5.491879685996863e-05,
+          "common_seed_range": [
+            0.0026403658926575646,
+            0.0027410119432062785
+          ],
+          "topology_matches": 3
+        },
+        "472082": {
+          "common_mae": 0.002463937291919171,
+          "broad_mae": 0.004173588077781491,
+          "offset_sign": 0.8792317708333334,
+          "coverage_p95": 0.20065436862289207,
+          "query_ms": 9.852722892537713,
+          "seconds": 300.0679666111246,
+          "common_seed_sd": 9.806218776888833e-05,
+          "common_seed_range": [
+            0.0024056055563227083,
+            0.0025771522473790123
+          ],
+          "topology_matches": 3
+        }
+      },
+      "macro": {
+        "common_mae": 0.0027119014456734292,
+        "broad_mae": 0.003869135732962358,
+        "offset_sign": 0.8603515625,
+        "coverage_p95": 0.23067958523700804,
+        "query_ms": 9.298208092028895,
+        "seconds": 304.2528293703993
+      },
+      "common_object_sd": 0.00025232952885023517,
+      "topology_matches": 6,
+      "parameters": 40113,
+      "common_change_vs_mlp_pct": -19.504093881253624,
+      "broad_change_vs_mlp_pct": 3.1211825861790388
+    }
+  },
+  "fps_vs_random": {
+    "8": {
+      "pairs": 9,
+      "fps_change_pct": {
+        "common_mae": -9.378216780494963,
+        "broad_mae": -13.78773211013069,
+        "coverage_p95": -24.509681249480806
+      },
+      "fps_lower": {
+        "common_mae": 7,
+        "broad_mae": 8,
+        "coverage_p95": 8
+      },
+      "leave_one_object_out_common_change_pct": {
+        "40311": -9.797814443859409,
+        "1536353": -9.472510222646779,
+        "472082": -8.864791140911453
+      },
+      "by_object_common_delta": {
+        "40311": -0.00030815708222605337,
+        "1536353": -0.00033528680665177263,
+        "472082": -0.0003759031856826421
+      }
+    },
+    "16": {
+      "pairs": 9,
+      "fps_change_pct": {
+        "common_mae": -9.232358512551953,
+        "broad_mae": -8.67187747149788,
+        "coverage_p95": -27.92597589094662
+      },
+      "fps_lower": {
+        "common_mae": 8,
+        "broad_mae": 8,
+        "coverage_p95": 9
+      },
+      "leave_one_object_out_common_change_pct": {
+        "40311": -8.165497456518233,
+        "1536353": -10.403089771768038,
+        "472082": -9.111873415321014
+      },
+      "by_object_common_delta": {
+        "40311": -0.00037527691611448827,
+        "1536353": -0.0002238624262127694,
+        "472082": -0.00027936294888920854
+      }
+    },
+    "32": {
+      "pairs": 9,
+      "fps_change_pct": {
+        "common_mae": -2.235702108702564,
+        "broad_mae": -0.1508713496723657,
+        "coverage_p95": -29.95393650673801
+      },
+      "fps_lower": {
+        "common_mae": 6,
+        "broad_mae": 4,
+        "coverage_p95": 9
+      },
+      "leave_one_object_out_common_change_pct": {
+        "40311": -2.092994917127089,
+        "1536353": -2.919464959577034,
+        "472082": -1.703133513413202
+      },
+      "by_object_common_delta": {
+        "40311": -7.558580746656422e-05,
+        "1536353": -2.2685652042294297e-05,
+        "472082": -8.77781693881946e-05
+      }
+    }
+  },
+  "paired_deltas": [
+    {
+      "object": "40311",
+      "seed": 0,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.00024171235964620674,
+      "fps_minus_random_broad_mae": -7.323292938143933e-05,
+      "fps_minus_random_coverage_p95": -0.10900632382407005,
+      "fps_minus_random_offset_sign": -0.0185546875
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "k": 8,
+      "fps_minus_random_common_mae": 1.6036112953976556e-05,
+      "fps_minus_random_broad_mae": 0.00012730364391799753,
+      "fps_minus_random_coverage_p95": -0.15072745603674298,
+      "fps_minus_random_offset_sign": -0.0087890625
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.00069879499998593,
+      "fps_minus_random_broad_mae": -0.0008462914276845535,
+      "fps_minus_random_coverage_p95": -0.3475124006655014,
+      "fps_minus_random_offset_sign": 0.0537109375
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "k": 8,
+      "fps_minus_random_common_mae": 1.0334045329740693e-05,
+      "fps_minus_random_broad_mae": -0.0009441174188351553,
+      "fps_minus_random_coverage_p95": 0.009378707528105823,
+      "fps_minus_random_offset_sign": -0.0341796875
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.0005859792853011303,
+      "fps_minus_random_broad_mae": -0.0006110731644952683,
+      "fps_minus_random_coverage_p95": -0.08132164671881809,
+      "fps_minus_random_offset_sign": 0.0234375
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.0004302151799839282,
+      "fps_minus_random_broad_mae": -0.001295036496448354,
+      "fps_minus_random_coverage_p95": -0.223479409626472,
+      "fps_minus_random_offset_sign": 0.005859375
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.00039414201485410416,
+      "fps_minus_random_broad_mae": -0.001305171571575059,
+      "fps_minus_random_coverage_p95": -0.06899500730220637,
+      "fps_minus_random_offset_sign": 0.0732421875
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.0005445396080551584,
+      "fps_minus_random_broad_mae": -0.0011851420241857369,
+      "fps_minus_random_coverage_p95": -0.24310589842143582,
+      "fps_minus_random_offset_sign": 0.025390625
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "k": 8,
+      "fps_minus_random_common_mae": -0.0001890279341386636,
+      "fps_minus_random_broad_mae": -0.00014885763448901912,
+      "fps_minus_random_coverage_p95": -0.14669995615636394,
+      "fps_minus_random_offset_sign": 0.0361328125
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.0005106587880069069,
+      "fps_minus_random_broad_mae": -0.0002781901972900014,
+      "fps_minus_random_coverage_p95": -0.21998827864241988,
+      "fps_minus_random_offset_sign": 0.005859375
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.0004912719710038482,
+      "fps_minus_random_broad_mae": -0.0005874721807921368,
+      "fps_minus_random_coverage_p95": -0.15764394388943226,
+      "fps_minus_random_offset_sign": 0.0400390625
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.00012389998933270974,
+      "fps_minus_random_broad_mae": -0.00016247010742617696,
+      "fps_minus_random_coverage_p95": -0.2535271953978044,
+      "fps_minus_random_offset_sign": 0.0087890625
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.00016431732293503698,
+      "fps_minus_random_broad_mae": 0.0001379297386214784,
+      "fps_minus_random_coverage_p95": -0.040126124243151484,
+      "fps_minus_random_offset_sign": 0.009765625
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "k": 16,
+      "fps_minus_random_common_mae": 1.941526680121486e-05,
+      "fps_minus_random_broad_mae": -8.693041910778909e-05,
+      "fps_minus_random_coverage_p95": -0.1567107250970125,
+      "fps_minus_random_offset_sign": 0.0107421875
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.000526685222504486,
+      "fps_minus_random_broad_mae": -0.000528402062917932,
+      "fps_minus_random_coverage_p95": -0.07075142760430864,
+      "fps_minus_random_offset_sign": 0.037109375
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.0004059987851180863,
+      "fps_minus_random_broad_mae": -0.0008491655194591274,
+      "fps_minus_random_coverage_p95": -0.07816675584909605,
+      "fps_minus_random_offset_sign": 0.0595703125
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.0002883150786022054,
+      "fps_minus_random_broad_mae": -0.0005854043882731474,
+      "fps_minus_random_coverage_p95": -0.059180323095722465,
+      "fps_minus_random_offset_sign": 0.013671875
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "k": 16,
+      "fps_minus_random_common_mae": -0.00014377498294733393,
+      "fps_minus_random_broad_mae": -0.00044993283560756936,
+      "fps_minus_random_coverage_p95": -0.10658960859909361,
+      "fps_minus_random_offset_sign": 0.0166015625
+    },
+    {
+      "object": "40311",
+      "seed": 0,
+      "k": 32,
+      "fps_minus_random_common_mae": 6.870679702619675e-05,
+      "fps_minus_random_broad_mae": 0.0001987492678243996,
+      "fps_minus_random_coverage_p95": -0.11256310087273669,
+      "fps_minus_random_offset_sign": -0.001953125
+    },
+    {
+      "object": "40311",
+      "seed": 1,
+      "k": 32,
+      "fps_minus_random_common_mae": -0.00018780070620535994,
+      "fps_minus_random_broad_mae": 7.815042596681643e-05,
+      "fps_minus_random_coverage_p95": -0.18683439389655232,
+      "fps_minus_random_offset_sign": 0.01171875
+    },
+    {
+      "object": "40311",
+      "seed": 2,
+      "k": 32,
+      "fps_minus_random_common_mae": -0.00010766351322052947,
+      "fps_minus_random_broad_mae": 4.436392845039161e-05,
+      "fps_minus_random_coverage_p95": -0.1364367598777005,
+      "fps_minus_random_offset_sign": 0.0166015625
+    },
+    {
+      "object": "1536353",
+      "seed": 0,
+      "k": 32,
+      "fps_minus_random_common_mae": 2.6460799434913085e-05,
+      "fps_minus_random_broad_mae": 0.0003131271761429577,
+      "fps_minus_random_coverage_p95": -0.026915035867054488,
+      "fps_minus_random_offset_sign": 0.001953125
+    },
+    {
+      "object": "1536353",
+      "seed": 1,
+      "k": 32,
+      "fps_minus_random_common_mae": -0.0001682290900618666,
+      "fps_minus_random_broad_mae": 0.00013475934818063529,
+      "fps_minus_random_coverage_p95": -0.15997748071482037,
+      "fps_minus_random_offset_sign": 0.0458984375
+    },
+    {
+      "object": "1536353",
+      "seed": 2,
+      "k": 32,
+      "fps_minus_random_common_mae": 7.371133450007061e-05,
+      "fps_minus_random_broad_mae": -2.737011832643077e-05,
+      "fps_minus_random_coverage_p95": -0.050797976341741574,
+      "fps_minus_random_offset_sign": -0.001953125
+    },
+    {
+      "object": "472082",
+      "seed": 0,
+      "k": 32,
+      "fps_minus_random_common_mae": -5.005985718016526e-05,
+      "fps_minus_random_broad_mae": -0.00027333374723603754,
+      "fps_minus_random_coverage_p95": -0.06398819723970317,
+      "fps_minus_random_offset_sign": 0.013671875
+    },
+    {
+      "object": "472082",
+      "seed": 1,
+      "k": 32,
+      "fps_minus_random_common_mae": -0.00011523798833945609,
+      "fps_minus_random_broad_mae": -0.00033883244805110735,
+      "fps_minus_random_coverage_p95": -0.06794907812690285,
+      "fps_minus_random_offset_sign": 0.0205078125
+    },
+    {
+      "object": "472082",
+      "seed": 2,
+      "k": 32,
+      "fps_minus_random_common_mae": -9.803666264496247e-05,
+      "fps_minus_random_broad_mae": -0.00018222997133854335,
+      "fps_minus_random_coverage_p95": -0.0823516777183868,
+      "fps_minus_random_offset_sign": 0.005859375
+    }
+  ],
+  "measurements_sha256": "9df7dc9d33539d5d93002661f725c8aaaa2438805d9f18fbcdfeb074dd84c3ac"
+}
